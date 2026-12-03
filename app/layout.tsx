@@ -204,12 +204,22 @@ export default function RootLayout({
             gtag('js', new Date());
             gtag('config', 'G-ZXLEG612KN');`}
         </Script>
-        <Script id="ms-clarity" strategy="lazyOnload">
-          {`(function(c,l,a,r,i,t,y){
-              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-          })(window, document, "clarity", "script", "ygirdfadfi");`}
+        {/* Clarity sets third-party cookies (clarity.ms, bing.com), which fails Lighthouse "Best Practices".
+            Load it on a visitor's first tap, click, key press or wheel scroll instead of on every page view. */}
+        <Script id="ms-clarity" strategy="afterInteractive">
+          {`(function(w,d){
+              var started=false, evts=["pointerdown","keydown","touchstart","wheel"];
+              function start(){
+                if(started) return; started=true;
+                evts.forEach(function(e){w.removeEventListener(e,start,true)});
+                (function(c,l,a,r,i,t,y){
+                  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+                })(w,d,"clarity","script","ygirdfadfi");
+              }
+              evts.forEach(function(e){w.addEventListener(e,start,{capture:true,passive:true})});
+          })(window,document);`}
         </Script>
         <script
           type="application/ld+json"
