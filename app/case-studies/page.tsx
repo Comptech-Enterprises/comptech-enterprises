@@ -4,6 +4,9 @@ import { PageHero } from "@/components/sections/PageHero";
 import { RevealWrapper } from "@/components/ui/RevealWrapper";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import type { Metadata } from "next";
+import Link from "next/link";
+import { CaseStudyGrid } from "@/components/case-studies/CaseStudyGrid";
+import { CASE_STUDY_PAGES, FEATURED_CASE_STUDY } from "@/lib/case-studies";
 import { pageAlternates } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
@@ -21,59 +24,6 @@ export const metadata: Metadata = {
   },
 };
 
-const FILTERS = ["All", "Healthcare", "Education", "Government", "Manufacturing", "Finance"];
-
-const CASE_STUDIES = [
-  {
-    tag: "Healthcare",
-    title: "Multi-hospital Server Consolidation",
-    client: "3-hospital Group",
-    excerpt: "Consolidated 47 physical servers into 6 Dell PowerEdge nodes with VMware virtualization, eliminating hardware sprawl and cutting capex by 60%.",
-    metrics: [{ value: "60%", label: "Cost reduction" }, { value: "99.98%", label: "Uptime" }, { value: "3 wks", label: "Migration" }],
-    tags: ["Dell PowerEdge", "VMware", "Infrastructure"],
-  },
-  {
-    tag: "Education",
-    title: "University Wi-Fi 6E Rollout",
-    client: "Mumbai University",
-    excerpt: "Deployed campus-wide Wi-Fi 6E across 8 buildings supporting 5,000+ concurrent users with centralized Aruba management.",
-    metrics: [{ value: "5,000+", label: "Concurrent users" }, { value: "8 bldgs", label: "Coverage" }, { value: "4 wks", label: "Deployment" }],
-    tags: ["Wi-Fi 6E", "Aruba", "Networking"],
-  },
-  {
-    tag: "Government",
-    title: "Municipal CCTV Surveillance",
-    client: "Municipal Corporation",
-    excerpt: "500+ IP cameras with AI video analytics and a central command centre for 24/7 smart city surveillance operations.",
-    metrics: [{ value: "500+", label: "IP cameras" }, { value: "24/7", label: "AI monitoring" }, { value: "99.5%", label: "Uptime" }],
-    tags: ["IP CCTV", "AI Analytics", "Security"],
-  },
-  {
-    tag: "Manufacturing",
-    title: "Factory Cloud Migration",
-    client: "Auto Parts Manufacturer",
-    excerpt: "Lifted and shifted ERP and manufacturing workloads to Azure, cutting infrastructure costs by 40% and tripling performance.",
-    metrics: [{ value: "40%", label: "Cost reduction" }, { value: "3×", label: "Performance gain" }, { value: "6 wks", label: "Migration" }],
-    tags: ["Azure", "Cloud Migration", "ERP"],
-  },
-  {
-    tag: "Finance",
-    title: "NBFC Core Banking Infrastructure",
-    client: "Mid-size NBFC",
-    excerpt: "High-availability server cluster across 2 sites with 99.99% uptime SLA for core banking operations, saving ₹2Cr in legacy costs.",
-    metrics: [{ value: "99.99%", label: "Uptime" }, { value: "₹2Cr", label: "Cost saved" }, { value: "2 sites", label: "Coverage" }],
-    tags: ["HPE ProLiant", "HA Cluster", "Finance"],
-  },
-  {
-    tag: "Education",
-    title: "School Device Rollout",
-    client: "12-school Network",
-    excerpt: "Deployed 3,000 Lenovo ThinkPads and HP EliteDesks across 12 schools in 2 months with zero downtime during term.",
-    metrics: [{ value: "3,000", label: "Devices" }, { value: "2 months", label: "Timeline" }, { value: "0", label: "Downtime" }],
-    tags: ["EUC", "Lenovo", "HP"],
-  },
-];
-
 export default function CaseStudiesPage() {
   return (
     <>
@@ -85,26 +35,6 @@ export default function CaseStudiesPage() {
           title="Real Results for Real Enterprises"
           subtitle="See how we've solved complex IT challenges for hospitals, universities, government bodies, and corporations across India."
         />
-
-        {/* Filter tabs */}
-        <div className="bg-white border-b border-gray-100 py-6">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <div className="flex gap-2 overflow-x-auto scrollbar-hide pb-1">
-              {FILTERS.map((f) => (
-                <button
-                  key={f}
-                  className={`shrink-0 px-5 py-2 rounded-full text-sm font-medium transition-colors ${
-                    f === "All"
-                      ? "bg-blue-700 text-white"
-                      : "bg-gray-100 text-gray-600 hover:bg-gray-200"
-                  }`}
-                >
-                  {f}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
 
         {/* Featured Case Study */}
         <section className="bg-white py-16">
@@ -148,9 +78,12 @@ export default function CaseStudiesPage() {
                       </div>
                     ))}
                   </div>
-                  <button className="btn bg-white text-blue-700 hover:bg-blue-50 btn-lg w-full font-semibold rounded-2xl">
+                  <Link
+                    href={`/case-studies/${FEATURED_CASE_STUDY.slug}`}
+                    className="btn bg-white text-blue-700 hover:bg-blue-50 btn-lg w-full font-semibold rounded-2xl"
+                  >
                     View Full Case Study
-                  </button>
+                  </Link>
                 </div>
               </div>
             </RevealWrapper>
@@ -167,49 +100,7 @@ export default function CaseStudiesPage() {
               </h2>
             </RevealWrapper>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {CASE_STUDIES.map((cs, i) => (
-                <RevealWrapper key={cs.title} delay={i * 80}>
-                  <div className="card-lift bg-white border border-gray-200 rounded-3xl overflow-hidden h-full flex flex-col">
-                    {/* Header */}
-                    <div
-                      className="p-6"
-                      style={{ background: "linear-gradient(135deg, #001A57 0%, #003DA5 100%)" }}
-                    >
-                      <span className="inline-block text-xs font-semibold bg-white/15 border border-white/25 text-white px-3 py-1 rounded-full mb-3">
-                        {cs.tag}
-                      </span>
-                      <h3 className="font-display font-bold text-lg text-white leading-snug mb-1">
-                        {cs.title}
-                      </h3>
-                      <p className="text-white/60 text-sm">{cs.client}</p>
-                    </div>
-
-                    {/* Body */}
-                    <div className="p-6 flex-1 flex flex-col">
-                      <p className="text-sm text-gray-500 leading-relaxed mb-5">{cs.excerpt}</p>
-
-                      <div className="grid grid-cols-3 gap-2 mb-5">
-                        {cs.metrics.map((m) => (
-                          <div key={m.label} className="bg-gray-50 rounded-xl p-3 text-center">
-                            <div className="font-display font-extrabold text-lg text-red-500 leading-tight">{m.value}</div>
-                            <div className="text-xs text-gray-400 mt-1 leading-tight">{m.label}</div>
-                          </div>
-                        ))}
-                      </div>
-
-                      <div className="flex flex-wrap gap-2 mt-auto">
-                        {cs.tags.map((tag) => (
-                          <span key={tag} className="text-xs bg-blue-50 text-blue-700 border border-blue-100 px-3 py-1 rounded-full font-medium">
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </RevealWrapper>
-              ))}
-            </div>
+            <CaseStudyGrid items={CASE_STUDY_PAGES.filter((c) => c.slug !== FEATURED_CASE_STUDY.slug)} />
           </div>
         </section>
 

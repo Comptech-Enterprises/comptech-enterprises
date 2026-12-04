@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { BLOG_POSTS } from "@/lib/blog-data";
+import { CASE_STUDY_PAGES } from "@/lib/case-studies";
 
 const BASE_URL = "https://comptech.in";
 
@@ -16,7 +17,7 @@ const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/social-media-ai-agent": "2026-12-04",
   "/blog": "2026-11-18",
   "/services": "2026-11-18",
-  "/case-studies": "2026-11-18",
+  "/case-studies": "2026-12-04",
   "/partners": "2026-11-18",
   "/careers": "2026-11-25",
   "/faq": "2026-12-04",
@@ -46,5 +47,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: blogDate(post.modifiedDate ?? post.publishDate),
   }));
 
-  return [...pages, ...posts];
+  // Case study pages were added on 4 Dec 2026.
+  const caseStudies = CASE_STUDY_PAGES.map((c) => ({
+    url: `${BASE_URL}/case-studies/${c.slug}`,
+    lastModified: new Date("2026-12-04T09:00:00+05:30"),
+  }));
+
+  return [...pages, ...caseStudies, ...posts];
 }

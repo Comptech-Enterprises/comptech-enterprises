@@ -32,6 +32,10 @@ export function blogPostTrail(slug: string, title: string): Crumb[] {
   return [HOME, BLOG, { label: title, href: `/blog/${slug}` }];
 }
 
+export function caseStudyTrail(slug: string, title: string): Crumb[] {
+  return [HOME, { label: "Case Studies", href: "/case-studies" }, { label: title, href: `/case-studies/${slug}` }];
+}
+
 export function breadcrumbJsonLd(trail: Crumb[]) {
   return {
     "@context": "https://schema.org",
