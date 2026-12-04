@@ -44,6 +44,153 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "chatgpt-business-profile-verification-guide",
+    shortTitle: "ChatGPT Business Profiles",
+    title: "ChatGPT Business Profiles (OpenAI Business Hub): What They Are, Why They Matter, and How to Verify Yours",
+    metaTitle: "ChatGPT Business Profiles (Business Hub): What They Are & How to Verify Yours",
+    excerpt:
+      "Learn what ChatGPT Business Profiles (OpenAI Business Hub) are, why they matter for AI search visibility, and how to claim and verify your business step-by-step.",
+    metaDescription:
+      "Learn what ChatGPT Business Profiles (OpenAI Business Hub) are, why they matter for AI search visibility, and how to claim and verify your business step-by-step.",
+    category: "GEO & Search",
+    publishDate: "Dec 04, 2026",
+    readTime: "6 min read",
+    coverImage: "/blog/chatgpt-business-profile-verification-guide.webp",
+    coverWidth: 1280,
+    coverHeight: 720,
+    coverAlt: "ChatGPT Business Profile verification guide: how to claim and verify your business in OpenAI Business Hub",
+    tags: ["ChatGPT Business Profile", "OpenAI Business Hub", "Verify Business on ChatGPT", "GEO", "AI Search Visibility"],
+    faqs: [
+      {
+        q: "What is a ChatGPT Business Profile?",
+        a: "A ChatGPT Business Profile, managed through OpenAI's Business Hub (chatgpt.com/business-hub), is an official, verified listing that lets companies control how ChatGPT represents their brand, products, services, operating hours, and contact details.",
+      },
+      {
+        q: "Is a ChatGPT Business Profile free?",
+        a: "Yes. Claiming, verifying, and managing your business listing through OpenAI's Business Hub is free for eligible businesses.",
+      },
+      {
+        q: "Does verifying my ChatGPT Business Profile guarantee #1 rankings in ChatGPT?",
+        a: "No. Verification ensures ChatGPT has accurate, official facts about your business, but it does not boost rankings on its own. To appear more frequently in AI recommendations, you need Generative Engine Optimization (GEO)—including structured schema markup, authoritative third-party citations, and clear, quotable service pages.",
+      },
+      {
+        q: "How long does ChatGPT Business Profile verification take?",
+        a: "DNS and email ownership checks typically clear within minutes to a few hours, while the Persona identity verification review usually completes within 24 to 48 hours.",
+      },
+    ],
+    author: {
+      name: "Rohit Sharma",
+      role: "Head of Growth & GEO Strategy",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      bio: "Specialist in AI entity knowledge graph optimization and LLM citation mechanics.",
+    },
+    content: `
+<p class="lead">
+  <strong>A ChatGPT Business Profile&mdash;managed through OpenAI&rsquo;s Business Hub (chatgpt.com/business-hub)&mdash;is an official, verified listing that lets companies control how ChatGPT represents their brand, products, services, and contact details.</strong> Similar to Google Business Profile for traditional search, claiming your ChatGPT Business Profile ensures AI answer engines cite accurate, first-party facts rather than outdated third-party scrapes.
+</p>
+<p>
+  As millions of buyers shift from typing keywords into Google to asking ChatGPT for vendor recommendations, having a verified profile has become a foundational step in <strong>Generative Engine Optimization (GEO)</strong>.
+</p>
+
+<h2 id="what-is-a-chatgpt-business-profile">What Is a ChatGPT Business Profile?</h2>
+<p>
+  OpenAI&rsquo;s <strong>Business Hub</strong> is a centralized portal inside ChatGPT where businesses can claim existing auto-generated listings or create new profiles. Once verified, you receive an official <strong>verified checkmark</strong> and a dashboard to manage your company&rsquo;s core facts.
+</p>
+<p>Unlike traditional directories, ChatGPT uses this structured, first-party data to ground its conversational answers when users ask questions like:</p>
+<ul>
+  <li><em>&ldquo;What does [Your Company] do?&rdquo;</em></li>
+  <li><em>&ldquo;What are [Your Company]&rsquo;s operating hours or service areas?&rdquo;</em></li>
+  <li><em>&ldquo;Where can I buy [Product/Service]?&rdquo;</em></li>
+</ul>
+<p>
+  <strong>Important note:</strong> Claiming your profile guarantees <strong>factual accuracy</strong>, not paid placement. OpenAI explicitly states that verification does not manually override ChatGPT&rsquo;s organic recommendation rankings&mdash;which is why pairing your profile with strong <strong>GEO and entity optimization</strong> remains essential.
+</p>
+
+<h2 id="why-a-chatgpt-business-profile-is-useful">Why Is a ChatGPT Business Profile Useful for Your Business?</h2>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Benefit</th><th>What it does for your brand</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Eliminates AI hallucinations</strong></td><td>Prevents ChatGPT from pulling outdated pricing, wrong phone numbers, or closed office addresses from old web scrapes.</td></tr>
+    <tr><td><strong>28-day engagement insights</strong></td><td>Unlocks analytics showing how often ChatGPT mentions your business and how many users click through to your website.</td></tr>
+    <tr><td><strong>Direct product and service feeds</strong></td><td>Lets eligible businesses upload structured catalogs, return policies, and service descriptions directly to OpenAI.</td></tr>
+    <tr><td><strong>Conversational business agents</strong></td><td>Eligible e-commerce and online service brands can configure custom agents inside ChatGPT to answer customer inquiries.</td></tr>
+    <tr><td><strong>Higher buyer trust</strong></td><td>Displays a verified badge, signaling to AI-assisted shoppers and B2B buyers that your company information is official.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="how-to-claim-and-verify">Step-by-Step: How to Claim and Verify Your ChatGPT Business Profile</h2>
+<p>
+  Before starting, prepare a <strong>permanent company email</strong> (avoid personal Gmail accounts), access to your <strong>domain DNS settings</strong> (Cloudflare, GoDaddy, Hostinger, etc.), and a <strong>government-issued ID</strong> for the final security check.
+</p>
+
+<h3 id="step-1">Step 1: Access the OpenAI Business Hub</h3>
+<ol>
+  <li>Log in to your primary work account at <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">chatgpt.com</a>.</li>
+  <li>Open the left sidebar and select <strong>Business Hub</strong>, or navigate directly to chatgpt.com/business-hub.</li>
+</ol>
+
+<h3 id="step-2">Step 2: Search for and Claim Your Listing</h3>
+<ol>
+  <li>Enter your exact business name in the Business Hub search bar.</li>
+  <li><strong>If your business appears:</strong> Select the matching listing (OpenAI auto-generates many profiles from public business registries and maps data).</li>
+  <li><strong>If your business does not appear:</strong> Select the option to create a new profile if your business category and region are eligible.</li>
+</ol>
+
+<h3 id="step-3">Step 3: Complete Ownership Verification</h3>
+<p>To prove you are authorized to represent the company, complete one of the ownership checks offered for your listing:</p>
+<ul>
+  <li><strong>Website domain (DNS TXT record):</strong> Copy the unique TXT record provided by OpenAI and add it to your domain&rsquo;s DNS settings.</li>
+  <li><strong>Official business email:</strong> Receive a verification code at a corporate email address matching your company domain.</li>
+  <li><strong>Business phone:</strong> Receive an automated SMS or voice call with a one-time code.</li>
+  <li><strong>Shopify integration:</strong> E-commerce brands on Shopify can connect and verify their store directly from the dashboard.</li>
+</ul>
+
+<h3 id="step-4">Step 4: Pass Identity Verification (Persona ID Check)</h3>
+<p>Once your ownership claim is reviewed, OpenAI requires a personal identity check&mdash;typically processed through <strong>Persona</strong>&mdash;to prevent profile hijacking:</p>
+<ol>
+  <li>Follow the prompt to upload a valid <strong>government-issued ID</strong>.</li>
+  <li>Complete the quick selfie/liveness check if requested.</li>
+  <li>Once approved, your profile receives its <strong>verified badge</strong>, unlocking full editing rights, product feeds, and 28-day insights.</li>
+</ol>
+
+<h3 id="step-5">Step 5: Optimize Your Profile for GEO</h3>
+<p>After verification, immediately populate every available field:</p>
+<ul>
+  <li>Write a clear, <strong>30&ndash;45 word summary</strong> of what your company does and who you serve.</li>
+  <li>Add your exact <strong>website URL, operating hours, and service locations</strong>.</li>
+  <li>Ensure your website&rsquo;s <strong>Organization JSON-LD schema</strong> and <code>sameAs</code> links match your ChatGPT Business Profile word-for-word to reinforce entity trust across all AI engines.</li>
+</ul>
+
+<h2 id="faqs">Frequently Asked Questions (FAQ)</h2>
+<h3>What is a ChatGPT Business Profile?</h3>
+<p>A ChatGPT Business Profile, managed through OpenAI&rsquo;s Business Hub (chatgpt.com/business-hub), is an official, verified listing that lets companies control how ChatGPT represents their brand, products, services, operating hours, and contact details.</p>
+
+<h3>Is a ChatGPT Business Profile free?</h3>
+<p>Yes. Claiming, verifying, and managing your business listing through OpenAI&rsquo;s Business Hub is free for eligible businesses.</p>
+
+<h3>Does verifying my ChatGPT Business Profile guarantee #1 rankings in ChatGPT?</h3>
+<p>No. Verification ensures ChatGPT has accurate, official facts about your business, but it does not boost rankings on its own. To appear more frequently in AI recommendations, you need Generative Engine Optimization (GEO)&mdash;including structured schema markup, authoritative third-party citations, and clear, quotable service pages.</p>
+
+<h3>How long does ChatGPT Business Profile verification take?</h3>
+<p>DNS and email ownership checks typically clear within minutes to a few hours, while the Persona identity verification review usually completes within 24 to 48 hours.</p>
+
+<h2 id="get-help">Need Help Getting Your Business Cited by ChatGPT and AI Search?</h2>
+<p>
+  Claiming your ChatGPT Business Profile is only step one. At <strong>Comptech Enterprises</strong>, we help B2B and enterprise brands build complete <strong>AI Search Visibility (GEO)</strong>&mdash;from structured JSON-LD entity graphing and crawler optimization to custom <strong>Autonomous AI Agents</strong> that convert AI-referred traffic.
+</p>
+<p>
+  <a href="/contact"><strong>Book a GEO &amp; AI Visibility Audit with Comptech Enterprises &rarr;</strong></a>
+</p>
+<p>
+  Learn more about our <a href="/geo">GEO services</a> or read our guide to <a href="/blog/what-is-geo">what GEO is and how it works</a>.
+</p>
+`,
+  },
+  {
     slug: "what-is-rag",
     shortTitle: "What Is RAG?",
     title: "What Is RAG (Retrieval-Augmented Generation)? A Business Guide",
