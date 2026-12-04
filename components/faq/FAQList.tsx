@@ -78,11 +78,14 @@ export function FAQList({
                 </button>
               </Heading>
 
+              {/* Every answer stays rendered (so crawlers see it); closed ones are collapsed with CSS and made inert. */}
               <div
                 id={`${idPrefix}-answer-${i + 1}`}
-                hidden={!expanded}
-                className="pt-4 sm:pl-[4.5rem]"
+                inert={!expanded}
+                className={`grid transition-[grid-template-rows] duration-300 ease-out ${expanded ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
               >
+               <div className="min-h-0 overflow-hidden">
+                <div className="pt-4 sm:pl-[4.5rem]">
                 <div className="space-y-3 border-t border-gray-200/70 pt-4 text-[15px] leading-relaxed text-gray-600 sm:text-base">
                   <p>{a}</p>
                   {blocks && <FAQAnswerBlocks blocks={blocks} />}
@@ -94,6 +97,8 @@ export function FAQList({
                     </p>
                   ))}
                 </div>
+                </div>
+               </div>
               </div>
             </article>
           </RevealWrapper>

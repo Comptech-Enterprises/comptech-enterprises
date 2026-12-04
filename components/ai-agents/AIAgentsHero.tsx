@@ -156,7 +156,9 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
 
       {/* ── 4. Main Storytelling Content (Center Stack) ── */}
       <div className="relative z-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center justify-center my-auto w-full">
-        <AnimatePresence mode="wait">
+        {/* The one real H1: the full headline is always in the server HTML. The animated lines below are visual only. */}
+        <h1 className="sr-only">From cold list to warm conversation — fully automated</h1>
+        <AnimatePresence mode="wait" initial={false}>
           {/* STEP 1 */}
           {stage === 0 && (
             <motion.div
@@ -167,7 +169,7 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
               transition={{ duration: 0.3, ease: "easeOut" }}
               className="px-2 sm:px-4"
             >
-              <h1
+              <p aria-hidden="true"
                 className="font-display font-extrabold text-gray-900 tracking-tight"
                 style={{
                   fontSize: "clamp(2rem, 6.5vw, 5.2rem)",
@@ -176,7 +178,7 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
                 }}
               >
                 From cold list
-              </h1>
+              </p>
             </motion.div>
           )}
 
@@ -190,7 +192,7 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
               transition={{ duration: 0.3, ease: "easeOut" }}
               className="px-2 sm:px-4"
             >
-              <h1
+              <p aria-hidden="true"
                 className="font-display font-extrabold text-gray-900 tracking-tight"
                 style={{
                   fontSize: "clamp(2rem, 6.5vw, 5.2rem)",
@@ -199,7 +201,7 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
                 }}
               >
                 to warm conversation,
-              </h1>
+              </p>
             </motion.div>
           )}
 
@@ -213,7 +215,8 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
               className="flex flex-col items-center w-full"
             >
               {/* Main Headline */}
-              <motion.h1
+              <motion.p
+                aria-hidden="true"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: 0.1 }}
@@ -234,7 +237,7 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
                 >
                   fully automated
                 </span>
-              </motion.h1>
+              </motion.p>
 
               {/* Subtitle */}
               <motion.p

@@ -148,7 +148,9 @@ export function SocialMediaHero({ onBookLiveDemo }: SocialMediaHeroProps = {}) {
 
       {/* Main Storytelling Content */}
       <div className="relative z-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center justify-center my-auto w-full">
-        <AnimatePresence mode="wait">
+        {/* The one real H1: the full headline is always in the server HTML. The animated lines below are visual only. */}
+        <h1 className="sr-only">From raw ideas to viral engagement — fully automated</h1>
+        <AnimatePresence mode="wait" initial={false}>
           {/* STEP 1 */}
           {stage === 0 && (
             <motion.div
@@ -159,7 +161,7 @@ export function SocialMediaHero({ onBookLiveDemo }: SocialMediaHeroProps = {}) {
               transition={{ duration: 0.3, ease: "easeOut" }}
               className="px-2 sm:px-4"
             >
-              <h1
+              <p aria-hidden="true"
                 className="font-display font-extrabold text-gray-900 tracking-tight"
                 style={{
                   fontSize: "clamp(2rem, 6.5vw, 5.2rem)",
@@ -168,7 +170,7 @@ export function SocialMediaHero({ onBookLiveDemo }: SocialMediaHeroProps = {}) {
                 }}
               >
                 From raw ideas
-              </h1>
+              </p>
             </motion.div>
           )}
 
@@ -182,7 +184,7 @@ export function SocialMediaHero({ onBookLiveDemo }: SocialMediaHeroProps = {}) {
               transition={{ duration: 0.3, ease: "easeOut" }}
               className="px-2 sm:px-4"
             >
-              <h1
+              <p aria-hidden="true"
                 className="font-display font-extrabold text-gray-900 tracking-tight"
                 style={{
                   fontSize: "clamp(2rem, 6.5vw, 5.2rem)",
@@ -191,7 +193,7 @@ export function SocialMediaHero({ onBookLiveDemo }: SocialMediaHeroProps = {}) {
                 }}
               >
                 to viral engagement,
-              </h1>
+              </p>
             </motion.div>
           )}
 
@@ -204,7 +206,8 @@ export function SocialMediaHero({ onBookLiveDemo }: SocialMediaHeroProps = {}) {
               transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
               className="flex flex-col items-center w-full"
             >
-              <motion.h1
+              <motion.p
+                aria-hidden="true"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: 0.1 }}
@@ -225,7 +228,7 @@ export function SocialMediaHero({ onBookLiveDemo }: SocialMediaHeroProps = {}) {
                 >
                   fully automated
                 </span>
-              </motion.h1>
+              </motion.p>
 
               <motion.p
                 initial={{ opacity: 0, y: 15 }}

@@ -17,6 +17,7 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://comptech.in"),
+  robots: { index: true, follow: true },
   title: {
     default: "Comptech Enterprises | AI Agents, Solutions & Training for Business",
     template: "%s | Comptech Enterprises",
