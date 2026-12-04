@@ -56,9 +56,10 @@ export const BLOG_POSTS: BlogPost[] = [
     publishDate: "Dec 04, 2026",
     readTime: "6 min read",
     coverImage: "/blog/chatgpt-business-profile-verification-guide.webp",
-    coverWidth: 1280,
-    coverHeight: 720,
-    coverAlt: "ChatGPT Business Profile verification guide: how to claim and verify your business in OpenAI Business Hub",
+    coverWidth: 1194,
+    coverHeight: 670,
+    coverAlt:
+      "Introducing Businesses in ChatGPT graphic with the verified badge for a ChatGPT Business Profile in OpenAI Business Hub",
     tags: ["ChatGPT Business Profile", "OpenAI Business Hub", "Verify Business on ChatGPT", "GEO", "AI Search Visibility"],
     faqs: [
       {
