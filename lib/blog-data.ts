@@ -13,6 +13,8 @@ export interface BlogPost {
   content: string;
   category: "AI Education" | "Product Updates" | "AI Research" | "GEO & Search" | "Engineering & Infrastructure" | "Guides & Tutorials";
   publishDate: string;
+  /** Set when the article was edited after publishing; used for sitemap lastmod. */
+  modifiedDate?: string;
   readTime: string;
   author: {
     name: string;
@@ -260,6 +262,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Learn what Generative Engine Optimization (GEO) is, how it works, and how to get your brand cited by ChatGPT, Perplexity, and Google Gemini in 2026.",
     category: "GEO & Search",
     publishDate: "Nov 12, 2026",
+    modifiedDate: "Nov 24, 2026",
     readTime: "9 min read",
     coverImage: "/blog/what-is-geo-generative-engine-optimization.webp",
     coverWidth: 1280,

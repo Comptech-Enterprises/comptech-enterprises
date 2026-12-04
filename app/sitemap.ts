@@ -3,43 +3,48 @@ import { BLOG_POSTS } from "@/lib/blog-data";
 
 const BASE_URL = "https://comptech.in";
 
+/**
+ * Last real content change per page (YYYY-MM-DD, India time). Update the date when a page's content
+ * changes; do not use the build time, because Google ignores lastmod values that are always "now".
+ * Blog posts use their own modified or publish date.
+ */
+const PAGE_LAST_MODIFIED: Record<string, string> = {
+  "/": "2026-11-27",
+  "/ai-solutions": "2026-11-25",
+  "/geo": "2026-11-27",
+  "/ai-agents": "2026-12-04",
+  "/social-media-ai-agent": "2026-12-04",
+  "/blog": "2026-11-18",
+  "/services": "2026-11-18",
+  "/case-studies": "2026-11-18",
+  "/partners": "2026-11-18",
+  "/careers": "2026-11-25",
+  "/faq": "2026-12-04",
+  "/contact": "2026-11-27",
+  "/privacy": "2026-11-18",
+  "/terms": "2026-11-18",
+};
+
+/** "Nov 13, 2026" -> Date at 09:00 India time, matching the dates used in the blog structured data. */
+function blogDate(label: string): Date {
+  const parsed = new Date(label);
+  if (Number.isNaN(parsed.getTime())) return new Date(PAGE_LAST_MODIFIED["/blog"]);
+  const y = parsed.getFullYear();
+  const m = String(parsed.getMonth() + 1).padStart(2, "0");
+  const d = String(parsed.getDate()).padStart(2, "0");
+  return new Date(`${y}-${m}-${d}T09:00:00+05:30`);
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-
-  const staticRoutes: {
-    path: string;
-    changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
-    priority: number;
-  }[] = [
-    { path: "/", changeFrequency: "weekly", priority: 1.0 },
-    { path: "/ai-solutions", changeFrequency: "monthly", priority: 0.9 },
-    { path: "/geo", changeFrequency: "monthly", priority: 0.9 },
-    { path: "/ai-agents", changeFrequency: "monthly", priority: 0.9 },
-    { path: "/social-media-ai-agent", changeFrequency: "monthly", priority: 0.8 },
-    { path: "/blog", changeFrequency: "daily", priority: 0.9 },
-    { path: "/services", changeFrequency: "monthly", priority: 0.8 },
-    { path: "/case-studies", changeFrequency: "monthly", priority: 0.8 },
-    { path: "/partners", changeFrequency: "monthly", priority: 0.7 },
-    { path: "/careers", changeFrequency: "monthly", priority: 0.7 },
-    { path: "/faq", changeFrequency: "monthly", priority: 0.7 },
-    { path: "/contact", changeFrequency: "yearly", priority: 0.6 },
-    { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
-    { path: "/terms", changeFrequency: "yearly", priority: 0.3 },
-  ];
-
-  const blogRoutes = BLOG_POSTS.map((post) => ({
-    url: `${BASE_URL}/blog/${post.slug}`,
-    lastModified,
-    changeFrequency: "monthly" as const,
-    priority: 0.8,
-  }));
-
-  const mappedStatic = staticRoutes.map(({ path, changeFrequency, priority }) => ({
+  const pages = Object.entries(PAGE_LAST_MODIFIED).map(([path, date]) => ({
     url: `${BASE_URL}${path}`,
-    lastModified,
-    changeFrequency,
-    priority,
+    lastModified: new Date(`${date}T09:00:00+05:30`),
   }));
 
-  return [...mappedStatic, ...blogRoutes];
+  const posts = BLOG_POSTS.map((post) => ({
+    url: `${BASE_URL}/blog/${post.slug}`,
+    lastModified: blogDate(post.modifiedDate ?? post.publishDate),
+  }));
+
+  return [...pages, ...posts];
 }
