@@ -15,6 +15,8 @@ export const metadata: Metadata = {
   description:
     "Authorized OEM hardware partner for Dell, HP, Lenovo, Apple, Intel, NVIDIA, and Cisco. Genuine enterprise servers, storage, PCs, networking, and CCTV.",
   alternates: pageAlternates("/hardware"),
+  // Comptech is positioned as an AI company: keep this page out of search results (links still work).
+  robots: { index: false },
 };
 
 const HARDWARE_PILLARS = [
