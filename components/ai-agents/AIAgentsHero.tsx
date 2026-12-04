@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ArrowRight } from "lucide-react";
 
@@ -260,9 +261,15 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
                 transition={{ duration: 0.35 }}
                 className="mt-7 sm:mt-9"
               >
-                <button
-                  type="button"
-                  onClick={onBookLiveDemo}
+                <Link
+                  href="/contact#quote"
+                  onClick={(e) => {
+                    // With JavaScript the demo form opens in a popup; without it the link goes to the contact form.
+                    if (onBookLiveDemo) {
+                      e.preventDefault();
+                      onBookLiveDemo();
+                    }
+                  }}
                   className="inline-flex items-center gap-2.5 rounded-2xl px-8 sm:px-9 py-3.5 sm:py-4 font-bold text-sm sm:text-base text-white shadow-xl hover:scale-105 active:scale-95 transition-all duration-200 cursor-pointer"
                   style={{
                     background: "linear-gradient(135deg, #5C0F26 0%, #E8435A 100%)",
@@ -270,7 +277,7 @@ export function AIAgentsHero({ onBookLiveDemo }: AIAgentsHeroProps = {}) {
                   }}
                 >
                   Book a Live Demo <ArrowRight size={17} />
-                </button>
+                </Link>
               </motion.div>
             </motion.div>
           )}

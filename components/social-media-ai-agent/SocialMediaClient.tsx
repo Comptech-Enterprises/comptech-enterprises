@@ -13,8 +13,28 @@ import {
 } from "lucide-react";
 import { AgentVideoPlayer } from "@/components/ai-agents/AgentVideoPlayer";
 import Link from "next/link";
+import type { LucideIcon } from "lucide-react";
 
-const OTHER_AGENTS = [
+/** Link to the agent page, or a plain card while the agent has no page yet ("Coming Soon"). */
+function CardLink({ href, children }: { href?: string; children: React.ReactNode }) {
+  return href ? (
+    <Link href={href} className="block h-full">
+      {children}
+    </Link>
+  ) : (
+    <div className="block h-full">{children}</div>
+  );
+}
+
+const OTHER_AGENTS: {
+  id: string;
+  icon: LucideIcon;
+  title: string;
+  description: string;
+  status: string;
+  href?: string;
+  gradient: string;
+}[] = [
   {
     id: "sales-agent",
     icon: Bot,
@@ -32,7 +52,6 @@ const OTHER_AGENTS = [
     description:
       "Coordinates scheduling, sends agendas, takes comprehensive meeting notes, extracts action items, and follows up — automatically.",
     status: "Coming Soon",
-    href: "#",
     gradient: "from-violet-500 to-purple-600",
   },
 ];
@@ -77,9 +96,15 @@ export function SocialMediaClient({ onBookLiveDemo }: SocialMediaClientProps = {
 
           {/* Call to Action */}
           <div className="mt-8 sm:mt-12 flex items-center justify-center">
-            <button
-              type="button"
-              onClick={onBookLiveDemo}
+            <Link
+                  href="/contact#quote"
+                  onClick={(e) => {
+                    // With JavaScript the demo form opens in a popup; without it the link goes to the contact form.
+                    if (onBookLiveDemo) {
+                      e.preventDefault();
+                      onBookLiveDemo();
+                    }
+                  }}
               className="inline-flex items-center gap-2.5 px-8 sm:px-9 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold text-white transition-all duration-200 hover:scale-105 active:scale-95 shadow-xl cursor-pointer"
               style={{
                 background: "linear-gradient(135deg, #5C0F26, #E8435A)",
@@ -87,7 +112,7 @@ export function SocialMediaClient({ onBookLiveDemo }: SocialMediaClientProps = {
               }}
             >
               Book a Live Demo <ArrowRight size={17} />
-            </button>
+            </Link>
           </div>
         </div>
       </section>
@@ -140,7 +165,7 @@ export function SocialMediaClient({ onBookLiveDemo }: SocialMediaClientProps = {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.15 }}
               >
-                <Link href={agent.href} className="block h-full">
+                <CardLink href={agent.href}>
                   <div className="glass-card rounded-2xl p-7 sm:p-9 h-full relative transition-all duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
                     {/* Status badge */}
                     <div className="absolute top-5 right-5">
@@ -161,7 +186,7 @@ export function SocialMediaClient({ onBookLiveDemo }: SocialMediaClientProps = {
                       {agent.description}
                     </p>
                   </div>
-                </Link>
+                </CardLink>
               </motion.div>
             ))}
           </div>
