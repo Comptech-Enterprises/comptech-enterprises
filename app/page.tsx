@@ -4,27 +4,39 @@ import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/home/Hero";
 import { AISection } from "@/components/home/AISection";
 import { HomeAIAgentsSection } from "@/components/home/HomeAIAgentsSection";
-import { WhatWeDelivered, CertifiedWith } from "@/components/home/PartnersStrip";
-import { ServicesSection } from "@/components/home/ServicesSection";
+import { ClientLogos } from "@/components/home/ClientLogos";
+import { WhatWeDelivered } from "@/components/home/PartnersStrip";
+import {
+  PositioningSection,
+  DataSecuritySection,
+  ProcessSection,
+  CapabilitiesSection,
+  IndustriesSection,
+  WhyComptechSection,
+  ITInfraSection,
+  CaseStudyCardsSection,
+} from "@/components/home/HomeSections";
 import { Testimonials } from "@/components/home/Testimonials";
 import { ContactSection } from "@/components/home/ContactSection";
 import { FAQSection } from "@/components/faq/FAQSection";
-import { HOME_FAQS } from "@/lib/faqs";
+import { HOME_PAGE_FAQS, HOME_FAQ_INTRO } from "@/lib/homepage";
 import { PageThread } from "@/components/ui/PageThread";
 import { pageAlternates } from "@/lib/seo";
 
+const TITLE = "AI Development Company & Enterprise AI Solutions | Comptech";
+const DESCRIPTION =
+  "Comptech builds custom AI agents, AI software and workflow automation for enterprises, and trains teams to use them. Enterprise IT partner since 1996.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Comptech Enterprises | AI Agents, Solutions & Training for Business" },
-  description:
-    "Custom AI agents, automation, GEO services, and AI training for business and tech teams. Enterprise IT support worldwide.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: pageAlternates("/"),
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: "Comptech Enterprises",
-    title: "Comptech Enterprises | AI Agents, Solutions & Training for Business",
-    description:
-      "Custom AI agents, automation, GEO services, and AI training for business and tech teams. Enterprise IT support worldwide.",
+    title: TITLE,
+    description: DESCRIPTION,
     images: [{ url: "/images/logo.webp" }],
   },
 };
@@ -34,34 +46,52 @@ export default function HomePage() {
     <>
       <Navbar />
       <main className="glass-mesh-page">
-        {/* 1. Hero / Animation Video */}
+        {/* 1. Hero (static) */}
         <Hero />
 
-        {/* 2. Tailored AI Solutions Section */}
+        {/* 2. Client logos */}
+        <ClientLogos />
+
+        {/* 3. Positioning */}
+        <PositioningSection />
+
+        {/* 4. Services */}
         <AISection />
 
-        {/* 3. 3 Flagship AI Agents */}
+        {/* 5. AI agents */}
         <HomeAIAgentsSection />
 
-        {/* 4. What We Have Delivered */}
+        {/* 6. Results: stats + client quotes */}
         <WhatWeDelivered />
-
-        {/* 5. Certified With (Logos + Names) */}
-        <CertifiedWith />
-
-        {/* 6. Core IT Services */}
-        <ServicesSection />
-
+        <CaseStudyCardsSection />
         <div className="relative">
           <PageThread />
           <Testimonials />
-          <ContactSection />
         </div>
 
-        <FAQSection
-          items={HOME_FAQS}
-          intro="Straight answers about custom AI agents, GEO, adopting AI without a technical team, and how to get started."
-        />
+        {/* 7. Data security */}
+        <DataSecuritySection />
+
+        {/* 8. Process */}
+        <ProcessSection />
+
+        {/* 9. Capabilities and platforms */}
+        <CapabilitiesSection />
+
+        {/* 10. Industries */}
+        <IndustriesSection />
+
+        {/* 11. Why Comptech */}
+        <WhyComptechSection />
+
+        {/* 12. IT infrastructure */}
+        <ITInfraSection />
+
+        {/* FAQs, then the closing call to action */}
+        <FAQSection items={HOME_PAGE_FAQS} intro={HOME_FAQ_INTRO} />
+
+        {/* 13. Closing call to action */}
+        <ContactSection />
       </main>
       <Footer />
     </>

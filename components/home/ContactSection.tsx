@@ -5,14 +5,16 @@ import { ArrowRight, Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { COMPANY } from "@/lib/constants";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { trackEvent } from "@/lib/analytics";
+import Link from "next/link";
+import { FreeAuditButton } from "@/components/ui/FreeAuditButton";
 
 const inputClass =
   "w-full rounded-2xl px-4 py-3 text-sm focus:ring-2 focus:ring-blue-500/20 outline-none transition-all"
   + " bg-white/40 backdrop-blur-md border border-white/50 focus:border-blue-400 focus:bg-white/60";
 
 const CONTACT_METHODS = [
-  { Icon: Phone,         label: "Call Us",   value: COMPANY.phone,        sub: "Open 24/7"         },
-  { Icon: Mail,          label: "Email",     value: COMPANY.email,        sub: "Response in 2 hrs" },
+  { Icon: Phone,         label: "Call Us",   value: COMPANY.phone,        sub: "Open 24 hours, 7 days a week" },
+  { Icon: Mail,          label: "Email",     value: COMPANY.email,        sub: "Reply within 2 business hours" },
   { Icon: MessageCircle, label: "WhatsApp",  value: COMPANY.phone,        sub: "Quick queries"     },
   { Icon: MapPin,        label: "Office",    value: COMPANY.address,      sub: "Schedule a visit"  },
 ];
@@ -40,14 +42,30 @@ export function ContactSection() {
             className="font-display font-extrabold text-gray-900 tracking-tight mt-3"
             style={{ fontSize: "clamp(1.9rem, 3.5vw, 2.8rem)" }}
           >
-            Looking for AI solutions or IT support?{" "}
+            Let&apos;s Build{" "}
             <span className="text-transparent bg-clip-text" style={{ backgroundImage: "linear-gradient(135deg, #5C0F26, #E8435A)" }}>
-              Let&apos;s talk.
+              Your Next AI Solution
             </span>
           </h2>
-          <p className="mt-3 text-base text-gray-500 max-w-xl leading-relaxed">
-            Tell us what&apos;s eating your team&apos;s time. We&apos;ll show you exactly what we&apos;d build.
+          <p className="mt-3 text-base text-gray-500 max-w-2xl leading-relaxed">
+            Tell us which task eats up your team&apos;s week. In a free AI audit, we&apos;ll show you what we&apos;d build, how long it would take and what it would cost.
           </p>
+          <div className="mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4">
+            <FreeAuditButton
+              source="Homepage Closing CTA - Free AI Audit Popup"
+              className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-full px-8 py-4 text-sm font-bold text-white shadow-md transition-all duration-200 hover:scale-105"
+              style={{ background: "linear-gradient(135deg, #5C0F26 0%, #E8435A 100%)", boxShadow: "0 8px 24px rgba(92, 15, 38, 0.25)" }}
+            >
+              Book a Free AI Audit <ArrowRight size={16} />
+            </FreeAuditButton>
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-200 bg-white/80 px-8 py-4 text-sm font-semibold text-gray-700 backdrop-blur-md transition-all duration-200 hover:border-gray-400 hover:bg-white hover:text-gray-900"
+            >
+              Speak to an AI Expert
+            </Link>
+          </div>
+          <p className="mt-4 text-sm text-gray-500">We reply within 2 business hours.</p>
         </div>
 
         {/* Contact methods + form */}

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { HOME_RESULTS } from "@/lib/homepage";
 
 const PARTNERS: { name: string; cert: string; logo: string | null; domain?: string }[] = [
   { name: "Apple",      cert: "Authorized Reseller", logo: "/logo's/apple.webp"       },
@@ -38,12 +39,7 @@ const CERTIFIED_WITH = [
   { name: "NVIDIA",    logo: "/logos/nvidia.svg"    },
 ];
 
-const STATS = [
-  { value: "30",    suffix: "days", label: "Avg. Time to Live AI System"      },
-  { value: "250",   suffix: "hrs",  label: "Work Time Saved"                  },
-  { value: "100",   suffix: "+",    label: "Live Deployments"                 },
-  { value: "$0",    suffix: "",     label: "Cost of Your First AI Audit"      },
-];
+
 
 function PartnerLogo({ name, logo, domain }: { name: string; logo: string | null; domain?: string }) {
   const [errored, setErrored] = useState(false);
@@ -82,15 +78,15 @@ export function WhatWeDelivered() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-7">
           <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.24em] mb-2" style={{ color: "#5C0F26" }}>
-            Proven Enterprise Results
+            {HOME_RESULTS.label}
           </p>
           <h2 className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-gray-900 tracking-tight">
-            What We&apos;ve Delivered
+            {HOME_RESULTS.h2}
           </h2>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-          {STATS.map(({ value, suffix, label }) => (
+          {HOME_RESULTS.stats.map(({ value, suffix, label }) => (
             <div key={label} className="glass-card rounded-2xl p-5 sm:p-6 text-center bg-white/80 border border-gray-100/90 shadow-sm hover:shadow-md transition-all">
               <p className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-none mb-1.5" style={{ color: "#5C0F26" }}>
                 {value}<span className="text-xl sm:text-2xl lg:text-3xl">{suffix}</span>

@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": ["LocalBusiness", "ProfessionalService"],
   "name": "Comptech Enterprises",
   "image": "https://comptech.in/images/logo.webp",
   "@id": "https://comptech.in/#localbusiness",
