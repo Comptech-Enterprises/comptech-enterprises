@@ -38,14 +38,17 @@ export function HeroWires() {
 
     const draw = (t: number) => {
       ctx.clearRect(0, 0, w, h);
-      const mid = h * 0.5;
+      // On narrow screens the hero is tall, so size the swing from the width and keep the lines fainter.
+      const small = w < 640;
+      const mid = h * (small ? 0.46 : 0.5);
+      ctx.globalAlpha = small ? 0.55 : 1;
       for (const wire of WIRES) {
         ctx.beginPath();
         ctx.lineWidth = wire.width;
         ctx.strokeStyle = wire.color;
         ctx.lineCap = "round";
         const k = (Math.PI * 2) / (w * wire.wavelength);
-        const amp = h * wire.amp;
+        const amp = Math.min(h, w * 0.7) * wire.amp;
         for (let x = -10; x <= w + 10; x += 6) {
           const y = mid + Math.sin(x * k + wire.phase + t * wire.speed) * amp + Math.sin(x * k * 0.47 + t * wire.speed * 0.6) * amp * 0.5;
           if (x === -10) ctx.moveTo(x, y);

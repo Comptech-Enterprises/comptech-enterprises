@@ -58,9 +58,9 @@ export function Hero() {
           </Link>
         </div>
 
-        <ul className="mx-auto mt-10 flex max-w-4xl flex-wrap items-center justify-center gap-3 text-sm font-semibold text-gray-700">
+        <ul className="mx-auto mt-10 grid max-w-sm grid-cols-2 gap-2.5 text-xs font-semibold text-gray-700 sm:flex sm:max-w-4xl sm:flex-wrap sm:items-center sm:justify-center sm:gap-3 sm:text-sm">
           {HOME_HERO.trust.map((t) => (
-            <li key={t} className="rounded-xl border border-[#5C0F26]/25 bg-white/60 px-4 py-2.5 shadow-sm backdrop-blur-sm">
+            <li key={t} className="flex items-center justify-center rounded-xl border border-[#5C0F26]/25 bg-white/60 px-3 py-2.5 text-center shadow-sm backdrop-blur-sm sm:px-4">
               {t}
             </li>
           ))}
