@@ -38,7 +38,7 @@ export function HeroWires() {
 
     const draw = (t: number) => {
       ctx.clearRect(0, 0, w, h);
-      const mid = h * 0.62;
+      const mid = h * 0.5;
       for (const wire of WIRES) {
         ctx.beginPath();
         ctx.lineWidth = wire.width;
