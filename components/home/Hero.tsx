@@ -2,8 +2,9 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { FreeAuditButton } from "@/components/ui/FreeAuditButton";
 import { HOME_HERO } from "@/lib/homepage";
+import { HeroWires } from "@/components/home/HeroWires";
 
-/** Static hero: everything is visible on first paint, in one frame (no video, no staged reveal). */
+/** Hero text is static and visible on first paint (no video, no staged reveal). The wires behind it are decorative. */
 export function Hero() {
   return (
     <section
@@ -16,6 +17,8 @@ export function Hero() {
         <div className="absolute -left-20 top-1/4 h-[500px] w-[500px] rounded-full opacity-20 blur-3xl" style={{ background: "#5C0F26" }} />
         <div className="absolute bottom-0 right-0 h-[420px] w-[420px] rounded-full opacity-15 blur-3xl" style={{ background: "#1D4ED8" }} />
       </div>
+
+      <HeroWires />
 
       <div className="relative z-10 mx-auto max-w-5xl px-6 pb-14 text-center lg:px-8 lg:pb-20">
         <p className="mx-auto flex items-center justify-center gap-4 text-base font-medium text-gray-600 sm:text-lg">
