@@ -37,8 +37,9 @@ export const metadata: Metadata = {
     siteName: "Comptech Enterprises",
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/images/logo.webp" }],
+    images: [{ url: "/images/og-home.png", width: 1200, height: 630, alt: "Comptech Enterprises: AI Development Company for Modern Enterprises" }],
   },
+  twitter: { card: "summary_large_image", images: ["/images/og-home.png"] },
 };
 
 export default function HomePage() {

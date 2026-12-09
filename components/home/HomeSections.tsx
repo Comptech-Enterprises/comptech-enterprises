@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Briefcase, Car, Check, Factory, GraduationCap, Hotel, ShieldCheck, ShoppingBag } from "lucide-react";
 import { SectionLabel } from "@/components/ui/SectionLabel";
-import { getCaseStudy } from "@/lib/case-studies";
 import {
   HOME_POSITIONING,
   HOME_SECURITY,
@@ -50,7 +49,6 @@ export function PositioningSection() {
 
 /** Section 6 (cards): three case studies, each linking to its own page. */
 export function CaseStudyCardsSection() {
-  const cases = HOME_CASES.slugs.map((slug) => getCaseStudy(slug)).filter((c): c is NonNullable<ReturnType<typeof getCaseStudy>> => Boolean(c));
   return (
     <section className="relative py-8 lg:py-12" aria-label="Case studies">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -61,27 +59,23 @@ export function CaseStudyCardsSection() {
           </Link>
         </div>
         <ul className="grid gap-5 md:grid-cols-3">
-          {cases.map((c) => (
-            <li key={c.slug} className="h-full">
+          {HOME_CASES.cards.map((c) => (
+            <li key={c.client} className="h-full">
               <Link
-                href={`/case-studies/${c.slug}`}
+                href={HOME_CASES.href}
                 className="glass-card group flex h-full flex-col rounded-3xl border border-gray-100/90 bg-white/90 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
               >
-                <span className="mb-3 inline-flex w-fit rounded-full bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">{c.tag}</span>
-                <h3 className="font-display text-lg font-bold leading-snug text-gray-900">{c.title}</h3>
-                <p className="mt-1 text-sm text-gray-400">{c.client}</p>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">{c.excerpt}</p>
-                <dl className="mt-4 grid grid-cols-3 gap-2 text-center">
-                  {c.metrics.map((m) => (
-                    <div key={m.label} className="rounded-xl bg-gray-50 p-2.5">
-                      <dt className="sr-only">{m.label}</dt>
-                      <dd className="font-display text-base font-extrabold leading-tight text-[#5C0F26]">{m.value}</dd>
-                      <p className="mt-0.5 text-[11px] leading-tight text-gray-500" aria-hidden="true">{m.label}</p>
-                    </div>
-                  ))}
-                </dl>
+                <div className="mb-3 flex flex-wrap items-center gap-2">
+                  <span className="inline-flex w-fit rounded-full bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">{c.tag}</span>
+                  {HOME_CASES.isPlaceholder && (
+                    <span className="inline-flex w-fit rounded-full border border-dashed border-gray-300 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-gray-500">Sample</span>
+                  )}
+                </div>
+                <h3 className="font-display text-lg font-bold leading-snug text-gray-900">{c.client}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-gray-600">{c.problem} We built {c.built}</p>
+                <p className="mt-4 rounded-xl bg-gray-50 p-3 text-sm font-semibold leading-snug text-[#5C0F26]">Result: {c.result}</p>
                 <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
-                  Read case study <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  See case studies <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
               </Link>
             </li>
@@ -282,13 +276,19 @@ export function ITInfraSection() {
             </ul>
           </div>
 
-          <div className="mt-8">
+          <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="/services"
               className="inline-flex items-center gap-2 rounded-full px-8 py-3.5 text-sm font-bold text-white shadow-md transition-all duration-200 hover:scale-105"
               style={{ background: "linear-gradient(135deg, #5C0F26 0%, #E8435A 100%)", boxShadow: "0 8px 24px rgba(92, 15, 38, 0.25)" }}
             >
               Explore IT Infrastructure Solutions <ArrowRight size={16} />
+            </Link>
+            <Link
+              href="/hardware"
+              className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-gray-300 hover:bg-gray-50"
+            >
+              Enterprise Hardware <ArrowRight size={16} />
             </Link>
           </div>
         </div>

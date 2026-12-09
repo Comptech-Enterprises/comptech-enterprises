@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { BLOG_POSTS } from "@/lib/blog-data";
 import { CASE_STUDY_PAGES } from "@/lib/case-studies";
+import { AI_SERVICE_PAGES } from "@/lib/ai-services";
 
 const BASE_URL = "https://comptech.in";
 
@@ -10,7 +11,7 @@ const BASE_URL = "https://comptech.in";
  * Blog posts use their own modified or publish date.
  */
 const PAGE_LAST_MODIFIED: Record<string, string> = {
-  "/": "2026-11-27",
+  "/": "2026-12-09",
   "/ai-solutions": "2026-11-25",
   "/geo": "2026-11-27",
   "/ai-agents": "2026-12-04",
@@ -53,5 +54,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date("2026-12-04T09:00:00+05:30"),
   }));
 
-  return [...pages, ...caseStudies, ...posts];
+  const aiServices = AI_SERVICE_PAGES.map((s) => ({
+    url: `${BASE_URL}/${s.slug}`,
+    lastModified: new Date(`${s.lastModified}T09:00:00+05:30`),
+  }));
+
+  return [...pages, ...aiServices, ...caseStudies, ...posts];
 }

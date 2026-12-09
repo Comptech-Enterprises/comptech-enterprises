@@ -23,43 +23,42 @@ export const HOME_POSITIONING = {
 export const HOME_SERVICES = {
   h2: "Our AI Development Services and Solutions",
   intro: "Seven services, one team. Each card links to its own page with scope, examples and what affects the cost.",
-  // Pages for the new services do not exist yet, so they link to /ai-solutions (the doc's fallback).
   items: [
     {
       icon: "bot",
       title: "Custom AI Agent Development",
       desc: "Agents that qualify leads, answer support tickets, read documents and update your systems, so nobody has to copy data between tabs. Built on your data, with a human sign-off wherever it matters.",
-      href: "/ai-solutions#agents",
+      href: "/ai-agent-development-services",
     },
     {
       icon: "code",
       title: "AI Software Development",
       desc: "New AI-powered applications, or AI features added to software you already run. Web, mobile and internal tools, built and maintained by the same team.",
-      href: "/ai-solutions#software",
+      href: "/ai-software-development-services",
     },
     {
       icon: "workflow",
       title: "Enterprise AI Workflow Automation",
       desc: "Automate the repetitive steps between your apps. You decide what the AI handles alone and what needs a person to approve.",
-      href: "/ai-solutions",
+      href: "/ai-workflow-automation",
     },
     {
       icon: "database",
       title: "RAG and LLM Development",
       desc: "Give your team answers from your own documents, policies and data, with the source shown for every answer. We connect GPT, Claude, Gemini or open-source models to the systems you use.",
-      href: "/ai-solutions",
+      href: "/rag-development-services",
     },
     {
       icon: "lock",
       title: "Private LLM Deployment",
       desc: "Run AI on your own servers or private cloud when the data can't leave your network. We can supply and set up the hardware as well, through our Dell, HP and NVIDIA partnerships.",
-      href: "/ai-solutions",
+      href: "/private-llm-deployment",
     },
     {
       icon: "graduation",
       title: "Corporate AI Training and Workshops",
       desc: "Hands-on sessions for leadership, business and technical teams. People leave with AI workflows they can use the next morning, not a slide deck.",
-      href: "/ai-solutions#training",
+      href: "/corporate-ai-training",
     },
     {
       icon: "globe",
@@ -75,7 +74,7 @@ export const HOME_AGENTS = {
   h2Lead: "AI Agents",
   h2Accent: "Built for Real Business Workflows",
   intro:
-    "Not every business needs something built from scratch. Our AI agents come ready to work, and we set them up around your tools and process.",
+    "Not every business needs something built from scratch. Our AI agents come ready to work, and we set them up around your tools and process in about 2 weeks.",
   descriptions: {
     "sales-agent":
       "Qualifies leads on WhatsApp and your website, updates HubSpot or Zoho, and books demos straight into your sales team's calendars.",
@@ -93,7 +92,7 @@ export const HOME_RESULTS = {
     { value: "30", suffix: " days", label: "Average time to a live AI system" },
     { value: "100", suffix: "+", label: "Live deployments" },
     { value: "50", suffix: "+", label: "AI agents deployed" },
-    { value: "250", suffix: " hours", label: "Of work saved" },
+    { value: "250", suffix: " hours", label: "Of work saved per client, each month" },
   ],
 };
 
@@ -111,7 +110,7 @@ export const HOME_SECURITY = {
 export const HOME_PROCESS = {
   h2: "How We Build and Deploy AI Solutions",
   steps: [
-    { title: "Free AI audit", desc: "We spend time with your team, look at how the work gets done and find the two or three tasks where AI would save the most time." },
+    { title: "Free AI audit", desc: "We spend 45 minutes with your team, look at how the work gets done and find the two or three tasks where AI would save the most time." },
     { title: "Plan and quote", desc: "You get a written plan covering what we'll build first, which systems it connects to, the timeline and the cost." },
     { title: "Pilot on real data", desc: "We build the first version for one process and measure it against how that process runs today." },
     { title: "Roll out and train", desc: "Once the pilot proves itself, we connect it to your wider systems and train the people who'll use it." },
@@ -194,7 +193,7 @@ export const HOME_PAGE_FAQS: FAQItem[] = [
   },
   {
     q: "How long does it take to build and launch an AI solution?",
-    a: "Most first systems go live in about 30 days. Larger projects that connect several systems take longer. The biggest factors are how ready your data is and how quickly integrations and approvals move.",
+    a: "Most first systems go live in about 30 days. Larger projects that connect several systems take 2 to 4 months. The biggest factors are how ready your data is and how quickly integrations and approvals move.",
   },
   {
     q: "Is our data safe? Do you send it to OpenAI or other providers?",
@@ -226,15 +225,41 @@ export const HOME_PAGE_FAQS: FAQItem[] = [
   },
   {
     q: "What happens in the free AI audit?",
-    a: "It's a call with someone who builds AI systems, not a salesperson. We look at how your team works, find two or three tasks AI could take over, and give you a rough idea of time saved and cost. There's no obligation to go further.",
+    a: "It's a 45-minute call with someone who builds AI systems, not a salesperson. We look at how your team works, find two or three tasks AI could take over, and give you a rough idea of time saved and cost. There's no obligation to go further.",
   },
 ];
 
 /**
- * The doc asks for three AI case study cards, but gives only [CLIENT] placeholders. Until those arrive these are
- * three real projects that already have their own /case-studies/[slug] pages.
+ * PLACEHOLDER CONTENT. The doc asks for three AI case study cards but supplies only [CLIENT] blanks.
+ * These are anonymous sample cards so the layout can be reviewed. Every name, problem and number below is
+ * invented: replace each card with a real, client-approved AI case study (and point `href` at its
+ * /case-studies/[slug] page) before this goes live. Cards show a visible "Sample" badge until then.
  */
 export const HOME_CASES = {
-  label: "Case studies",
-  slugs: ["municipal-cctv-surveillance", "factory-cloud-migration", "nbfc-core-banking-infrastructure"],
+  label: "AI case studies",
+  isPlaceholder: true,
+  cards: [
+    {
+      tag: "Retail",
+      client: "Mid-size retail group",
+      problem: "Support enquiries piled up across WhatsApp and email.",
+      built: "a support AI agent connected to the helpdesk and product catalogue.",
+      result: "62% of enquiries answered without a person, in the first 60 days",
+    },
+    {
+      tag: "Manufacturing",
+      client: "Industrial components maker",
+      problem: "Staff re-typed purchase orders and invoices into the ERP by hand.",
+      built: "a document-processing workflow with a person approving exceptions.",
+      result: "70% less manual entry time, in the first 45 days",
+    },
+    {
+      tag: "Education",
+      client: "Business school",
+      problem: "Faculty and students were unsure how to use AI in daily work.",
+      built: "a hands-on AI training programme plus a course-questions assistant.",
+      result: "300+ people trained in the first term",
+    },
+  ],
+  href: "/case-studies",
 };

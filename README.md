@@ -59,11 +59,19 @@ Most copy is data, not markup. Edit these files rather than the components:
 | `lib/constants.ts` | Company details (phone, address, hours, WhatsApp), nav links, shared lists |
 | `lib/faqs.ts` | FAQ sets for the other pages, plus the FAQPage JSON-LD builder |
 | `lib/blog-data.ts` | Blog posts (HTML content, covers, FAQs, dates) |
+| `lib/ai-services.ts` | The six AI service pages linked from the homepage services grid (`/ai-agent-development-services`, `/ai-software-development-services`, `/ai-workflow-automation`, `/rag-development-services`, `/private-llm-deployment`, `/corporate-ai-training`) |
 | `lib/case-studies.ts` | Case studies, which also generate the `/case-studies/[slug]` pages |
 | `lib/breadcrumbs.ts` | Breadcrumb trail per route |
 | `lib/seo.ts` | Site URL, canonical and hreflang helpers, service schema |
 
-Items marked `[CLIENT]` in the content doc are left out of the site until Comptech confirms them.
+Items marked `[CLIENT]` in the content doc are left out of the site until Comptech confirms them, with these exceptions.
+
+**Placeholders to replace before this reaches `main`:**
+
+- The three homepage AI case study cards (`HOME_CASES` in `lib/homepage.ts`) are invented samples and show a "Sample" badge. Swap in real, client-approved case studies and set `isPlaceholder` to `false`.
+- The audit length (45 minutes), AI agent setup time (about 2 weeks), larger-project timeline (2 to 4 months) and the "250 hours saved per client, each month" stat use the doc's example values. Confirm them with Comptech.
+
+Still not on the site because they need real input: an AI client testimonial, security standards, pilot pricing, partner tiers and the contact hours.
 
 ## Homepage structure
 
@@ -125,7 +133,7 @@ public/              # Images, logos, videos, llms.txt
 ## Pages
 
 - **Home:** AI development company overview, services, agents, results, process, FAQs
-- **AI Solutions / AI Agents / Social Media AI Agent:** AI service pages
+- **AI Solutions / AI Agents / Social Media AI Agent, plus six service pages:** AI service pages
 - **GEO:** Generative Engine Optimization services
 - **Services:** IT infrastructure, networking, cloud and AMC
 - **Case Studies:** Listing and one page per project
