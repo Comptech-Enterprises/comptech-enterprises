@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Briefcase, Car, Cloud, Factory, GraduationCap, Hotel, KeyRound, FileSearch, BadgeCheck, ShoppingBag } from "lucide-react";
+import { ArrowRight, Briefcase, Car, Check, Factory, GraduationCap, Hotel, ShieldCheck, ShoppingBag } from "lucide-react";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { getCaseStudy } from "@/lib/case-studies";
 import {
@@ -92,33 +92,34 @@ export function CaseStudyCardsSection() {
   );
 }
 
-const SECURITY_ICONS = { cloud: Cloud, key: KeyRound, search: FileSearch, badge: BadgeCheck } as const;
-
-/** Section 7. */
+/** Section 7: heading block on the left, the four points as a checklist on the right (no cards). */
 export function DataSecuritySection() {
   return (
-    <section className="relative py-10 lg:py-14" aria-labelledby="security-title">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="mb-8 max-w-3xl">
+    <section className="relative py-10 lg:py-16" aria-labelledby="security-title">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 lg:grid-cols-[1fr_1.15fr] lg:gap-16 lg:px-8">
+        <div>
+          <span className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl text-white shadow-lg" style={GRAD_BG}>
+            <ShieldCheck size={28} />
+          </span>
           <SectionLabel className="mb-3">Data Security</SectionLabel>
-          <h2 id="security-title" className={H2} style={{ fontSize: "clamp(1.85rem, 3.4vw, 2.8rem)" }}>
+          <h2 id="security-title" className={H2} style={{ fontSize: "clamp(1.9rem, 3.6vw, 3rem)" }}>
             Your Data Stays <span className={GRAD} style={GRAD_BG}>Under Your Control</span>
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-gray-500 sm:text-lg">{HOME_SECURITY.intro}</p>
+          <p className="mt-4 max-w-md text-base leading-relaxed text-gray-600 sm:text-lg">{HOME_SECURITY.intro}</p>
         </div>
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {HOME_SECURITY.items.map((it) => {
-            const Icon = SECURITY_ICONS[it.icon as keyof typeof SECURITY_ICONS];
-            return (
-              <li key={it.title} className="glass-card rounded-3xl border border-gray-100/90 bg-white/85 p-6">
-                <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#FDF4F6] text-[#5C0F26]">
-                  <Icon size={20} />
-                </span>
+
+        <ul className="divide-y divide-[#5C0F26]/10 border-y border-[#5C0F26]/10">
+          {HOME_SECURITY.items.map((it) => (
+            <li key={it.title} className="flex items-start gap-4 py-5">
+              <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#5C0F26] text-white">
+                <Check size={16} strokeWidth={3} />
+              </span>
+              <div>
                 <h3 className="font-display text-lg font-bold text-gray-900">{it.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-600">{it.desc}</p>
-              </li>
-            );
-          })}
+                <p className="mt-1 text-sm leading-relaxed text-gray-600 sm:text-base">{it.desc}</p>
+              </div>
+            </li>
+          ))}
         </ul>
       </div>
     </section>

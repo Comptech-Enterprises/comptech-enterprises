@@ -18,8 +18,10 @@ export function Hero() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-5xl px-6 pb-14 text-center lg:px-8 lg:pb-20">
-        <p className="mx-auto inline-flex items-center rounded-full border border-[#5C0F26]/15 bg-white/70 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#5C0F26] backdrop-blur-md">
-          {HOME_HERO.eyebrow}
+        <p className="mx-auto flex items-center justify-center gap-4 text-base font-medium text-gray-600 sm:text-lg">
+          <span className="hidden h-px w-12 bg-[#5C0F26]/35 sm:block" aria-hidden="true" />
+          <span>{HOME_HERO.eyebrow}</span>
+          <span className="hidden h-px w-12 bg-[#5C0F26]/35 sm:block" aria-hidden="true" />
         </p>
 
         <h1
