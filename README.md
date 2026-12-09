@@ -42,6 +42,13 @@ See `.env.example`. The contact form needs `GOOGLE_SHEET_ID`, `GOOGLE_SERVICE_AC
 - `development` carries unreleased work. Do not merge it into `main` as a whole.
 - Work on a change in its own branch made from `main`, and check it locally before pushing.
 
+### Checking a Vercel preview
+
+- Vercel is **not** used for production. `comptech.in` is served from EC2, so a Vercel result never changes the live site.
+- Each push shows a **Vercel** status on the commit or pull request in GitHub. Open the project's **Deployments** list in the Vercel dashboard (team `comptech1`) and find the deployment for your branch.
+- Preview links are protected by Vercel login, so the person opening one must be a member of the Vercel team.
+- If a Vercel build fails, open its build log. The same code should also pass `npm run build` locally.
+
 ## Where the content lives
 
 Most copy is data, not markup. Edit these files rather than the components:
