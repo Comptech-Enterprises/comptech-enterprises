@@ -58,11 +58,10 @@ export function Hero() {
           </Link>
         </div>
 
-        <ul className="mx-auto mt-10 flex max-w-4xl flex-wrap items-center justify-center gap-x-7 gap-y-2 text-sm font-semibold text-gray-700">
-          {HOME_HERO.trust.map((t, i) => (
-            <li key={t} className="flex items-center gap-7">
-              {i > 0 && <span className="hidden h-1 w-1 rounded-full bg-[#E8435A] sm:inline-block" aria-hidden="true" />}
-              <span>{t}</span>
+        <ul className="mx-auto mt-10 flex max-w-4xl flex-wrap items-center justify-center gap-3 text-sm font-semibold text-gray-700">
+          {HOME_HERO.trust.map((t) => (
+            <li key={t} className="rounded-xl border border-[#5C0F26]/25 bg-white/60 px-4 py-2.5 shadow-sm backdrop-blur-sm">
+              {t}
             </li>
           ))}
         </ul>
