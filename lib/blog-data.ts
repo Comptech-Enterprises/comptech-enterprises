@@ -44,6 +44,268 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "google-search-console-ai-clicks-query-groups-impression-share",
+    shortTitle: "Search Console AI Clicks",
+    title: "Google Search Console Now Reports AI Clicks, Query Groups, and Impression Share: What Businesses Need to Know",
+    metaTitle: "Google Search Console AI Clicks, Query Groups & Impression Share (Dec 2026)",
+    excerpt:
+      "Google Search Console now reports clicks, CTR, query groups and AI impression share for AI Overviews and AI Mode. See what the update means for businesses and how to adapt.",
+    metaDescription:
+      "Google Search Console now reports clicks, CTR, query groups and AI impression share for AI Overviews and AI Mode. Learn what changed and how businesses should respond.",
+    category: "GEO & Search",
+    publishDate: "Dec 11, 2026",
+    readTime: "8 min read",
+    coverImage: "/blog/google-search-console-ai-clicks-query-groups-impression-share.png",
+    coverWidth: 1200,
+    coverHeight: 630,
+    coverAlt:
+      "Google Search Console dashboard showing AI clicks, query groups and impression share metrics for AI Overviews and AI Mode",
+    tags: [
+      "Google Search Console",
+      "AI Impression Share",
+      "Search Console Query Groups",
+      "AI Overviews",
+      "AI Mode",
+      "Google Favorites",
+      "Google Search Profiles",
+      "Generative Engine Optimization",
+    ],
+    faqs: [
+      {
+        q: "What are AI clicks in Google Search Console?",
+        a: "AI clicks are clicks to your site from Google’s AI features, including AI Overviews and AI Mode. Google added clicks and CTR to the generative AI performance report on December 1, 2026; previously the report showed impressions only.",
+      },
+      {
+        q: "What is AI impression share?",
+        a: "AI impression share is the percentage of AI responses for a query group that include at least one link to your site. It indicates how often you are visible within a topic. It is rolling out over the coming weeks.",
+      },
+      {
+        q: "What are query groups in Search Console?",
+        a: "Query groups cluster similar searches into topics. For AI features, they show what users search for when your site appears in an AI answer, without exposing individual queries. They are rolling out over the coming weeks.",
+      },
+      {
+        q: "What is Google Favorites?",
+        a: "Favorites combines Preferred Sources in Search and Follows in Discover. A favorited publisher or creator is surfaced across Top Stories, AI features in Search, and Discover. Existing selections convert automatically.",
+      },
+      {
+        q: "How do I claim a Google Search Profile?",
+        a: "Eligible creators and publishers can claim a profile at profile.google.com/claim. Eligibility depends on audience size, so check the current requirement on Google’s profile page. Claiming a profile does not affect search ranking.",
+      },
+      {
+        q: "Can I separate AI Overviews data from AI Mode data?",
+        a: "Not currently. The generative AI performance report combines AI Overviews and AI Mode.",
+      },
+      {
+        q: "Does Search Console cover ChatGPT, Perplexity, or Gemini?",
+        a: "No. Search Console reports on Google’s own AI features. Visibility in other answer engines must be measured with separate tools or manual monitoring.",
+      },
+      {
+        q: "Does GEO replace SEO?",
+        a: "No. Google says its AI features build on its core Search ranking and quality systems. SEO provides the foundation, and GEO focuses on being understood and cited in AI-generated answers.",
+      },
+    ],
+    author: {
+      name: "Rohit Sharma",
+      role: "Head of Growth & GEO Strategy",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      bio: "Specialist in AI entity knowledge graph optimization and LLM citation mechanics.",
+    },
+    content: `
+<p class="lead">
+  <strong>Google has added click and click-through-rate reporting for AI Overviews and AI Mode to Search Console, alongside new query groups and AI impression share data.</strong> It also merged Preferred Sources and Discover Follows into a single <strong>Favorites</strong> feature and expanded <strong>Search Profiles</strong> worldwide. This guide explains what changed, what is already available, what is still rolling out, and how businesses should respond.
+</p>
+<p>
+  On December 1, 2026, Google announced a set of updates that gives website owners, for the first time, direct measurement of <strong>Google Search Console AI performance</strong>: not just whether content appears in AI-generated answers, but whether those appearances lead to clicks. For organizations investing in search engine optimization (SEO) and Generative Engine Optimization (GEO), this closes a measurement gap that has existed since AI Overviews launched.
+</p>
+
+<h2 id="what-google-announced">What Google Announced on December 1, 2026</h2>
+<p>
+  Google&rsquo;s announcement, published on the official Google blog by Mrinalini Loew, General Manager of Google Search Ecosystem, covers two areas: audience discovery features (Favorites and Search Profiles) and Search Console performance insights.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Update</th><th>Area</th><th>Status as of December 2026</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Favorites</strong></td><td>Audience discovery</td><td>Launching; existing Preferred Sources and Discover follows convert automatically</td></tr>
+    <tr><td><strong>Search Profiles</strong></td><td>Audience discovery</td><td>Rolling out worldwide for eligible creators and publishers</td></tr>
+    <tr><td><strong>Clicks and CTR from AI features</strong></td><td>Search Console</td><td>Available globally from December 1</td></tr>
+    <tr><td><strong>Query groups for AI features</strong></td><td>Search Console</td><td>Rolling out over the coming weeks</td></tr>
+    <tr><td><strong>AI impression share</strong></td><td>Search Console</td><td>Rolling out over the coming weeks</td></tr>
+    <tr><td><strong>Social and video performance reports</strong></td><td>Search Console</td><td>New reports and consolidated dashboard introduced</td></tr>
+    <tr><td><strong>Insights within Search Profiles</strong></td><td>Search Profiles</td><td>Coming soon; not yet launched</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="google-favorites">Google Favorites: One Audience-Loyalty Signal Across Search and Discover</h2>
+<p>
+  <strong>Favorites</strong> is a unified feature that combines Preferred Sources in Search with Follows in Discover. When a person favorites a publisher or creator, that choice applies across Top Stories, AI features in Search, and Discover. Existing Discover follows and Preferred Sources become Favorites automatically.
+</p>
+<p>
+  Google reported that Preferred Sources usage grew more than sevenfold this year and that people were twice as likely to click through to sites they had selected. Google did not publish a baseline for these figures, so they indicate direction rather than absolute scale.
+</p>
+<p>
+  For businesses and publishers, the implication is that repeat audience loyalty now carries across more surfaces, including AI-generated answers. Consistent, trustworthy publishing gives audiences a reason to favorite a source once and see it everywhere.
+</p>
+
+<h2 id="google-search-profiles">Google Search Profiles: Now Available Worldwide</h2>
+<p>
+  <strong>Search Profiles</strong> give eligible creators and publishers a central place in Search to showcase their latest articles, videos, and social posts. After testing in the United States, Canada, India, and Brazil, Google is rolling them out worldwide. Eligible creators and publishers can claim a profile at profile.google.com/claim.
+</p>
+<p>
+  Eligibility is based on audience size. Google lowered the threshold during 2026, and reporting on the December announcement describes a requirement of at least 10,000 followers on YouTube, Instagram, X, or TikTok. Confirm the current requirement on Google&rsquo;s profile page before planning around it.
+</p>
+<p>
+  A profile can include an avatar, bio, website, links to social and video platforms, and pinned content. Claiming one may trigger the creation of a Knowledge Panel, or enhance an existing one. Google&rsquo;s help documentation states that having a Search profile does not affect ranking.
+</p>
+
+<h2 id="ai-clicks-ctr">AI Clicks and Click-Through Rates in Search Console</h2>
+<p>
+  Search Console&rsquo;s generative AI performance report now shows <strong>clicks and click-through rate (CTR)</strong> from Search AI features, including AI Overviews and AI Mode, alongside impressions. The data is available to sites globally. Before this update, the report showed impressions only.
+</p>
+<ul>
+  <li><strong>What is included:</strong> impressions, clicks, CTR, with breakdowns by page, country, device, and date.</li>
+  <li><strong>What is combined:</strong> AI Overviews and AI Mode are reported together. The report does not separate the two.</li>
+  <li><strong>Reporting window:</strong> the dedicated generative AI report began collecting data on May 18, 2026, with no historical backfill.</li>
+</ul>
+<p>
+  Google noted that among sites with daily AI feature impressions, 50% see a higher CTR from those features than from Search overall. Treat this comparison carefully: the main Search results report already includes AI feature traffic, so it is not a clean baseline. A more reliable method is to compare each page&rsquo;s AI CTR against that same page&rsquo;s overall CTR.
+</p>
+<p>
+  Google also stated that nearly a third of clicks from Search AI features go to a site the user has not visited from Search in the past year, and that AI features send billions of clicks to the web every week.
+</p>
+
+<h2 id="query-groups">Query Groups for AI Features</h2>
+<p>
+  <strong>Query groups</strong> organize related searches into topics, showing what users are searching for when a site appears in an AI feature. Google groups queries rather than listing them individually because many AI searches are long, conversational, and unique, and individual queries would not meet privacy standards.
+</p>
+<p>
+  In Search Console Insights, the query groups card separates &ldquo;All search results&rdquo; from &ldquo;Generative AI features.&rdquo; The generative AI view surfaces top groups, groups trending up, and groups trending down. Google describes the rollout as taking place over the coming weeks, so not every property will see it immediately.
+</p>
+
+<h2 id="ai-impression-share">AI Impression Share</h2>
+<p>
+  <strong>AI impression share</strong> shows how often a site appears in AI features for each query group. It is the percentage of AI responses for a query group that include at least one link to the site, out of all AI responses for that group. Industry coverage reports that Insights displays it in five 20-point bands (0&ndash;20% through 80&ndash;100%) and only for query groups with more than 100 impressions. This is also rolling out over the coming weeks.
+</p>
+<p>
+  This is likely the most useful metric for GEO programs. Clicks and CTR describe what happened after an appearance. Impression share describes how often the site is included at all relative to the topic. A query group with high impressions but a low share band signals a topic where users are asking, the site is occasionally cited, and stronger content could win more citations.
+</p>
+
+<h2 id="social-video-reporting">Social and Video Performance Reporting</h2>
+<p>
+  Google introduced new reports and a consolidated dashboard to measure AI Search performance across web, social, and video. Reporting indicates that AI reports extend to verified platform properties such as YouTube, Instagram, TikTok, and X, and that property groups let owners combine a site and its social properties in one view. For brands publishing across formats, this offers a single view of visibility that was previously assembled manually.
+</p>
+
+<h2 id="why-these-updates-matter">Why These Updates Matter for Businesses</h2>
+<p>
+  <strong>Business websites</strong> gain an official way to see whether AI Overviews and AI Mode send them traffic, replacing estimates from third-party tools for Google&rsquo;s AI features.
+</p>
+<p>
+  <strong>Publishers and brands</strong> can see which topics earn AI visibility, which are growing, and which are declining, and can tie loyalty features such as Favorites and Search Profiles to the same audience goals.
+</p>
+<p>
+  <strong>SEO professionals and digital marketing teams</strong> can report AI performance using clicks, CTR, and impression share rather than impressions alone, and can set topic-level goals using query groups.
+</p>
+<p>
+  <strong>Organizations investing in AI Search visibility</strong> now have an official measurement framework for Google&rsquo;s AI features. It does not cover ChatGPT, Perplexity, Gemini, or other answer engines, which still need separate monitoring.
+</p>
+
+<h2 id="seo-vs-geo">Traditional SEO vs GEO in the Evolving Google Search Landscape</h2>
+<p>
+  Generative Engine Optimization complements SEO; it does not replace it. Google has said its generative AI features are built on its core Search ranking and quality systems, so long-standing SEO guidance remains valid. What changes is the outcome being pursued: appearing as a cited source inside a synthesized answer, in addition to ranking as a link.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Dimension</th><th>Traditional SEO</th><th>Generative Engine Optimization (GEO)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Primary goal</strong></td><td>Rank in organic results</td><td>Be cited in AI-generated answers</td></tr>
+    <tr><td><strong>Key metrics</strong></td><td>Position, impressions, clicks</td><td>AI impression share, AI clicks and CTR, citation frequency</td></tr>
+    <tr><td><strong>Content approach</strong></td><td>Keyword-aligned, intent-matched pages</td><td>Answer-first, entity-clear, well-structured content</td></tr>
+    <tr><td><strong>Trust signals</strong></td><td>Links, content quality, technical health</td><td>Consistent entities, credible sources, structured data</td></tr>
+    <tr><td><strong>Measurement in Google</strong></td><td>Search results Performance report</td><td>Generative AI performance report and Insights query groups</td></tr>
+    <tr><td><strong>Scope</strong></td><td>Google Search</td><td>Google AI features plus ChatGPT, Perplexity, Gemini and others</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Strong SEO fundamentals remain the foundation. Pages that are crawlable, helpful, and authoritative are the pool from which AI features draw. GEO adds attention to how clearly a page answers a question, how consistently the brand and its products are described, and whether the content can be understood and quoted without surrounding context.
+</p>
+
+<h2 id="how-businesses-should-adapt">How Businesses Should Adapt</h2>
+<p>The following steps are practical recommendations, not confirmed Google ranking factors.</p>
+<ol>
+  <li><strong>Establish an AI performance baseline in Search Console.</strong> Open the generative AI performance report and review impressions, clicks, and CTR by page. Compare each page&rsquo;s AI CTR with its overall CTR. Because data begins May 18, 2026, start recording monthly snapshots now.</li>
+  <li><strong>Monitor query groups and impression share as they roll out.</strong> When the cards appear in Insights, note the groups that match your products and services and the share band for each. Prioritize high-impression groups with low share, and investigate groups trending down for content that needs updating.</li>
+  <li><strong>Write answer-first, well-structured content.</strong> Open sections with a concise, self-contained answer, define terms on first use, and use descriptive headings that reflect real questions. Content that can be understood on its own is easier for any answer engine to retrieve and cite.</li>
+  <li><strong>Keep entities and structured data consistent.</strong> Use the same name for your organization, products, and services across your site and profiles. Implement structured data that matches visible content, such as Article, Organization, and FAQ markup where the page contains genuine questions and answers.</li>
+  <li><strong>Claim and maintain your Search Profile if eligible.</strong> If you meet the audience requirement, claim the profile, connect your platforms, and keep the bio and pinned content current.</li>
+  <li><strong>Distribute content across the platforms your audience uses.</strong> Verify platform properties in Search Console where available, and maintain consistent messaging across your website, video, and social channels so each reinforces the same topical expertise.</li>
+  <li><strong>Measure beyond Google.</strong> Search Console covers Google&rsquo;s AI features only. Track visibility in ChatGPT, Perplexity, and Gemini separately, and report AI visibility alongside organic search performance. For background on the discipline, see <a href="/blog/what-is-geo">What Is GEO (Generative Engine Optimization)? A Complete Guide for Businesses</a>.</li>
+</ol>
+
+<h2 id="how-comptech-can-help">How Comptech Enterprises Can Help</h2>
+<p>
+  Comptech Enterprises works across AI, Generative Engine Optimization, and enterprise technology. Our <a href="/geo">GEO services</a> help B2B and enterprise brands understand and improve how they appear in AI-powered search, from auditing current visibility to improving content structure, entity consistency, and structured data. The new Search Console data makes the first step more concrete: interpreting query groups and impression share to find where a brand is visible, where it is not, and what to fix first.
+</p>
+<p>
+  <a href="/contact"><strong>Book an AI Search Visibility Audit</strong></a> to review your current position across Google&rsquo;s AI features and other answer engines.
+</p>
+
+<h2 id="faqs">Frequently Asked Questions</h2>
+<h3>What are AI clicks in Google Search Console?</h3>
+<p>AI clicks are clicks to your site from Google&rsquo;s AI features, including AI Overviews and AI Mode. Google added clicks and CTR to the generative AI performance report on December 1, 2026; previously the report showed impressions only.</p>
+
+<h3>What is AI impression share?</h3>
+<p>AI impression share is the percentage of AI responses for a query group that include at least one link to your site. It indicates how often you are visible within a topic. It is rolling out over the coming weeks.</p>
+
+<h3>What are query groups in Search Console?</h3>
+<p>Query groups cluster similar searches into topics. For AI features, they show what users search for when your site appears in an AI answer, without exposing individual queries. They are rolling out over the coming weeks.</p>
+
+<h3>What is Google Favorites?</h3>
+<p>Favorites combines Preferred Sources in Search and Follows in Discover. A favorited publisher or creator is surfaced across Top Stories, AI features in Search, and Discover. Existing selections convert automatically.</p>
+
+<h3>How do I claim a Google Search Profile?</h3>
+<p>Eligible creators and publishers can claim a profile at profile.google.com/claim. Eligibility depends on audience size, so check the current requirement on Google&rsquo;s profile page. Claiming a profile does not affect search ranking.</p>
+
+<h3>Can I separate AI Overviews data from AI Mode data?</h3>
+<p>Not currently. The generative AI performance report combines AI Overviews and AI Mode.</p>
+
+<h3>Does Search Console cover ChatGPT, Perplexity, or Gemini?</h3>
+<p>No. Search Console reports on Google&rsquo;s own AI features. Visibility in other answer engines must be measured with separate tools or manual monitoring.</p>
+
+<h3>Does GEO replace SEO?</h3>
+<p>No. Google says its AI features build on its core Search ranking and quality systems. SEO provides the foundation, and GEO focuses on being understood and cited in AI-generated answers.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+<p>
+  Google&rsquo;s December 2026 updates turn AI Search visibility into something businesses can measure. Clicks and CTR show what AI appearances deliver, query groups show the topics involved, and impression share shows how much of each topic a site holds. Favorites and Search Profiles add audience-building tools that carry across Search and Discover.
+</p>
+<p>
+  The practical takeaway: record a baseline now, track query groups and impression share as they reach your account, and pair SEO fundamentals with GEO practices. Comptech Enterprises helps organizations put that into practice through its <a href="/geo">GEO services</a> and its in-depth <a href="/blog/generative-engine-optimization-geo-guide-2026">Generative Engine Optimization guide for 2026</a>.
+</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li>Google Blog: Search discovery updates and insights (December 1, 2026)</li>
+  <li>Google Search Central: Search generative AI insights (December 2026)</li>
+  <li>Google Search Central: Introducing Search Generative AI performance reports (June 2026)</li>
+  <li>Google Blog: A new profile to help publishers and creators highlight their work on Search</li>
+</ul>
+
+<h2 id="related-reading">Related Reading</h2>
+<ul>
+  <li><a href="/blog/what-is-geo">What Is GEO? Generative Engine Optimization explained</a></li>
+  <li><a href="/blog/generative-engine-optimization-geo-guide-2026">Generative Engine Optimization: The Definitive Guide for 2026</a></li>
+  <li><a href="/blog/chatgpt-business-profile-verification-guide">ChatGPT Business Profiles: How to Claim and Verify Yours</a></li>
+  <li><a href="/geo">Comptech GEO Services</a></li>
+</ul>
+`,
+  },
+  {
     slug: "chatgpt-business-profile-verification-guide",
     shortTitle: "ChatGPT Business Profiles",
     title: "ChatGPT Business Profiles (OpenAI Business Hub): What They Are, Why They Matter, and How to Verify Yours",
