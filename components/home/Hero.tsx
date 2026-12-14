@@ -45,6 +45,8 @@ export function Hero() {
             e.currentTarget.playbackRate = HERO_VIDEO_SPEED;
           }}
           onEnded={() => setButtonsVisible(true)}
+          aria-hidden="true"
+          tabIndex={-1}
           autoPlay
           muted
           playsInline

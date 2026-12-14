@@ -194,16 +194,26 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${manrope.variable}`}>
       <body>
-        {/* gtag.js (~180 KB) loads when idle. Events queue in dataLayer (see ga4 snippet) and are flushed on load. */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-ZXLEG612KN"
-          strategy="lazyOnload"
-        />
+        {/* gtag.js (~180 KB) is the largest third-party cost on mobile. The dataLayer and gtag() stub are set up
+            at once, so events queue; the script itself loads on a visitor's first tap, click, key press or scroll,
+            or after 8 seconds, whichever is first. */}
         <Script id="ga4" strategy="afterInteractive">
           {`window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-ZXLEG612KN');`}
+            gtag('config', 'G-ZXLEG612KN');
+            (function(w,d){
+              var started=false, evts=["pointerdown","keydown","touchstart","wheel"], timer;
+              function start(){
+                if(started) return; started=true; clearTimeout(timer);
+                evts.forEach(function(e){w.removeEventListener(e,start,true)});
+                var s=d.createElement("script");s.async=true;
+                s.src="https://www.googletagmanager.com/gtag/js?id=G-ZXLEG612KN";
+                d.head.appendChild(s);
+              }
+              evts.forEach(function(e){w.addEventListener(e,start,{capture:true,passive:true})});
+              timer=setTimeout(start,8000);
+            })(window,document);`}
         </Script>
         {/* Clarity sets third-party cookies (clarity.ms, bing.com), which fails Lighthouse "Best Practices".
             Load it on a visitor's first tap, click, key press or wheel scroll instead of on every page view. */}
