@@ -29,7 +29,6 @@ const CLIENTS: { name: string; logo?: string; tall?: boolean }[] = [
   { name: "Canara Bank", logo: "canara-bank" },
   { name: "Fabstract", logo: "fabstract", tall: true },
   { name: "CoreWeave", logo: "coreweave" },
-  { name: "N1 Care", logo: "n1-care" },
   { name: "BreezeLearn", logo: "breezelearn" },
   { name: "Anthem", logo: "anthem" },
   { name: "Food Talk", logo: "food-talk", tall: true },
