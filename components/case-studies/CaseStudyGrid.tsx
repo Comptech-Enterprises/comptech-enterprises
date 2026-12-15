@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Counter } from "@/components/ui/Counter";
-import type { CaseStudyPage } from "@/lib/case-studies";
+import { CASE_CATEGORIES, type CaseStudy } from "@/lib/case-studies";
 
 /** "99.98%" -> count-up when it has at most one decimal, otherwise shown as is. */
 function MetricValue({ value }: { value: string }) {
@@ -25,10 +25,10 @@ function spotlight(e: React.MouseEvent<HTMLElement>) {
 }
 
 /** Filter pills (sliding highlight) plus an animated grid of case study cards. Every card is a real link. */
-export function CaseStudyGrid({ items }: { items: CaseStudyPage[] }) {
-  const filters = ["All", ...Array.from(new Set(items.map((c) => c.tag)))];
+export function CaseStudyGrid({ items }: { items: CaseStudy[] }) {
+  const filters = ["All", ...CASE_CATEGORIES.filter((c) => items.some((i) => i.category === c))];
   const [active, setActive] = useState("All");
-  const shown = items.filter((c) => active === "All" || c.tag === active);
+  const shown = items.filter((c) => active === "All" || c.category === active);
 
   return (
     <>
@@ -76,23 +76,19 @@ export function CaseStudyGrid({ items }: { items: CaseStudyPage[] }) {
               >
                 <div className="mb-4 flex flex-wrap items-center gap-2">
                   <span className="rounded-full border border-[#5C0F26]/20 bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">
-                    {cs.tag}
+                    {cs.category}
                   </span>
-                  {cs.sample && (
-                    <span className="rounded-full border border-amber-300 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold uppercase text-amber-800">
-                      Sample figures
-                    </span>
-                  )}
+                  <span className="text-xs text-[#5C6270]">{cs.sector}</span>
                 </div>
 
-                <h3 className="font-[family-name:var(--font-sora)] text-xl font-semibold leading-snug text-[#1A1D23]">{cs.title}</h3>
-                <p className="mt-1 text-sm text-[#5C6270]">{cs.client}</p>
+                <h3 className="font-[family-name:var(--font-sora)] text-xl font-semibold leading-snug text-[#1A1D23]">{cs.client}</h3>
+                <p className="mt-1 text-sm text-[#5C6270]">{cs.location}</p>
                 <p className="mt-4 text-sm leading-relaxed text-[#4B5563]">{cs.excerpt}</p>
 
                 <div className="my-6 grid grid-cols-3 gap-2">
-                  {cs.metrics.map((m) => (
+                  {cs.highlights.map((m) => (
                     <div key={m.label} className="rounded-xl border border-[#D8DDE5] bg-[#FDF8F9] p-3 text-center">
-                      <div className="font-[family-name:var(--font-sora)] text-lg font-semibold leading-tight text-[#5C0F26]">
+                      <div className="font-[family-name:var(--font-sora)] break-words text-base font-semibold leading-tight text-[#5C0F26] sm:text-lg">
                         <MetricValue value={m.value} />
                       </div>
                       <div className="mt-1 text-[11px] leading-tight text-[#5C6270]">{m.label}</div>
@@ -101,7 +97,7 @@ export function CaseStudyGrid({ items }: { items: CaseStudyPage[] }) {
                 </div>
 
                 <div className="mb-5 flex flex-wrap gap-2">
-                  {cs.tags.map((tag) => (
+                  {cs.tech.slice(0, 3).map((tag) => (
                     <span key={tag} className="rounded-full border border-[#D8DDE5] px-3 py-1 text-xs text-[#4B5563]">
                       {tag}
                     </span>

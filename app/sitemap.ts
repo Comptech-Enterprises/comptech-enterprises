@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
 import { BLOG_POSTS } from "@/lib/blog-data";
-import { CASE_STUDY_PAGES } from "@/lib/case-studies";
+import { CASE_STUDIES } from "@/lib/case-studies";
 import { AI_SERVICE_PAGES } from "@/lib/ai-services";
-import { CASE_STUDY_STORIES } from "@/lib/case-study-pages";
 
 const BASE_URL = "https://comptech.in";
 
@@ -49,13 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: blogDate(post.modifiedDate ?? post.publishDate),
   }));
 
-  // Case study pages were added on 4 Dec 2026.
-  const caseStudies = CASE_STUDY_PAGES.map((c) => ({
-    url: `${BASE_URL}/case-studies/${c.slug}`,
-    lastModified: new Date("2026-12-04T09:00:00+05:30"),
-  }));
-
-  const caseStudyStories = CASE_STUDY_STORIES.map((c) => ({
+  const caseStudies = CASE_STUDIES.map((c) => ({
     url: `${BASE_URL}/case-studies/${c.slug}`,
     lastModified: new Date(`${c.lastModified}T09:00:00+05:30`),
   }));
@@ -65,5 +58,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(`${s.lastModified}T09:00:00+05:30`),
   }));
 
-  return [...pages, ...aiServices, ...caseStudies, ...caseStudyStories, ...posts];
+  return [...pages, ...aiServices, ...caseStudies, ...posts];
 }

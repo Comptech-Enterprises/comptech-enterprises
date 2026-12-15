@@ -229,37 +229,9 @@ export const HOME_PAGE_FAQS: FAQItem[] = [
   },
 ];
 
-/**
- * PLACEHOLDER CONTENT. The doc asks for three AI case study cards but supplies only [CLIENT] blanks.
- * These are anonymous sample cards so the layout can be reviewed. Every name, problem and number below is
- * invented: replace each card with a real, client-approved AI case study (and point `href` at its
- * /case-studies/[slug] page) before this goes live. Cards show a visible "Sample" badge until then.
- */
+/** The three real case studies featured on the homepage. Card copy comes from lib/case-studies.ts. */
 export const HOME_CASES = {
   label: "AI case studies",
-  isPlaceholder: true,
-  cards: [
-    {
-      tag: "Retail",
-      client: "Mid-size retail group",
-      problem: "Support enquiries piled up across WhatsApp and email.",
-      built: "a support AI agent connected to the helpdesk and product catalogue.",
-      result: "62% of enquiries answered without a person, in the first 60 days",
-    },
-    {
-      tag: "Manufacturing",
-      client: "Industrial components maker",
-      problem: "Staff re-typed purchase orders and invoices into the ERP by hand.",
-      built: "a document-processing workflow with a person approving exceptions.",
-      result: "70% less manual entry time, in the first 45 days",
-    },
-    {
-      tag: "Education",
-      client: "Business school",
-      problem: "Faculty and students were unsure how to use AI in daily work.",
-      built: "a hands-on AI training programme plus a course-questions assistant.",
-      result: "300+ people trained in the first term",
-    },
-  ],
+  slugs: ["anthem", "onward-workspaces", "coreweave"],
   href: "/case-studies",
 };

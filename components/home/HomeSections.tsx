@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Briefcase, Car, Check, Factory, GraduationCap, Hotel, ShieldCheck, ShoppingBag } from "lucide-react";
 import { SectionLabel } from "@/components/ui/SectionLabel";
+import { getCaseStudy, type CaseStudy } from "@/lib/case-studies";
 import {
   HOME_POSITIONING,
   HOME_SECURITY,
@@ -49,33 +50,33 @@ export function PositioningSection() {
 
 /** Section 6 (cards): three case studies, each linking to its own page. */
 export function CaseStudyCardsSection() {
+  const cases = HOME_CASES.slugs.map((slug) => getCaseStudy(slug)).filter((c): c is CaseStudy => Boolean(c));
   return (
     <section className="relative py-8 lg:py-12" aria-label="Case studies">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <SectionLabel>{HOME_CASES.label}</SectionLabel>
-          <Link href="/case-studies" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26] hover:underline">
+          <Link href={HOME_CASES.href} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26] hover:underline">
             See all case studies <ArrowRight size={15} aria-hidden="true" />
           </Link>
         </div>
         <ul className="grid gap-5 md:grid-cols-3">
-          {HOME_CASES.cards.map((c) => (
-            <li key={c.client} className="h-full">
+          {cases.map((c) => (
+            <li key={c.slug} className="h-full">
               <Link
-                href={HOME_CASES.href}
+                href={`/case-studies/${c.slug}`}
                 className="glass-card group flex h-full flex-col rounded-3xl border border-gray-100/90 bg-white/90 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
               >
                 <div className="mb-3 flex flex-wrap items-center gap-2">
-                  <span className="inline-flex w-fit rounded-full bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">{c.tag}</span>
-                  {HOME_CASES.isPlaceholder && (
-                    <span className="inline-flex w-fit rounded-full border border-dashed border-gray-300 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-gray-500">Sample</span>
-                  )}
+                  <span className="inline-flex w-fit rounded-full bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">{c.sector}</span>
                 </div>
                 <h3 className="font-display text-lg font-bold leading-snug text-gray-900">{c.client}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">{c.problem} We built {c.built}</p>
-                <p className="mt-4 rounded-xl bg-gray-50 p-3 text-sm font-semibold leading-snug text-[#5C0F26]">Result: {c.result}</p>
+                <p className="mt-3 text-sm leading-relaxed text-gray-600">{c.excerpt}</p>
+                <p className="mt-4 rounded-xl bg-gray-50 p-3 text-sm font-semibold leading-snug text-[#5C0F26]">
+                  Delivered: {c.services.slice(0, 3).join(", ")}
+                </p>
                 <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
-                  See case studies <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  Read case study <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
               </Link>
             </li>

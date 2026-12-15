@@ -6,36 +6,36 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { RevealWrapper } from "@/components/ui/RevealWrapper";
 import { CaseStudiesHero } from "@/components/case-studies/CaseStudiesHero";
 import { CaseStudyGrid } from "@/components/case-studies/CaseStudyGrid";
-import { CASE_STUDY_PAGES } from "@/lib/case-studies";
-import { CASE_STUDY_STORIES, storyToCard } from "@/lib/case-study-pages";
+import { CASE_CATEGORIES, CASE_STUDIES } from "@/lib/case-studies";
 import { pageAlternates } from "@/lib/seo";
 import "@/components/case-study/case-study.css";
 
 export const metadata: Metadata = {
   title: "Case Studies",
-  description: "Real enterprise IT results — hospitals, universities, government, and corporations across India.",
+  description: "Client work from Comptech Enterprises: AI agents and software, AI training, SEO and GEO, for businesses in India, the US, Germany and the UAE.",
   alternates: pageAlternates("/case-studies"),
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: "Comptech Enterprises",
     title: "Case Studies | Comptech Enterprises",
-    description: "Real enterprise IT results — hospitals, universities, government, and corporations across India.",
+    description: "Client work from Comptech Enterprises: AI agents and software, AI training, SEO and GEO, for businesses in India, the US, Germany and the UAE.",
     images: [{ url: "/images/logo.webp" }],
   },
 };
 
 export default function CaseStudiesPage() {
-  const items = [...CASE_STUDY_STORIES.map(storyToCard), ...CASE_STUDY_PAGES];
-  const sectors = Array.from(new Set(items.map((c) => c.tag)));
-  const tools = Array.from(new Set(items.flatMap((c) => c.tags))).slice(0, 10);
+  const items = CASE_STUDIES;
+  const sectors = Array.from(new Set(items.map((c) => c.sector)));
+  const tools = Array.from(new Set(items.flatMap((c) => c.tech))).slice(0, 12);
+  const countries = new Set(items.map((c) => c.location.split(",").pop()!.split("(")[0].trim())).size;
 
   return (
     <>
       <Navbar />
       <Breadcrumbs path="/case-studies" />
       <main>
-        <CaseStudiesHero total={items.length} sectors={sectors} tools={tools} />
+        <CaseStudiesHero total={items.length} countries={countries} areas={CASE_CATEGORIES.length} sectors={sectors} tools={tools} />
 
         <section className="relative bg-[#FDF8F9] py-16 lg:py-24" aria-label="All case studies">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">

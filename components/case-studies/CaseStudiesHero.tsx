@@ -2,12 +2,14 @@ import { Counter } from "@/components/ui/Counter";
 
 interface Props {
   total: number;
+  countries: number;
+  areas: number;
   sectors: string[];
   tools: string[];
 }
 
 /** Dark grid hero: word-by-word headline, drifting glow orbs, count-up stats and a sector ticker. */
-export function CaseStudiesHero({ total, sectors, tools }: Props) {
+export function CaseStudiesHero({ total, countries, areas, sectors, tools }: Props) {
   const words = "Real results for real enterprises".split(" ");
   const ticker = [...sectors, ...tools];
 
@@ -34,14 +36,14 @@ export function CaseStudiesHero({ total, sectors, tools }: Props) {
         </h1>
 
         <p className="cs-rise mt-6 max-w-2xl text-lg leading-relaxed text-[#4B5563]" style={{ animationDelay: "0.8s" }}>
-          How we solved IT and AI problems for hospitals, universities, government bodies and growing businesses across India.
+          What we have built for clients in India, the US, Germany and the UAE: AI software, AI training, and SEO and GEO.
         </p>
 
         <dl className="cs-rise mt-10 grid max-w-xl grid-cols-3 gap-4" style={{ animationDelay: "0.95s" }}>
           {[
             { v: String(total), s: "", l: "Case studies" },
-            { v: String(sectors.length), s: "", l: "Sectors" },
-            { v: "100", s: "+", l: "Live deployments" },
+            { v: String(countries), s: "", l: "Countries" },
+            { v: String(areas), s: "", l: "Service areas" },
           ].map((x) => (
             <div key={x.l} className="rounded-2xl border border-[#D8DDE5] bg-white p-4 shadow-sm">
               <dd className="font-[family-name:var(--font-sora)] text-3xl font-semibold text-[#5C0F26]">

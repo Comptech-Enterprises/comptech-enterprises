@@ -182,48 +182,6 @@ export const STATS = [
   { value: "4.8", suffix: "/5", label: "Client Satisfaction", desc: "Avg. CSAT score" },
 ];
 
-export const CASE_STUDIES = [
-  {
-    tag: "Healthcare",
-    headline: "Multi-hospital Server Consolidation",
-    client: "3-hospital Group",
-    metrics: [
-      { value: "60%", label: "Cost reduction" },
-      { value: "99.98%", label: "Uptime achieved" },
-      { value: "3 wks", label: "Migration duration" },
-    ],
-    excerpt:
-      "Consolidated 47 physical servers into 6 Dell PowerEdge nodes with VMware virtualization, eliminating hardware sprawl and cutting capex by 60%.",
-    tags: ["Dell PowerEdge", "VMware", "Infrastructure"],
-  },
-  {
-    tag: "Education",
-    headline: "University-wide Wi-Fi 6E Rollout",
-    client: "Mumbai University Campus",
-    metrics: [
-      { value: "5,000+", label: "Concurrent users" },
-      { value: "8 bldgs", label: "Coverage" },
-      { value: "4 wks", label: "Deployment" },
-    ],
-    excerpt:
-      "Designed and deployed a campus-wide Wi-Fi 6E network across 8 buildings supporting 5,000+ concurrent users with centralized management.",
-    tags: ["Wi-Fi 6E", "Aruba", "Networking"],
-  },
-  {
-    tag: "Government",
-    headline: "Municipal CCTV Surveillance",
-    client: "Municipal Corporation",
-    metrics: [
-      { value: "500+", label: "IP cameras" },
-      { value: "24/7", label: "AI monitoring" },
-      { value: "99.5%", label: "Uptime" },
-    ],
-    excerpt:
-      "Deployed 500+ IP cameras with AI-powered video analytics and a central command center for 24/7 surveillance operations.",
-    tags: ["IP CCTV", "AI Analytics", "Security"],
-  },
-];
-
 export const TESTIMONIALS = [
   {
     quote:

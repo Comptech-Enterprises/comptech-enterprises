@@ -60,7 +60,7 @@ Most copy is data, not markup. Edit these files rather than the components:
 | `lib/faqs.ts` | FAQ sets for the other pages, plus the FAQPage JSON-LD builder |
 | `lib/blog-data.ts` | Blog posts (HTML content, covers, FAQs, dates) |
 | `lib/ai-services.ts` | The six AI service pages linked from the homepage services grid (`/ai-agent-development-services`, `/ai-software-development-services`, `/ai-workflow-automation`, `/rag-development-services`, `/private-llm-deployment`, `/corporate-ai-training`) |
-| `lib/case-studies.ts` | Case studies, which also generate the `/case-studies/[slug]` pages |
+| `lib/case-studies.ts` | The 13 real case studies from the "Case study briefs" doc. Each entry becomes a card on `/case-studies` and a page at `/case-studies/[slug]`; the homepage cards (`HOME_CASES`) pick three slugs from it |
 | `lib/breadcrumbs.ts` | Breadcrumb trail per route |
 | `lib/seo.ts` | Site URL, canonical and hreflang helpers, service schema |
 
@@ -68,7 +68,7 @@ Items marked `[CLIENT]` in the content doc are left out of the site until Compte
 
 **Placeholders to replace before this reaches `main`:**
 
-- The three homepage AI case study cards (`HOME_CASES` in `lib/homepage.ts`) are invented samples and show a "Sample" badge. Swap in real, client-approved case studies and set `isPlaceholder` to `false`.
+- Case studies are real, but the briefs give no results figures, so the stat tiles only count what was delivered. Add measured results (time saved, cost cut) to `lib/case-studies.ts` once the clients approve them. Check with Comptech that each client is happy to be named, including N1Care.
 - The audit length (45 minutes), AI agent setup time (about 2 weeks), larger-project timeline (2 to 4 months) and the "250 hours saved per client, each month" stat use the doc's example values. Confirm them with Comptech.
 
 Still not on the site because they need real input: an AI client testimonial, security standards, pilot pricing, partner tiers and the contact hours.
