@@ -108,7 +108,22 @@
   .cs-dot { display: none; }
 }
 
-/* ---- /case-studies main page ---- */
+/* ---- /case-studies main page (light) ---- */
+.cs-grid-light {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(92, 15, 38, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(92, 15, 38, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+.cs-shine-dark {
+  background: linear-gradient(100deg, #5c0f26 30%, #d0343f 50%, #5c0f26 70%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: cs-shine 4.5s ease-in-out infinite;
+}
 .cs-orb {
   position: absolute;
   border-radius: 9999px;
@@ -157,7 +172,7 @@
   inset: 0;
   z-index: -1;
   border-radius: inherit;
-  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), rgba(185, 28, 28, 0.28), transparent 60%);
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), rgba(185, 28, 28, 0.10), transparent 60%);
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -176,8 +191,9 @@
 @keyframes cs-sweep { to { transform: translateX(100%); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .cs-orb, .cs-marq, .cs-shine { animation: none; }
+  .cs-orb, .cs-marq, .cs-shine, .cs-shine-dark { animation: none; }
   .cs-word { opacity: 1; transform: none; animation: none; }
   .cs-shine { color: #fff; background: none; }
+  .cs-shine-dark { color: #5c0f26; background: none; }
   .cs-card:hover::after { animation: none; }
 }

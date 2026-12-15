@@ -32,25 +32,25 @@ export default function CaseStudiesPage() {
 
   return (
     <>
-      <Navbar transparent />
+      <Navbar />
       <Breadcrumbs path="/case-studies" />
       <main>
         <CaseStudiesHero total={items.length} sectors={sectors} tools={tools} />
 
-        <section className="cs-grid-bg relative py-16 lg:py-24" aria-label="All case studies">
+        <section className="relative bg-[#FDF8F9] py-16 lg:py-24" aria-label="All case studies">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <CaseStudyGrid items={items} />
           </div>
         </section>
 
-        <section className="cs-grid-bg relative overflow-hidden border-t border-white/10 py-20 text-center text-white">
-          <span className="cs-orb left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 bg-[#B91C1C]/30" aria-hidden="true" />
+        <section className="cs-grid-light relative overflow-hidden border-t border-[#D8DDE5] py-20 text-center text-[#1A1D23]">
+          <span className="cs-orb left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 bg-[#F2A7B0]/40" aria-hidden="true" />
           <RevealWrapper>
             <div className="relative mx-auto flex max-w-2xl flex-col items-center gap-5 px-6">
               <h2 className="font-[family-name:var(--font-sora)] text-3xl font-semibold leading-tight tracking-[-0.02em] sm:text-4xl">
                 Want results like these?
               </h2>
-              <p className="text-lg leading-relaxed text-[#C9CCD3]">
+              <p className="text-lg leading-relaxed text-[#4B5563]">
                 Tell us what your team still does by hand. In a free AI audit, we&apos;ll show you what we&apos;d build.
               </p>
               <Link

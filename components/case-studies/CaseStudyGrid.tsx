@@ -39,12 +39,14 @@ export function CaseStudyGrid({ items }: { items: CaseStudyPage[] }) {
             type="button"
             aria-pressed={active === f}
             onClick={() => setActive(f)}
-            className="relative shrink-0 rounded-full px-5 py-2 text-sm font-medium text-[#C9CCD3] transition-colors hover:text-white"
+            className={`relative shrink-0 rounded-full px-5 py-2 text-sm font-medium transition-colors ${
+              active === f ? "text-white" : "text-[#4B5563] hover:text-[#5C0F26]"
+            }`}
           >
             {active === f && (
               <motion.span
                 layoutId="cs-filter-pill"
-                className="absolute inset-0 rounded-full bg-[#B91C1C]"
+                className="absolute inset-0 rounded-full bg-[#5C0F26]"
                 transition={{ type: "spring", stiffness: 420, damping: 34 }}
               />
             )}
@@ -70,43 +72,43 @@ export function CaseStudyGrid({ items }: { items: CaseStudyPage[] }) {
               <Link
                 href={`/case-studies/${cs.slug}`}
                 onMouseMove={spotlight}
-                className="cs-card group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#1A0F12] p-6 transition-colors hover:border-[#F2A7B0]/40"
+                className="cs-card group flex h-full flex-col overflow-hidden rounded-3xl border border-[#D8DDE5] bg-white p-6 shadow-sm transition-all hover:border-[#5C0F26]/40 hover:shadow-[0_18px_40px_rgba(92,15,38,0.12)]"
               >
                 <div className="mb-4 flex flex-wrap items-center gap-2">
-                  <span className="rounded-full border border-[#F2A7B0]/30 bg-[#F2A7B0]/10 px-3 py-1 text-xs font-semibold text-[#F2A7B0]">
+                  <span className="rounded-full border border-[#5C0F26]/20 bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">
                     {cs.tag}
                   </span>
                   {cs.sample && (
-                    <span className="rounded-full border border-amber-300/60 bg-amber-300/10 px-2 py-0.5 text-[10px] font-semibold uppercase text-amber-200">
+                    <span className="rounded-full border border-amber-300 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold uppercase text-amber-800">
                       Sample figures
                     </span>
                   )}
                 </div>
 
-                <h3 className="font-[family-name:var(--font-sora)] text-xl font-semibold leading-snug text-white">{cs.title}</h3>
-                <p className="mt-1 text-sm text-[#9CA0A9]">{cs.client}</p>
-                <p className="mt-4 text-sm leading-relaxed text-[#C9CCD3]">{cs.excerpt}</p>
+                <h3 className="font-[family-name:var(--font-sora)] text-xl font-semibold leading-snug text-[#1A1D23]">{cs.title}</h3>
+                <p className="mt-1 text-sm text-[#5C6270]">{cs.client}</p>
+                <p className="mt-4 text-sm leading-relaxed text-[#4B5563]">{cs.excerpt}</p>
 
                 <div className="my-6 grid grid-cols-3 gap-2">
                   {cs.metrics.map((m) => (
-                    <div key={m.label} className="rounded-xl border border-white/10 bg-white/[0.03] p-3 text-center">
-                      <div className="font-[family-name:var(--font-sora)] text-lg font-semibold leading-tight text-white">
+                    <div key={m.label} className="rounded-xl border border-[#D8DDE5] bg-[#FDF8F9] p-3 text-center">
+                      <div className="font-[family-name:var(--font-sora)] text-lg font-semibold leading-tight text-[#5C0F26]">
                         <MetricValue value={m.value} />
                       </div>
-                      <div className="mt-1 text-[11px] leading-tight text-[#9CA0A9]">{m.label}</div>
+                      <div className="mt-1 text-[11px] leading-tight text-[#5C6270]">{m.label}</div>
                     </div>
                   ))}
                 </div>
 
                 <div className="mb-5 flex flex-wrap gap-2">
                   {cs.tags.map((tag) => (
-                    <span key={tag} className="rounded-full border border-white/10 px-3 py-1 text-xs text-[#C9CCD3]">
+                    <span key={tag} className="rounded-full border border-[#D8DDE5] px-3 py-1 text-xs text-[#4B5563]">
                       {tag}
                     </span>
                   ))}
                 </div>
 
-                <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#F2A7B0]">
+                <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
                   Read case study
                   <ArrowRight size={15} aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-2" />
                 </span>
