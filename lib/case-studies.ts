@@ -12,6 +12,8 @@ export interface CaseStudyPage {
   tags: string[];
   /** The related service section on /services. */
   service: { label: string; href: string };
+  /** True while the card's figures are placeholders awaiting client confirmation. */
+  sample?: boolean;
 }
 
 export const CASE_STUDY_PAGES: CaseStudyPage[] = [

@@ -9,7 +9,7 @@ import { CaseStudyGrid } from "@/components/case-studies/CaseStudyGrid";
 import { CASE_STUDY_PAGES, FEATURED_CASE_STUDY } from "@/lib/case-studies";
 import { pageAlternates } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
-import { CASE_STUDY_STORIES } from "@/lib/case-study-pages";
+import { CASE_STUDY_STORIES, storyToCard } from "@/lib/case-study-pages";
 
 export const metadata: Metadata = {
   title: "Case Studies",
@@ -91,27 +91,6 @@ export default function CaseStudiesPage() {
           </div>
         </section>
 
-        {/* Full case study pages */}
-        <section className="bg-white pt-16" aria-label="Featured case study">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            {CASE_STUDY_STORIES.map((c) => (
-              <Link
-                key={c.slug}
-                href={`/case-studies/${c.slug}`}
-                className="group flex flex-col gap-3 rounded-3xl border border-[#D8DDE5] bg-[#FDF8F9] p-7 transition-all hover:-translate-y-1 hover:border-[#5C0F26]/40 hover:shadow-[0_14px_34px_rgba(92,15,38,0.12)] sm:flex-row sm:items-center sm:justify-between"
-              >
-                <div>
-                  <span className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C0F26]">New · {c.badge}</span>
-                  <h3 className="mt-1 font-display font-bold text-xl text-gray-900">{c.title}</h3>
-                </div>
-                <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
-                  Read case study <span className="transition-transform group-hover:translate-x-1">→</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
-
         {/* Case Studies Grid */}
         <section className="bg-gray-50 py-24" aria-labelledby="grid-title">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -122,7 +101,7 @@ export default function CaseStudiesPage() {
               </h2>
             </RevealWrapper>
 
-            <CaseStudyGrid items={CASE_STUDY_PAGES.filter((c) => c.slug !== FEATURED_CASE_STUDY.slug)} />
+            <CaseStudyGrid items={[...CASE_STUDY_STORIES.map(storyToCard), ...CASE_STUDY_PAGES.filter((c) => c.slug !== FEATURED_CASE_STUDY.slug)]} />
           </div>
         </section>
 

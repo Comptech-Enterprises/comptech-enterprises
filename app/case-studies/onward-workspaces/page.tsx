@@ -10,6 +10,7 @@ import { LeadFlow } from "@/components/case-study/LeadFlow";
 import { ReadingProgress } from "@/components/case-study/ReadingProgress";
 import { StatsRow } from "@/components/case-study/StatsRow";
 import { getCaseStudyStory } from "@/lib/case-study-pages";
+import { CASE_STUDY_PAGES } from "@/lib/case-studies";
 import { absoluteUrl, pageAlternates, PROVIDER } from "@/lib/seo";
 import "@/components/case-study/case-study.css";
 
@@ -265,13 +266,13 @@ export default function OnwardWorkspacesCaseStudy() {
               </h2>
             </RevealWrapper>
             <div className="grid gap-5 md:grid-cols-3">
-              {cs.more.map((m, i) => (
-                <RevealWrapper key={m.title} delay={i * 100}>
+              {CASE_STUDY_PAGES.slice(0, 3).map((m, i) => (
+                <RevealWrapper key={m.slug} delay={i * 100}>
                   <Link
-                    href={m.href}
+                    href={`/case-studies/${m.slug}`}
                     className="group flex h-full flex-col gap-3 rounded-2xl border border-[#D8DDE5] p-6 transition-all hover:-translate-y-1 hover:border-[#5C0F26]/40 hover:shadow-[0_14px_34px_rgba(92,15,38,0.12)]"
                   >
-                    <span className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C6270]">{m.label}</span>
+                    <span className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C6270]">{m.tag} · {m.client}</span>
                     <h3 className="font-[family-name:var(--font-sora)] text-lg font-semibold leading-snug">{m.title}</h3>
                     <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
                       Read case study

@@ -16,6 +16,8 @@ export interface CaseStudyStat {
   sample?: boolean;
 }
 
+import type { CaseStudyPage } from "@/lib/case-studies";
+
 export interface CaseStudyStory {
   slug: string;
   client: string;
@@ -34,7 +36,6 @@ export interface CaseStudyStory {
   tools: string[];
   related: { label: string; href: string }[];
   quote: { text: string; name: string; role: string; sample?: boolean };
-  more: { slug?: string; label: string; title: string; href: string }[];
   lastModified: string;
 }
 
@@ -100,14 +101,25 @@ export const CASE_STUDY_STORIES: CaseStudyStory[] = [
       role: "Role to be confirmed",
       sample: true,
     },
-    more: [
-      { label: "Event marketing · India", title: "Anthem: one project system and an AI roadmap for three brands", href: "/case-studies" },
-      { label: "M&A advisory · Germany", title: "Stark Partners: an embedded AI engineering team, without hiring in-house", href: "/case-studies" },
-      { label: "Textiles · India", title: "Apollo Interfabs: fabric inventory moved from manual records to one web portal", href: "/case-studies" },
-    ],
     lastModified: "2026-12-15",
   },
 ];
+
+/** The story as a /case-studies grid card, so every case study is listed in one place. */
+export function storyToCard(s: CaseStudyStory): CaseStudyPage {
+  return {
+    slug: s.slug,
+    tag: s.badge.split(" · ")[0],
+    title: `${s.client}: one MIS dashboard for every centre`,
+    client: s.client,
+    excerpt: s.summary,
+    summary: s.summary,
+    metrics: s.stats.map((x) => ({ value: `${x.value}${x.suffix ?? ""}`, label: x.label })),
+    tags: s.tools.slice(0, 3),
+    service: s.related[0],
+    sample: s.stats.some((x) => x.sample),
+  };
+}
 
 export function getCaseStudyStory(slug: string): CaseStudyStory | undefined {
   return CASE_STUDY_STORIES.find((c) => c.slug === slug);

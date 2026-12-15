@@ -41,6 +41,11 @@ export function CaseStudyGrid({ items }: { items: CaseStudyPage[] }) {
               <span className="mb-3 inline-block rounded-full border border-white/25 bg-white/15 px-3 py-1 text-xs font-semibold text-white">
                 {cs.tag}
               </span>
+              {cs.sample && (
+                <span className="mb-3 ml-2 inline-block rounded-full border border-amber-300 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold uppercase text-amber-800">
+                  Sample figures
+                </span>
+              )}
               <h3 className="mb-1 font-display text-lg font-bold leading-snug text-white">{cs.title}</h3>
               <p className="text-sm text-white/60">{cs.client}</p>
             </div>
