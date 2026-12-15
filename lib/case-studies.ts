@@ -121,9 +121,6 @@ export const CASE_STUDY_PAGES: CaseStudyPage[] = [
   },
 ];
 
-/** The study shown as the large featured block on /case-studies. */
-export const FEATURED_CASE_STUDY = CASE_STUDY_PAGES[0];
-
 export function getCaseStudy(slug: string): CaseStudyPage | undefined {
   return CASE_STUDY_PAGES.find((c) => c.slug === slug);
 }

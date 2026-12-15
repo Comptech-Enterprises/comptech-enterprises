@@ -107,3 +107,77 @@
   .cs-bar { transform: none; animation: none; }
   .cs-dot { display: none; }
 }
+
+/* ---- /case-studies main page ---- */
+.cs-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(60px);
+  pointer-events: none;
+  animation: cs-drift 14s ease-in-out infinite;
+}
+@keyframes cs-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, -30px) scale(1.12); }
+  66% { transform: translate(-30px, 24px) scale(0.94); }
+}
+.cs-marq {
+  display: flex;
+  width: max-content;
+  animation: cs-marq 45s linear infinite;
+}
+.cs-marq-mask:hover .cs-marq { animation-play-state: paused; }
+@keyframes cs-marq { to { transform: translateX(-50%); } }
+.cs-marq-mask {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.cs-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(0.6em) rotate(2deg);
+  animation: cs-word 0.75s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+@keyframes cs-word { to { opacity: 1; transform: none; } }
+.cs-shine {
+  background: linear-gradient(100deg, #fff 30%, #f2a7b0 50%, #fff 70%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: cs-shine 4.5s ease-in-out infinite;
+}
+@keyframes cs-shine { 0% { background-position: 100% 0; } 100% { background-position: -100% 0; } }
+
+/* Card: cursor spotlight + sweeping top edge */
+.cs-card { position: relative; isolation: isolate; }
+.cs-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), rgba(185, 28, 28, 0.28), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.cs-card:hover::before { opacity: 1; }
+.cs-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, #f2a7b0, transparent);
+  transform: translateX(-100%);
+}
+.cs-card:hover::after { animation: cs-sweep 1.1s ease forwards; }
+@keyframes cs-sweep { to { transform: translateX(100%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-orb, .cs-marq, .cs-shine { animation: none; }
+  .cs-word { opacity: 1; transform: none; animation: none; }
+  .cs-shine { color: #fff; background: none; }
+  .cs-card:hover::after { animation: none; }
+}

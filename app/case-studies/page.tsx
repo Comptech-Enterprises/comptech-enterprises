@@ -1,15 +1,15 @@
-import { Navbar } from "@/components/layout/Navbar";
-import { Footer } from "@/components/layout/Footer";
-import { PageHero } from "@/components/sections/PageHero";
-import { RevealWrapper } from "@/components/ui/RevealWrapper";
-import { SectionLabel } from "@/components/ui/SectionLabel";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CaseStudyGrid } from "@/components/case-studies/CaseStudyGrid";
-import { CASE_STUDY_PAGES, FEATURED_CASE_STUDY } from "@/lib/case-studies";
-import { pageAlternates } from "@/lib/seo";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import { RevealWrapper } from "@/components/ui/RevealWrapper";
+import { CaseStudiesHero } from "@/components/case-studies/CaseStudiesHero";
+import { CaseStudyGrid } from "@/components/case-studies/CaseStudyGrid";
+import { CASE_STUDY_PAGES } from "@/lib/case-studies";
 import { CASE_STUDY_STORIES, storyToCard } from "@/lib/case-study-pages";
+import { pageAlternates } from "@/lib/seo";
+import "@/components/case-study/case-study.css";
 
 export const metadata: Metadata = {
   title: "Case Studies",
@@ -26,109 +26,42 @@ export const metadata: Metadata = {
 };
 
 export default function CaseStudiesPage() {
+  const items = [...CASE_STUDY_STORIES.map(storyToCard), ...CASE_STUDY_PAGES];
+  const sectors = Array.from(new Set(items.map((c) => c.tag)));
+  const tools = Array.from(new Set(items.flatMap((c) => c.tags))).slice(0, 10);
+
   return (
     <>
-      <Navbar />
+      <Navbar transparent />
       <Breadcrumbs path="/case-studies" />
       <main>
-        <PageHero
-          badge="Case Studies"
-          title="Real Results for Real Enterprises"
-          subtitle="See how we've solved complex IT challenges for hospitals, universities, government bodies, and corporations across India."
-        />
+        <CaseStudiesHero total={items.length} sectors={sectors} tools={tools} />
 
-        {/* Featured Case Study */}
-        <section className="bg-white py-16">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <RevealWrapper>
-              <div
-                className="rounded-3xl p-10 lg:p-14 grid lg:grid-cols-2 gap-10 items-center"
-                style={{ background: "linear-gradient(135deg, #001A57 0%, #003DA5 100%)" }}
-              >
-                {/* Left */}
-                <div>
-                  <span className="inline-block text-xs font-semibold bg-white/15 border border-white/25 text-white px-3 py-1 rounded-full mb-5">
-                    Healthcare • Featured
-                  </span>
-                  <h2 className="font-display font-extrabold text-3xl lg:text-4xl text-white leading-tight mb-4">
-                    Multi-hospital Server Consolidation
-                  </h2>
-                  <p className="text-white/70 text-base leading-relaxed mb-8">
-                    Comptech consolidated 47 physical servers into 6 Dell PowerEdge nodes with VMware virtualization for a 3-hospital group — eliminating hardware sprawl, cutting costs by 60%, and achieving 99.98% uptime with zero-downtime migration in 3 weeks.
-                  </p>
-                  <div className="flex flex-wrap gap-3">
-                    {["Dell PowerEdge", "VMware vSphere", "Infrastructure"].map((t) => (
-                      <span key={t} className="text-xs bg-white/15 text-white border border-white/20 px-3 py-1 rounded-full font-medium">
-                        {t}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Right */}
-                <div className="flex flex-col gap-4">
-                  <div className="grid grid-cols-3 gap-4">
-                    {[
-                      { value: "60%", label: "Cost Reduction" },
-                      { value: "99.98%", label: "Uptime SLA" },
-                      { value: "3 Weeks", label: "Migration Time" },
-                    ].map((m) => (
-                      <div key={m.label} className="bg-white/10 rounded-2xl p-5 text-center border border-white/15">
-                        <div className="font-display font-extrabold text-2xl text-white mb-1">{m.value}</div>
-                        <div className="text-xs text-white/60">{m.label}</div>
-                      </div>
-                    ))}
-                  </div>
-                  <Link
-                    href={`/case-studies/${FEATURED_CASE_STUDY.slug}`}
-                    className="btn bg-white text-blue-700 hover:bg-blue-50 btn-lg w-full font-semibold rounded-2xl"
-                  >
-                    View Full Case Study
-                  </Link>
-                </div>
-              </div>
-            </RevealWrapper>
+        <section className="cs-grid-bg relative py-16 lg:py-24" aria-label="All case studies">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <CaseStudyGrid items={items} />
           </div>
         </section>
 
-        {/* Case Studies Grid */}
-        <section className="bg-gray-50 py-24" aria-labelledby="grid-title">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <RevealWrapper className="mb-12">
-              <SectionLabel>All Case Studies</SectionLabel>
-              <h2 id="grid-title" className="font-display font-extrabold text-display-md text-gray-900">
-                Project Highlights
+        <section className="cs-grid-bg relative overflow-hidden border-t border-white/10 py-20 text-center text-white">
+          <span className="cs-orb left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 bg-[#B91C1C]/30" aria-hidden="true" />
+          <RevealWrapper>
+            <div className="relative mx-auto flex max-w-2xl flex-col items-center gap-5 px-6">
+              <h2 className="font-[family-name:var(--font-sora)] text-3xl font-semibold leading-tight tracking-[-0.02em] sm:text-4xl">
+                Want results like these?
               </h2>
-            </RevealWrapper>
-
-            <CaseStudyGrid items={[...CASE_STUDY_STORIES.map(storyToCard), ...CASE_STUDY_PAGES.filter((c) => c.slug !== FEATURED_CASE_STUDY.slug)]} />
-          </div>
-        </section>
-
-        {/* Testimonial pull-quote */}
-        <section className="bg-blue-900 py-20">
-          <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
-            <RevealWrapper>
-              <svg className="w-10 h-10 text-blue-400 mx-auto mb-6" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
-              </svg>
-              <p className="text-xl lg:text-2xl text-white font-display font-medium leading-relaxed mb-8">
-                &ldquo;Comptech transformed our IT infrastructure. Their team deployed our entire server environment in under 3 weeks with zero downtime — exceptional execution and genuine expertise.&rdquo;
+              <p className="text-lg leading-relaxed text-[#C9CCD3]">
+                Tell us what your team still does by hand. In a free AI audit, we&apos;ll show you what we&apos;d build.
               </p>
-              <div className="flex items-center justify-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-blue-700 flex items-center justify-center font-display font-extrabold text-white">
-                  RM
-                </div>
-                <div className="text-left">
-                  <div className="font-semibold text-white">Rajesh Mehta</div>
-                  <div className="text-sm text-blue-300">CTO, Apollo Hospitals Group</div>
-                </div>
-              </div>
-            </RevealWrapper>
-          </div>
+              <Link
+                href="/contact"
+                className="inline-flex items-center rounded-full bg-[#B91C1C] px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-[#9F1818]"
+              >
+                Book a free AI audit
+              </Link>
+            </div>
+          </RevealWrapper>
         </section>
-
-        
       </main>
       <Footer />
     </>
