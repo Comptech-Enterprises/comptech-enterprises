@@ -1,84 +1,74 @@
 import type { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { AISolutionsClient } from "@/components/ai-solutions/AISolutionsClient";
-import { FAQSection } from "@/components/faq/FAQSection";
-import { AI_AGENTS_FAQS, AI_TRAINING_FAQS } from "@/lib/faqs";
-import { pageAlternates, serviceJsonLd as serviceBlock, SERVICE_COUNTRIES } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
-
-const TITLE = "Custom AI Agents & Solutions for Mid-Size Businesses";
-const DESCRIPTION =
-  "Autonomous AI agents, RAG pipelines, API integrations, and AI automation built around your workflows.";
+import { AISolutionsCTA, AISolutionsPage } from "@/components/ai-solutions/AISolutionsPage";
+import { FAQSection } from "@/components/faq/FAQSection";
+import { AIS_FAQS, AI_SOLUTIONS_META } from "@/lib/ai-solutions";
+import { absoluteUrl, pageAlternates, serviceJsonLd, SERVICE_COUNTRIES, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: TITLE,
-  description: DESCRIPTION,
-  keywords: [
-    "AI services",
-    "AI services in India",
-    "AI services Delhi",
-    "AI company in Delhi NCR",
-    "AI trainings",
-    "corporate AI training Delhi",
-    "AI agent development",
-    "AI automation for MSMEs",
-    "custom RAG and LLM solutions",
-  ],
-  alternates: pageAlternates("/ai-solutions"),
+  title: AI_SOLUTIONS_META.title,
+  description: AI_SOLUTIONS_META.description,
+  alternates: pageAlternates(AI_SOLUTIONS_META.url),
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: "Comptech Enterprises",
-    title: `${TITLE} | Comptech Enterprises`,
-    description: DESCRIPTION,
-    images: [{ url: "/images/logo.webp" }],
+    title: `${AI_SOLUTIONS_META.title} | Comptech Enterprises`,
+    description: AI_SOLUTIONS_META.description,
+    url: absoluteUrl(AI_SOLUTIONS_META.url),
+    images: [{ url: "/images/og-home.png", width: 1200, height: 630, alt: "Comptech Enterprises: enterprise AI solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${AI_SOLUTIONS_META.title} | Comptech Enterprises`,
+    description: AI_SOLUTIONS_META.description,
+    images: ["/images/og-home.png"],
   },
 };
 
-const serviceJsonLd = {
-  ...serviceBlock({
-    serviceType: "AI Solutions and Custom AI Agent Development",
-    areaServed: SERVICE_COUNTRIES,
-    description:
-      "Custom AI agents, RAG pipelines, API integrations, and AI automation built around your business workflows.",
-    url: "https://comptech.in/ai-solutions",
-  }),
-  name: "AI Services",
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "AI Services",
-    itemListElement: [
-      "Custom AI Agent Development",
-      "Corporate AI Training Workshops",
-      "RAG and LLM Integration",
-      "AI Automation for MSMEs",
-      "AI Readiness Audits",
-    ].map((name) => ({
-      "@type": "Offer",
-      itemOffered: { "@type": "Service", name },
-    })),
-  },
-};
+const ORG = { "@id": `${SITE_URL}/#organization` };
 
-export default function AISolutionsPage() {
+const pageJsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${absoluteUrl(AI_SOLUTIONS_META.url)}#webpage`,
+    url: absoluteUrl(AI_SOLUTIONS_META.url),
+    name: AI_SOLUTIONS_META.title,
+    description: AI_SOLUTIONS_META.description,
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    publisher: ORG,
+    inLanguage: "en-IN",
+  },
+  {
+    ...serviceJsonLd({
+      serviceType: "Enterprise AI solutions",
+      areaServed: SERVICE_COUNTRIES,
+      description: AI_SOLUTIONS_META.description,
+      url: absoluteUrl(AI_SOLUTIONS_META.url),
+    }),
+    name: "Enterprise AI Solutions",
+    provider: ORG,
+  },
+];
+
+export default function AISolutionsRoute() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }} />
       <Navbar />
       <Breadcrumbs path="/ai-solutions" />
-      <AISolutionsClient />
+      <AISolutionsPage />
       <div className="glass-mesh-page">
+        {/* FAQ rich results are discontinued, so the questions stay visible but carry no FAQPage markup. */}
         <FAQSection
-          groups={[
-            { title: "Custom AI Agents", items: AI_AGENTS_FAQS },
-            { title: "AI Training", items: AI_TRAINING_FAQS },
-          ]}
-          intro="Answers about custom AI agents and AI training workshops for business teams."
+          items={AIS_FAQS}
+          schema={false}
+          intro="Practical answers for businesses planning an AI implementation."
         />
+        <AISolutionsCTA />
       </div>
       <Footer />
     </>
