@@ -49,7 +49,6 @@ const AUTOMATION = { label: "AI Workflow Automation", href: "/ai-workflow-automa
 const TRAINING = { label: "Corporate AI Training", href: "/corporate-ai-training" };
 const GEO = { label: "GEO and AI search visibility", href: "/geo" };
 const SOCIAL = { label: "Social Media AI Agent", href: "/social-media-ai-agent" };
-const PRIVATE_LLM = { label: "Private LLM Deployment", href: "/private-llm-deployment" };
 
 const UPDATED = "2026-12-15";
 
@@ -413,34 +412,6 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: "Cited", label: "Answers", detail: "Responses carry source references" },
     ],
     related: [AGENTS, AUTOMATION],
-    visual: "panel",
-    lastModified: UPDATED,
-  },
-  {
-    slug: "n1care",
-    client: "N1Care",
-    category: "AI & software",
-    sector: "Healthcare",
-    industry: "Healthcare and health-tech",
-    location: "United States",
-    title: "Building a White-Label AI Medical Report Summarizer for an American Healthcare Startup",
-    excerpt:
-      "A white-label AI module that reads patient reports and writes two summaries: a clinical one for the doctor and a plain-language one for the patient.",
-    services: ["White-label AI product development"],
-    challenge:
-      "An American AI startup building tools for doctors needed a development partner to build a core AI module that could read patient reports and generate two types of summaries, a comprehensive clinical summary for the physician and a simplified plain-language version for the patient, accurately and at scale.",
-    built: [
-      "An AI-powered patient report analysis block that ingests clinical reports and lab results.",
-      "Dual-summary generation: a detailed clinical summary for doctors and a plain-language summary for patients.",
-      "White-label delivery, so the module ships under N1Care's own brand.",
-    ],
-    tech: ["AI and LLM integration", "Medical document parsing", "White-label architecture"],
-    highlights: [
-      { value: "2", label: "Summaries per report", detail: "Clinical for doctors, plain language for patients" },
-      { value: "1", label: "White-label module", detail: "Ships under N1Care's own brand" },
-      { value: "US", label: "Market", detail: "Built for an American healthcare startup" },
-    ],
-    related: [SOFTWARE, PRIVATE_LLM],
     visual: "panel",
     lastModified: UPDATED,
   },
