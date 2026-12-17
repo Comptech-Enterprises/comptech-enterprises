@@ -56,11 +56,10 @@ export const BLOG_POSTS: BlogPost[] = [
     publishDate: "Dec 11, 2026",
     modifiedDate: "Dec 12, 2026",
     readTime: "15 min read",
-    coverImage: "/blog/google-search-console-ai-clicks-query-groups-impression-share.png",
+    coverImage: "/blog/google-december-2026-ai-search-update.webp",
     coverWidth: 1200,
     coverHeight: 630,
-    coverAlt:
-      "Google Search Console dashboard showing AI clicks, query groups and impression share metrics for AI Overviews and AI Mode",
+    coverAlt: "Google logo with the text December 2026 AI Search Update above a search bar",
     tags: [
       "Google December 2026 AI Search Update",
       "Google Search Console",
