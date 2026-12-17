@@ -70,6 +70,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       url: `/blog/${post.slug}`,
       publishedTime: publishedIso,
+      ...(post.modifiedDate ? { modifiedTime: toIsoDate(post.modifiedDate) } : {}),
       authors: [post.author.name],
       tags: post.tags,
       images: [
@@ -105,6 +106,7 @@ export default async function BlogPostPage({ params }: Props) {
     ? post.coverImage
     : `${SITE_URL}${post.coverImage}`;
   const publishedIso = toIsoDate(post.publishDate);
+  const modifiedIso = post.modifiedDate ? toIsoDate(post.modifiedDate) : publishedIso;
   const wordCount = post.content
     .replace(/<[^>]+>/g, " ")
     .trim()
@@ -118,7 +120,7 @@ export default async function BlogPostPage({ params }: Props) {
     description: post.metaDescription ?? post.excerpt,
     image: coverUrl,
     datePublished: publishedIso,
-    dateModified: publishedIso,
+    dateModified: modifiedIso,
     inLanguage: "en-US",
     wordCount,
     articleSection: post.category,
