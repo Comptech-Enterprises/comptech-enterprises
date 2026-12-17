@@ -45,63 +45,64 @@ export const BLOG_CATEGORIES = [
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "google-search-console-ai-clicks-query-groups-impression-share",
-    shortTitle: "Search Console AI Clicks",
-    title: "Google Search Console Now Reports AI Clicks, Query Groups, and Impression Share: What Businesses Need to Know",
-    metaTitle: "Google Search Console AI Clicks, Query Groups & Impression Share (Dec 2026)",
+    shortTitle: "Google December 2026 AI Search Update",
+    title: "Google's December 2026 AI Search Update: What Changed and How to Get Recommended by AI",
+    metaTitle: "Google's December 2026 AI Search Update: A GEO Action Plan",
     excerpt:
-      "Google Search Console now reports clicks, CTR, query groups and AI impression share for AI Overviews and AI Mode. See what the update means for businesses and how to adapt.",
+      "Google's December 2026 AI search update added AI clicks and impression share to Search Console. Here's what changed and a 30-day plan to get cited by AI.",
     metaDescription:
-      "Google Search Console now reports clicks, CTR, query groups and AI impression share for AI Overviews and AI Mode. Learn what changed and how businesses should respond.",
+      "Google's December 2026 AI search update added AI clicks and impression share to Search Console. Here's what changed and a 30-day plan to get cited by AI.",
     category: "GEO & Search",
     publishDate: "Dec 11, 2026",
-    readTime: "8 min read",
+    modifiedDate: "Dec 12, 2026",
+    readTime: "15 min read",
     coverImage: "/blog/google-search-console-ai-clicks-query-groups-impression-share.png",
     coverWidth: 1200,
     coverHeight: 630,
     coverAlt:
       "Google Search Console dashboard showing AI clicks, query groups and impression share metrics for AI Overviews and AI Mode",
     tags: [
+      "Google December 2026 AI Search Update",
       "Google Search Console",
       "AI Impression Share",
-      "Search Console Query Groups",
       "AI Overviews",
       "AI Mode",
-      "Google Favorites",
-      "Google Search Profiles",
+      "Microsoft GEO in 2026",
       "Generative Engine Optimization",
+      "GEO Consulting India",
     ],
     faqs: [
       {
-        q: "What are AI clicks in Google Search Console?",
-        a: "AI clicks are clicks to your site from Google’s AI features, including AI Overviews and AI Mode. Google added clicks and CTR to the generative AI performance report on December 1, 2026; previously the report showed impressions only.",
+        q: "What is Google's December 2026 AI search update?",
+        a: "It isn't one update. Between 24 November and 9 December 2026, Google added AI clicks and impression share to Search Console, launched Favorites, explained how AI Overviews choose links, ran a spam update and announced a December core update in advance. Microsoft published its own GEO guidance on 9 December.",
       },
       {
-        q: "What is AI impression share?",
-        a: "AI impression share is the percentage of AI responses for a query group that include at least one link to your site. It indicates how often you are visible within a topic. It is rolling out over the coming weeks.",
+        q: "Is the December 2026 update a ranking change?",
+        a: "Partly. The Search Console reports and Favorites change what you can see and how people follow sites, not how pages rank. The December 2026 spam update, which ran on 8 and 9 December, and the upcoming December core update are ranking changes.",
       },
       {
-        q: "What are query groups in Search Console?",
-        a: "Query groups cluster similar searches into topics. For AI features, they show what users search for when your site appears in an AI answer, without exposing individual queries. They are rolling out over the coming weeks.",
+        q: "What is AI impression share in Google Search Console?",
+        a: "AI impression share shows how often Google's AI answers for a group of related queries include a link to your site. Search Console shows it in five 20% bands, only for query groups with more than 100 impressions, and is rolling it out to sites gradually.",
       },
       {
-        q: "What is Google Favorites?",
-        a: "Favorites combines Preferred Sources in Search and Follows in Discover. A favorited publisher or creator is surfaced across Top Stories, AI features in Search, and Discover. Existing selections convert automatically.",
+        q: "Why can't I see AI query groups in my Search Console yet?",
+        a: "Google is releasing query groups over several weeks, so not every site has them yet. A group also needs more than 100 impressions before its impression share appears. Clicks and CTR in the generative AI reports arrived first, on 1 December 2026.",
       },
       {
-        q: "How do I claim a Google Search Profile?",
-        a: "Eligible creators and publishers can claim a profile at profile.google.com/claim. Eligibility depends on audience size, so check the current requirement on Google’s profile page. Claiming a profile does not affect search ranking.",
+        q: "Do I need a separate strategy to rank in Google AI Mode?",
+        a: "Not a separate one. Google's AI features start from pages that already rank in its index, so SEO basics come first. On top of that, show real expertise, answer the related questions buyers ask, back every claim with evidence, and be present on the platforms your buyers use.",
       },
       {
-        q: "Can I separate AI Overviews data from AI Mode data?",
-        a: "Not currently. The generative AI performance report combines AI Overviews and AI Mode.",
+        q: "What is Microsoft's \"GEO in 2026\" guide?",
+        a: "It's a Microsoft Bing article published on 9 December 2026. It says AI agents recommend a business only when they find evidence they can trust: claims with conditions, current facts and pages that answer related questions. It also explains new settings that control how Microsoft can use your content in AI answers.",
       },
       {
-        q: "Does Search Console cover ChatGPT, Perplexity, or Gemini?",
-        a: "No. Search Console reports on Google’s own AI features. Visibility in other answer engines must be measured with separate tools or manual monitoring.",
+        q: "How can I tell if ChatGPT or Copilot mentions my business?",
+        a: "For Copilot and other Microsoft AI experiences, the AI Performance report in Bing Webmaster Tools shows which pages are cited and for which queries. ChatGPT has no equivalent report, so ask your key buyer questions in ChatGPT each month and track referral visits from chatgpt.com in GA4.",
       },
       {
-        q: "Does GEO replace SEO?",
-        a: "No. Google says its AI features build on its core Search ranking and quality systems. SEO provides the foundation, and GEO focuses on being understood and cited in AI-generated answers.",
+        q: "Did the December 2026 spam update target AI-generated content?",
+        a: "Google didn't say what it targeted and announced no new policies. Its existing spam policies apply however content is made, so pages mass-produced to manipulate rankings, with or without AI, remain at risk. Recovery after a spam update can take months.",
       },
     ],
     author: {
@@ -112,189 +113,269 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     content: `
 <p class="lead">
-  <strong>Google has added click and click-through-rate reporting for AI Overviews and AI Mode to Search Console, alongside new query groups and AI impression share data.</strong> It also merged Preferred Sources and Discover Follows into a single <strong>Favorites</strong> feature and expanded <strong>Search Profiles</strong> worldwide. This guide explains what changed, what is already available, what is still rolling out, and how businesses should respond.
+  <strong>If you&rsquo;ve searched for &ldquo;Google&rsquo;s December 2026 AI search update&rdquo;, you may have noticed something odd. Google never released a single update with that name.</strong>
 </p>
 <p>
-  On December 1, 2026, Google announced a set of updates that gives website owners, for the first time, direct measurement of <strong>Google Search Console AI performance</strong>: not just whether content appears in AI-generated answers, but whether those appearances lead to clicks. For organizations investing in search engine optimization (SEO) and Generative Engine Optimization (GEO), this closes a measurement gap that has existed since AI Overviews launched.
+  What actually happened is a run of related changes over about two weeks. Between 24 November and 9 December 2026, Google started showing AI clicks and AI impression share in Search Console, launched Favorites, explained how AI Overviews and AI Mode choose their links, ran a spam update and announced a core update before it went live. On 9 December, Microsoft Bing added its own guidance on how AI assistants decide which businesses to recommend.
+</p>
+<p>
+  This guide is for marketing heads, founders and SEO leads at B2B companies. We&rsquo;ll cover what changed, what you can now measure, and a 30-day plan to get your business cited in AI answers.
 </p>
 
-<h2 id="what-google-announced">What Google Announced on December 1, 2026</h2>
-<p>
-  Google&rsquo;s announcement, published on the official Google blog by Mrinalini Loew, General Manager of Google Search Ecosystem, covers two areas: audience discovery features (Favorites and Search Profiles) and Search Console performance insights.
-</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+  <li>Google&rsquo;s December 2026 AI search update is a set of changes made between 24 November and 9 December 2026, not one algorithm update.</li>
+  <li>Search Console now shows clicks, CTR and AI impression share from AI Overviews and AI Mode, so you can measure AI visibility with Google&rsquo;s own data.</li>
+  <li>The December 2026 spam update ran on 8 and 9 December. The December core update was announced on 24 November and hadn&rsquo;t started at the time of writing.</li>
+  <li>Microsoft says AI agents recommend a business only when they can find clear, current evidence to back the recommendation.</li>
+  <li>Both companies say SEO basics still decide whether you&rsquo;re seen at all. GEO builds on them with evidence, wider topic coverage and better measurement.</li>
+</ul>
+
+<h2 id="what-changed">What changed in Google Search between 24 November and 9 December 2026</h2>
+<p>Most of December&rsquo;s news is about measurement, not rankings. Only two items affect where pages rank: the spam update and the core update that is still on its way.</p>
 <div style="overflow-x:auto">
 <table>
   <thead>
-    <tr><th>Update</th><th>Area</th><th>Status as of December 2026</th></tr>
+    <tr><th>Date (2026)</th><th>What happened</th></tr>
   </thead>
   <tbody>
-    <tr><td><strong>Favorites</strong></td><td>Audience discovery</td><td>Launching; existing Preferred Sources and Discover follows convert automatically</td></tr>
-    <tr><td><strong>Search Profiles</strong></td><td>Audience discovery</td><td>Rolling out worldwide for eligible creators and publishers</td></tr>
-    <tr><td><strong>Clicks and CTR from AI features</strong></td><td>Search Console</td><td>Available globally from December 1</td></tr>
-    <tr><td><strong>Query groups for AI features</strong></td><td>Search Console</td><td>Rolling out over the coming weeks</td></tr>
-    <tr><td><strong>AI impression share</strong></td><td>Search Console</td><td>Rolling out over the coming weeks</td></tr>
-    <tr><td><strong>Social and video performance reports</strong></td><td>Search Console</td><td>New reports and consolidated dashboard introduced</td></tr>
-    <tr><td><strong>Insights within Search Profiles</strong></td><td>Search Profiles</td><td>Coming soon; not yet launched</td></tr>
+    <tr><td><strong>24 November</strong></td><td>Google explains how AI Overviews and AI Mode choose their links, and announces a December core update in advance</td></tr>
+    <tr><td><strong>1 December</strong></td><td>Search Console adds AI clicks, CTR, query groups and impression share. Favorites launches.</td></tr>
+    <tr><td><strong>8 to 9 December</strong></td><td>The December 2026 spam update rolls out</td></tr>
+    <tr><td><strong>9 December</strong></td><td>AI data comes to the Search Console API. Google shares its 2026 search trends. Microsoft publishes &ldquo;GEO in 2026&rdquo;.</td></tr>
   </tbody>
 </table>
 </div>
 
-<h2 id="google-favorites">Google Favorites: One Audience-Loyalty Signal Across Search and Discover</h2>
+<h3 id="search-console-ai">Search Console now shows AI clicks, query groups and impression share</h3>
 <p>
-  <strong>Favorites</strong> is a unified feature that combines Preferred Sources in Search with Follows in Discover. When a person favorites a publisher or creator, that choice applies across Top Stories, AI features in Search, and Discover. Existing Discover follows and Preferred Sources become Favorites automatically.
+  Until 1 December, Search Console&rsquo;s generative AI reports only told you how often your pages appeared in AI features. They now show clicks and click-through rate too, for AI Overviews and AI Mode in Search and for generative AI features in Discover.
 </p>
-<p>
-  Google reported that Preferred Sources usage grew more than sevenfold this year and that people were twice as likely to click through to sites they had selected. Google did not publish a baseline for these figures, so they indicate direction rather than absolute scale.
-</p>
-<p>
-  For businesses and publishers, the implication is that repeat audience loyalty now carries across more surfaces, including AI-generated answers. Consistent, trustworthy publishing gives audiences a reason to favorite a source once and see it everywhere.
-</p>
-
-<h2 id="google-search-profiles">Google Search Profiles: Now Available Worldwide</h2>
-<p>
-  <strong>Search Profiles</strong> give eligible creators and publishers a central place in Search to showcase their latest articles, videos, and social posts. After testing in the United States, Canada, India, and Brazil, Google is rolling them out worldwide. Eligible creators and publishers can claim a profile at profile.google.com/claim.
-</p>
-<p>
-  Eligibility is based on audience size. Google lowered the threshold during 2026, and reporting on the December announcement describes a requirement of at least 10,000 followers on YouTube, Instagram, X, or TikTok. Confirm the current requirement on Google&rsquo;s profile page before planning around it.
-</p>
-<p>
-  A profile can include an avatar, bio, website, links to social and video platforms, and pinned content. Claiming one may trigger the creation of a Knowledge Panel, or enhance an existing one. Google&rsquo;s help documentation states that having a Search profile does not affect ranking.
-</p>
-
-<h2 id="ai-clicks-ctr">AI Clicks and Click-Through Rates in Search Console</h2>
-<p>
-  Search Console&rsquo;s generative AI performance report now shows <strong>clicks and click-through rate (CTR)</strong> from Search AI features, including AI Overviews and AI Mode, alongside impressions. The data is available to sites globally. Before this update, the report showed impressions only.
-</p>
+<p>Two more additions are rolling out over the coming weeks:</p>
 <ul>
-  <li><strong>What is included:</strong> impressions, clicks, CTR, with breakdowns by page, country, device, and date.</li>
-  <li><strong>What is combined:</strong> AI Overviews and AI Mode are reported together. The report does not separate the two.</li>
-  <li><strong>Reporting window:</strong> the dedicated generative AI report began collecting data on May 18, 2026, with no historical backfill.</li>
+  <li><strong>AI query groups.</strong> AI searches tend to be long and one of a kind, so Google doesn&rsquo;t list them one by one. It groups similar questions into themes, shown in Search Console Insights.</li>
+  <li><strong>AI impression share.</strong> For each query group, this shows how often Google&rsquo;s AI answers include a link to your site. It appears in five bands, from 0 to 20% up to 80 to 100%, and only for groups with more than 100 impressions.</li>
 </ul>
 <p>
-  Google noted that among sites with daily AI feature impressions, 50% see a higher CTR from those features than from Search overall. Treat this comparison carefully: the main Search results report already includes AI feature traffic, so it is not a clean baseline. A more reliable method is to compare each page&rsquo;s AI CTR against that same page&rsquo;s overall CTR.
-</p>
-<p>
-  Google also stated that nearly a third of clicks from Search AI features go to a site the user has not visited from Search in the past year, and that AI features send billions of clicks to the web every week.
+  On 9 December, Google added this data to the Search Console API, so it can flow into Looker Studio, BigQuery or a client dashboard. Google&rsquo;s full announcement is on the <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener noreferrer">Search Central blog</a>.
 </p>
 
-<h2 id="query-groups">Query Groups for AI Features</h2>
+<h3 id="favorites-search-profiles">Favorites and Search profiles</h3>
 <p>
-  <strong>Query groups</strong> organize related searches into topics, showing what users are searching for when a site appears in an AI feature. Google groups queries rather than listing them individually because many AI searches are long, conversational, and unique, and individual queries would not meet privacy standards.
+  Favorites merges two older features, Preferred Sources and Discover&rsquo;s Follow button. When someone favorites a site, Google gives it more room in Top Stories, AI Overviews, AI Mode and Discover, marked with a blue check. Existing follows moved across automatically.
 </p>
 <p>
-  In Search Console Insights, the query groups card separates &ldquo;All search results&rdquo; from &ldquo;Generative AI features.&rdquo; The generative AI view surfaces top groups, groups trending up, and groups trending down. Google describes the rollout as taking place over the coming weeks, so not every property will see it immediately.
-</p>
-
-<h2 id="ai-impression-share">AI Impression Share</h2>
-<p>
-  <strong>AI impression share</strong> shows how often a site appears in AI features for each query group. It is the percentage of AI responses for a query group that include at least one link to the site, out of all AI responses for that group. Industry coverage reports that Insights displays it in five 20-point bands (0&ndash;20% through 80&ndash;100%) and only for query groups with more than 100 impressions. This is also rolling out over the coming weeks.
-</p>
-<p>
-  This is likely the most useful metric for GEO programs. Clicks and CTR describe what happened after an appearance. Impression share describes how often the site is included at all relative to the topic. A query group with high impressions but a low share band signals a topic where users are asking, the site is occasionally cited, and stronger content could win more citations.
+  Google also expanded Search profiles, which let businesses and creators show their articles, videos and posts in Search. India is one of the first countries where profiles can be claimed. If your company publishes regularly, claim yours now.
 </p>
 
-<h2 id="social-video-reporting">Social and Video Performance Reporting</h2>
+<h3 id="spam-update">The December 2026 spam update</h3>
 <p>
-  Google introduced new reports and a consolidated dashboard to measure AI Search performance across web, social, and video. Reporting indicates that AI reports extend to verified platform properties such as YouTube, Instagram, TikTok, and X, and that property groups let owners combine a site and its social properties in one view. For brands publishing across formats, this offers a single view of visibility that was previously assembled manually.
+  Google&rsquo;s fifth spam update of the year started early on 8 December and finished the next morning. Google didn&rsquo;t announce any new policy. The update targets sites that break the spam policies already in place.
+</p>
+<p>
+  If your traffic dipped on 8 or 9 December, check this before you blame AI Overviews. Recovery from a spam update can take months, because Google&rsquo;s systems need time to see that a site has cleaned up.
 </p>
 
-<h2 id="why-these-updates-matter">Why These Updates Matter for Businesses</h2>
+<h3 id="core-update">The December 2026 core update, announced in advance</h3>
 <p>
-  <strong>Business websites</strong> gain an official way to see whether AI Overviews and AI Mode send them traffic, replacing estimates from third-party tools for Google&rsquo;s AI features.
+  On 24 November, Google announced a core update before releasing it, which it had never done before. Google says the update will improve how it ranks content for longer, more complex questions, and improve results for people who have personalisation turned on.
 </p>
 <p>
-  <strong>Publishers and brands</strong> can see which topics earn AI visibility, which are growing, and which are declining, and can tie loyalty features such as Favorites and Search Profiles to the same audience goals.
-</p>
-<p>
-  <strong>SEO professionals and digital marketing teams</strong> can report AI performance using clicks, CTR, and impression share rather than impressions alone, and can set topic-level goals using query groups.
-</p>
-<p>
-  <strong>Organizations investing in AI Search visibility</strong> now have an official measurement framework for Google&rsquo;s AI features. It does not cover ChatGPT, Perplexity, Gemini, or other answer engines, which still need separate monitoring.
+  At the time of writing (12 December 2026), the rollout hadn&rsquo;t started. Watch the Google Search Status Dashboard, and save a Search Console baseline now so you can compare before and after.
 </p>
 
-<h2 id="seo-vs-geo">Traditional SEO vs GEO in the Evolving Google Search Landscape</h2>
+<h3 id="how-google-chooses-links">How Google chooses links in AI Overviews and AI Mode</h3>
+<p>New documentation, added on 24 November, breaks link selection into four steps:</p>
+<ol>
+  <li>Start with pages that already rank in Google&rsquo;s index.</li>
+  <li>Run related searches, known as query fan-out, to cover other parts of the question.</li>
+  <li>Write the answer from those pages and link the ones that support each point.</li>
+  <li>Choose which links to show, weighing relevance, quality, layout and a mix of sources.</li>
+</ol>
+<p>The lesson is simple. A page that doesn&rsquo;t rank, and doesn&rsquo;t answer the related questions, is unlikely to be cited.</p>
+
+<h3 id="how-people-search-now">How people search now</h3>
+<p>Google&rsquo;s <a href="https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/" target="_blank" rel="noopener noreferrer">year-end post by Liz Reid</a>, its VP of Search, shows how much search behaviour moved in 2026:</p>
+<ul>
+  <li>AI Mode queries are about three times longer than regular searches.</li>
+  <li>Searches with more than 15 words tripled across Google Search.</li>
+  <li>Follow-up questions per search in AI Mode more than doubled since January.</li>
+  <li>One in five searches worldwide used voice, an image or a document.</li>
+</ul>
 <p>
-  Generative Engine Optimization complements SEO; it does not replace it. Google has said its generative AI features are built on its core Search ranking and quality systems, so long-standing SEO guidance remains valid. What changes is the outcome being pursued: appearing as a cited source inside a synthesized answer, in addition to ranking as a link.
+  Buyers now type full questions with several conditions, such as &ldquo;which AI development company in Delhi can build a WhatsApp sales agent that works with Zoho?&rdquo; Pages written only for two-word keywords miss most of these searches.
+</p>
+
+<h2 id="microsoft-geo-in-2026">Microsoft&rsquo;s &ldquo;GEO in 2026&rdquo;: how AI assistants decide what to recommend</h2>
+<p>
+  On 9 December, Krishna Madhavan, a principal product manager at Microsoft Bing, published <a href="https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works" target="_blank" rel="noopener noreferrer">GEO in 2026: What&rsquo;s changed, what still works</a>. His main point is that AI is moving from answering questions to helping people make decisions. Being found still matters, but an AI agent also needs evidence it can trust before it recommends anything.
+</p>
+
+<h3 id="evidence">From snippable answers to evidence</h3>
+<p>
+  Microsoft&rsquo;s examples come from shopping. A toy sold as &ldquo;quiet&rdquo; should say it&rsquo;s quiet on carpet but audible on tile. In another example, a toy&rsquo;s price had risen from $18 to $32 plus shipping, past the shopper&rsquo;s $30 budget, and the agent couldn&rsquo;t confirm delivery. So it didn&rsquo;t buy. Missing or outdated facts lead to no recommendation at all.
+</p>
+<p>
+  The same logic applies to B2B services. &ldquo;Fast AI deployment&rdquo; tells an agent nothing. &ldquo;Most single-workflow AI agents go live in about 30 days, while projects that connect several systems take longer&rdquo; gives it a claim with its conditions attached. Do the same for price ranges, locations served, certifications and client results.
+</p>
+
+<h3 id="query-fan-out">Query fan-out: one page, many questions</h3>
+<p>
+  An agent turns one request into several searches. In Microsoft&rsquo;s example, a single shopping request splits into searches about noise, suitability, total price and delivery time. Those searches often use different words from the buyer&rsquo;s own, so content has to cover the related topics, not just one keyword. Google describes the same fan-out step in its own documentation.
+</p>
+<p>
+  For someone hiring an AI agent partner, the fan-out searches might cover cost, timeline, data security, CRM integration and support after launch. A strong service page answers all five.
+</p>
+
+<h3 id="freshness">Freshness counts</h3>
+<p>
+  Microsoft says stale prices, availability or delivery details can cost a sale, not just a click. For a service company, that means keeping pricing pages, case studies and team pages current, and using IndexNow so Bing hears about changes sooner. Microsoft is clear that IndexNow doesn&rsquo;t guarantee an instant recrawl or an updated AI answer.
+</p>
+
+<h3 id="grounding-controls">New grounding controls, with a 2027 deadline</h3>
+<p>Bing now treats AI training and AI grounding separately, and neither setting affects whether you appear in normal Bing results. There are three options:</p>
+<ul>
+  <li><strong>Allow</strong> (the default): your content can inform AI answers.</li>
+  <li><strong>DisallowExtended</strong>: your content can be used in Microsoft&rsquo;s own products, such as Copilot, but not by third-party grounding services. Microsoft says this cuts AI visibility significantly.</li>
+  <li><strong>Disallow</strong>: your content isn&rsquo;t used for grounding at all.</li>
+</ul>
+<p>
+  Microsoft starts honouring these preferences on 1 February 2027. Sites that use NoArchive or NoCache tags can record a temporary preference in Bing Webmaster Tools from 15 December 2026 and have until 1 March 2027 to finish the switch. If you want AI assistants to recommend you, the default setting is usually the right one.
+</p>
+
+<h2 id="seo-aeo-geo">SEO, AEO, GEO or &ldquo;AI SEO&rdquo;: where Google and Microsoft agree</h2>
+<p>Whatever you call it, Google and Microsoft are describing the same job. Get found through normal search, then give AI systems clear evidence they can quote.</p>
+<p>
+  In a 1 December post, Google&rsquo;s Danny Sullivan said there&rsquo;s no agreed name for this work. He listed AEO, GEO, SEO and AI SEO, and suggested &ldquo;AI SEO&rdquo; might fit, the way we already talk about local SEO or image SEO. Microsoft sticks with GEO. The labels differ, but the advice lines up closely.
 </p>
 <div style="overflow-x:auto">
 <table>
   <thead>
-    <tr><th>Dimension</th><th>Traditional SEO</th><th>Generative Engine Optimization (GEO)</th></tr>
+    <tr><th>Topic</th><th>Google</th><th>Microsoft</th></tr>
   </thead>
   <tbody>
-    <tr><td><strong>Primary goal</strong></td><td>Rank in organic results</td><td>Be cited in AI-generated answers</td></tr>
-    <tr><td><strong>Key metrics</strong></td><td>Position, impressions, clicks</td><td>AI impression share, AI clicks and CTR, citation frequency</td></tr>
-    <tr><td><strong>Content approach</strong></td><td>Keyword-aligned, intent-matched pages</td><td>Answer-first, entity-clear, well-structured content</td></tr>
-    <tr><td><strong>Trust signals</strong></td><td>Links, content quality, technical health</td><td>Consistent entities, credible sources, structured data</td></tr>
-    <tr><td><strong>Measurement in Google</strong></td><td>Search results Performance report</td><td>Generative AI performance report and Insights query groups</td></tr>
-    <tr><td><strong>Scope</strong></td><td>Google Search</td><td>Google AI features plus ChatGPT, Perplexity, Gemini and others</td></tr>
+    <tr><td><strong>Name for the work</strong></td><td>&ldquo;AI SEO&rdquo; might work, but there&rsquo;s no agreed term</td><td>GEO</td></tr>
+    <tr><td><strong>Do SEO basics still matter?</strong></td><td>Yes. AI answers start from pages that already rank.</td><td>Yes. &ldquo;SEO fundamentals still matter&rdquo; is the first section of its guide.</td></tr>
+    <tr><td><strong>What earns a mention</strong></td><td>Unique expertise, images and video, activity on other platforms, genuine forum and review activity, and direct followers</td><td>Claims with their conditions, current facts, and coverage of related questions</td></tr>
+    <tr><td><strong>Where to measure it</strong></td><td>Search Console&rsquo;s generative AI reports</td><td>Bing Webmaster Tools AI Performance report and Microsoft Clarity</td></tr>
   </tbody>
 </table>
 </div>
 <p>
-  Strong SEO fundamentals remain the foundation. Pages that are crawlable, helpful, and authoritative are the pool from which AI features draw. GEO adds attention to how clearly a page answers a question, how consistently the brand and its products are described, and whether the content can be understood and quoted without surrounding context.
+  Two more points from Google are worth keeping in mind. Paying people to post praise without saying so isn&rsquo;t authentic, and Google says its spam systems filter that content out of AI answers. And success isn&rsquo;t only clicks: Google says many sites value simply being mentioned when their brand or services come up in an AI conversation.
 </p>
 
-<h2 id="how-businesses-should-adapt">How Businesses Should Adapt</h2>
-<p>The following steps are practical recommendations, not confirmed Google ranking factors.</p>
+<h2 id="b2b-india">What this means for B2B companies in India</h2>
+<p>
+  For B2B companies, the real change is how buyers build a shortlist. A CTO or procurement head can now ask AI Mode or ChatGPT one long, specific question and get three or four names back without opening ten tabs. To rank in ChatGPT and Google AI Mode for those questions, your site has to give the AI something concrete to say about you.
+</p>
+<p>Here&rsquo;s what that looks like for three kinds of business:</p>
+<ul>
+  <li><strong>An AI development company.</strong> Buyers ask about cost, timelines, data security and which CRMs you connect to. Publish typical project ranges, your delivery process step by step, where client data is stored, and case studies with numbers and dates.</li>
+  <li><strong>An enterprise IT hardware supplier.</strong> Buyers ask about brands, authorised partner status, delivery across cities and annual maintenance. Keep partner tiers, service areas and AMC terms current on the site. An agent that can&rsquo;t confirm them will move on to a supplier that lists them.</li>
+  <li><strong>A SaaS company.</strong> Buyers ask about pricing in rupees, integrations, data residency and support hours. Put these facts in plain text on your pricing and security pages, not only in PDFs or sales decks.</li>
+</ul>
+<p>
+  The new features have an Indian angle too. Search profiles can already be claimed in India, so your articles, videos and posts can sit together in Search. And Indian buyers often compare local vendors with global ones, so pages that directly answer &ldquo;is there an Indian company that can&hellip;&rdquo; questions have an edge.
+</p>
+<p>
+  If your team doesn&rsquo;t have time to work through all of this, GEO consulting in India has become a practical service. A good partner starts with your own Search Console and Bing data, not a generic checklist.
+</p>
+
+<h2 id="measure-ai-visibility">How to measure your AI search visibility</h2>
+<p>For the first time, you can track AI visibility with the search engines&rsquo; own data instead of guesswork. Here&rsquo;s where each number lives and what it can and can&rsquo;t tell you.</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Metric</th><th>Where to find it</th><th>What it tells you</th><th>Limit</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>AI impressions, clicks and CTR</strong></td><td>Search Console, generative AI performance reports</td><td>How often AI Overviews and AI Mode show your pages, and how many people click through</td><td>Google only</td></tr>
+    <tr><td><strong>AI query groups and impression share</strong></td><td>Search Console Insights</td><td>Which topics you appear for in AI answers, and how often</td><td>Five bands only, groups need over 100 impressions, still rolling out</td></tr>
+    <tr><td><strong>Citations, cited pages and grounding queries</strong></td><td>Bing Webmaster Tools, AI Performance report</td><td>Which pages Microsoft&rsquo;s AI experiences cite, and for which queries</td><td>Microsoft only</td></tr>
+    <tr><td><strong>AI referral visits and citations</strong></td><td>Microsoft Clarity, Citations dashboard</td><td>Visits from AI tools and how often you&rsquo;re cited</td><td>Clarity must be installed on your site</td></tr>
+    <tr><td><strong>Leads from AI visits</strong></td><td>GA4</td><td>Whether visitors from tools such as ChatGPT turn into enquiries</td><td>Google&rsquo;s AI clicks usually appear as normal Google organic visits, so pair GA4 with Search Console</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 id="impression-share-bands">Reading impression share bands</h3>
+<p>
+  Don&rsquo;t panic if most of your non-branded query groups sit in the 0 to 20% band. That&rsquo;s normal right now. An analysis of 218 client campaigns by the agency First Page Sage put the median AI impression share at 13.4% for non-branded query groups and 72.4% for branded ones. Those exact percentages come from its own model, since Google only shows bands.
+</p>
+<p>
+  The groups worth your attention are the ones with plenty of impressions but a low band. AI answers are being shown for those topics, and you&rsquo;re mostly missing from them.
+</p>
+
+<h3 id="one-dashboard">Putting the data into one dashboard</h3>
+<p>
+  With AI data now in the Search Console API, you can build a single monthly view in Looker Studio. Combine Search Console AI data, Bing Webmaster Tools citations, Clarity&rsquo;s AI referrals and GA4 leads. Report branded and non-branded query groups separately, because branded groups will always look stronger.
+</p>
+<p>
+  <strong><em>Not sure where you stand in AI search?</em></strong> <em>Comptech&rsquo;s team can bring your Search Console and Bing data into one view and show you which topics you&rsquo;re missing.</em> <a href="/contact"><em>Book a free AI visibility audit</em></a>.
+</p>
+
+<h2 id="technical-geo-checklist">Technical GEO checklist</h2>
+<p>Most AI visibility problems we see are technical, not creative. This is the list we work through at the start of our <a href="/geo">Generative Engine Optimization services</a> for a new client.</p>
 <ol>
-  <li><strong>Establish an AI performance baseline in Search Console.</strong> Open the generative AI performance report and review impressions, clicks, and CTR by page. Compare each page&rsquo;s AI CTR with its overall CTR. Because data begins May 18, 2026, start recording monthly snapshots now.</li>
-  <li><strong>Monitor query groups and impression share as they roll out.</strong> When the cards appear in Insights, note the groups that match your products and services and the share band for each. Prioritize high-impression groups with low share, and investigate groups trending down for content that needs updating.</li>
-  <li><strong>Write answer-first, well-structured content.</strong> Open sections with a concise, self-contained answer, define terms on first use, and use descriptive headings that reflect real questions. Content that can be understood on its own is easier for any answer engine to retrieve and cite.</li>
-  <li><strong>Keep entities and structured data consistent.</strong> Use the same name for your organization, products, and services across your site and profiles. Implement structured data that matches visible content, such as Article, Organization, and FAQ markup where the page contains genuine questions and answers.</li>
-  <li><strong>Claim and maintain your Search Profile if eligible.</strong> If you meet the audience requirement, claim the profile, connect your platforms, and keep the bio and pinned content current.</li>
-  <li><strong>Distribute content across the platforms your audience uses.</strong> Verify platform properties in Search Console where available, and maintain consistent messaging across your website, video, and social channels so each reinforces the same topical expertise.</li>
-  <li><strong>Measure beyond Google.</strong> Search Console covers Google&rsquo;s AI features only. Track visibility in ChatGPT, Perplexity, and Gemini separately, and report AI visibility alongside organic search performance. For background on the discipline, see <a href="/blog/what-is-geo">What Is GEO (Generative Engine Optimization)? A Complete Guide for Businesses</a>.</li>
+  <li><strong>Let crawlers in.</strong> Microsoft names three common blockers: robots.txt rules that shut Bingbot out of key pages, CDN or firewall settings that stop it reaching content, and noindex tags on pages that should be found. Check Googlebot the same way, using URL Inspection in Search Console and the tools in Bing Webmaster Tools.</li>
+  <li><strong>Check your AI and snippet controls.</strong> Google&rsquo;s Search generative AI control in Search Console decides whether your content appears in AI Overviews, AI Mode and Discover&rsquo;s AI features. Google-Extended in robots.txt limits use in Google&rsquo;s AI products outside Search. Tags such as nosnippet and max-snippet can also keep text out of AI answers. Make each choice on purpose, not by accident.</li>
+  <li><strong>Put the facts buyers ask about in plain text.</strong> Price ranges, delivery steps, service areas, specifications and support hours belong on the page itself, not only inside PDFs, images or sales decks.</li>
+  <li><strong>State claims with their conditions.</strong> &ldquo;Live in about 30 days for a single workflow&rdquo; is something an AI can repeat with confidence. &ldquo;Fast delivery&rdquo; isn&rsquo;t.</li>
+  <li><strong>Answer the fan-out questions on each service page.</strong> For most B2B services that means cost, timeline, security, integrations and support after launch.</li>
+  <li><strong>Add structured data that matches the page.</strong> Organization, Service, FAQPage and Article markup with author and dates help machines read who you are. Only mark up what visitors can actually see.</li>
+  <li><strong>Keep your company facts identical everywhere.</strong> Your name, address, services and partner status should match across your website, Google Business Profile, Search profile, LinkedIn and directories.</li>
+  <li><strong>Tell search engines when pages change.</strong> Use IndexNow for Bing and keep the lastmod dates in your XML sitemap accurate.</li>
+  <li><strong>Make images and videos readable.</strong> Add descriptive alt text, captions and transcripts, since one in five searches now starts with voice, an image or a document.</li>
+  <li><strong>Build real connections.</strong> Add a Favorite button, claim your Search profile and link your YouTube, Instagram or X accounts to Search Console. Never pay for undisclosed praise or reviews.</li>
 </ol>
 
-<h2 id="how-comptech-can-help">How Comptech Enterprises Can Help</h2>
+<h2 id="30-day-plan">Your 30-day plan after Google&rsquo;s December 2026 changes</h2>
+<p>You don&rsquo;t need a six-month programme to start. Four focused weeks will show you where you stand and fix the biggest gaps.</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Week</th><th>What to do</th><th>You&rsquo;re done when</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>1. Baseline</strong></td><td>Export Search Console&rsquo;s generative AI reports and note any query groups and impression share bands. Verify your site in Bing Webmaster Tools and install Microsoft Clarity. Ask 10 real buyer questions in AI Mode, ChatGPT, Perplexity and Copilot and record who gets cited. Check whether traffic moved on 8 or 9 December.</td><td>You have a one-page snapshot to compare against</td></tr>
+    <tr><td><strong>2. Technical fixes</strong></td><td>Work through checklist items 1, 2, 6 and 8: crawler access, AI and snippet controls, structured data and change signals.</td><td>Crawlers can reach every key page and nothing is blocked by accident</td></tr>
+    <tr><td><strong>3. Evidence and coverage</strong></td><td>Rewrite your top five service pages so they state claims with conditions and answer the fan-out questions. Publish one case study with real numbers and dates.</td><td>Each key page answers cost, timeline, security, integrations and support</td></tr>
+    <tr><td><strong>4. Beyond your site</strong></td><td>Claim your Search profile, align your LinkedIn and directory listings, and share one expert post where your buyers spend time. Then ask the same 10 questions again.</td><td>You can see what changed since week 1</td></tr>
+  </tbody>
+</table>
+</div>
+<p>After the first month, review the numbers once a month. If the December core update starts during these 30 days, mark the date in your reports before you read anything into the changes.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is Google&rsquo;s December 2026 AI search update?</h3>
+<p>It isn&rsquo;t one update. Between 24 November and 9 December 2026, Google added AI clicks and impression share to Search Console, launched Favorites, explained how AI Overviews choose links, ran a spam update and announced a December core update in advance. Microsoft published its own GEO guidance on 9 December.</p>
+<h3>Is the December 2026 update a ranking change?</h3>
+<p>Partly. The Search Console reports and Favorites change what you can see and how people follow sites, not how pages rank. The December 2026 spam update, which ran on 8 and 9 December, and the upcoming December core update are ranking changes.</p>
+<h3>What is AI impression share in Google Search Console?</h3>
+<p>AI impression share shows how often Google&rsquo;s AI answers for a group of related queries include a link to your site. Search Console shows it in five 20% bands, only for query groups with more than 100 impressions, and is rolling it out to sites gradually.</p>
+<h3>Why can&rsquo;t I see AI query groups in my Search Console yet?</h3>
+<p>Google is releasing query groups over several weeks, so not every site has them yet. A group also needs more than 100 impressions before its impression share appears. Clicks and CTR in the generative AI reports arrived first, on 1 December 2026.</p>
+<h3>Do I need a separate strategy to rank in Google AI Mode?</h3>
+<p>Not a separate one. Google&rsquo;s AI features start from pages that already rank in its index, so SEO basics come first. On top of that, show real expertise, answer the related questions buyers ask, back every claim with evidence, and be present on the platforms your buyers use.</p>
+<h3>What is Microsoft&rsquo;s &ldquo;GEO in 2026&rdquo; guide?</h3>
+<p>It&rsquo;s a Microsoft Bing article published on 9 December 2026. It says AI agents recommend a business only when they find evidence they can trust: claims with conditions, current facts and pages that answer related questions. It also explains new settings that control how Microsoft can use your content in AI answers.</p>
+<h3>How can I tell if ChatGPT or Copilot mentions my business?</h3>
+<p>For Copilot and other Microsoft AI experiences, the AI Performance report in Bing Webmaster Tools shows which pages are cited and for which queries. ChatGPT has no equivalent report, so ask your key buyer questions in ChatGPT each month and track referral visits from chatgpt.com in GA4.</p>
+<h3>Did the December 2026 spam update target AI-generated content?</h3>
+<p>Google didn&rsquo;t say what it targeted and announced no new policies. Its existing spam policies apply however content is made, so pages mass-produced to manipulate rankings, with or without AI, remain at risk. Recovery after a spam update can take months.</p>
+
+<h2 id="free-ai-visibility-audit">Get a free AI visibility audit</h2>
 <p>
-  Comptech Enterprises works across AI, Generative Engine Optimization, and enterprise technology. Our <a href="/geo">GEO services</a> help B2B and enterprise brands understand and improve how they appear in AI-powered search, from auditing current visibility to improving content structure, entity consistency, and structured data. The new Search Console data makes the first step more concrete: interpreting query groups and impression share to find where a brand is visible, where it is not, and what to fix first.
+  Google&rsquo;s December 2026 AI search update gives every business the same new data. Teams that start using it now will have months of AI visibility history before their competitors begin.
 </p>
 <p>
-  <a href="/contact"><strong>Book an AI Search Visibility Audit</strong></a> to review your current position across Google&rsquo;s AI features and other answer engines.
-</p>
-
-<h2 id="faqs">Frequently Asked Questions</h2>
-<h3>What are AI clicks in Google Search Console?</h3>
-<p>AI clicks are clicks to your site from Google&rsquo;s AI features, including AI Overviews and AI Mode. Google added clicks and CTR to the generative AI performance report on December 1, 2026; previously the report showed impressions only.</p>
-
-<h3>What is AI impression share?</h3>
-<p>AI impression share is the percentage of AI responses for a query group that include at least one link to your site. It indicates how often you are visible within a topic. It is rolling out over the coming weeks.</p>
-
-<h3>What are query groups in Search Console?</h3>
-<p>Query groups cluster similar searches into topics. For AI features, they show what users search for when your site appears in an AI answer, without exposing individual queries. They are rolling out over the coming weeks.</p>
-
-<h3>What is Google Favorites?</h3>
-<p>Favorites combines Preferred Sources in Search and Follows in Discover. A favorited publisher or creator is surfaced across Top Stories, AI features in Search, and Discover. Existing selections convert automatically.</p>
-
-<h3>How do I claim a Google Search Profile?</h3>
-<p>Eligible creators and publishers can claim a profile at profile.google.com/claim. Eligibility depends on audience size, so check the current requirement on Google&rsquo;s profile page. Claiming a profile does not affect search ranking.</p>
-
-<h3>Can I separate AI Overviews data from AI Mode data?</h3>
-<p>Not currently. The generative AI performance report combines AI Overviews and AI Mode.</p>
-
-<h3>Does Search Console cover ChatGPT, Perplexity, or Gemini?</h3>
-<p>No. Search Console reports on Google&rsquo;s own AI features. Visibility in other answer engines must be measured with separate tools or manual monitoring.</p>
-
-<h3>Does GEO replace SEO?</h3>
-<p>No. Google says its AI features build on its core Search ranking and quality systems. SEO provides the foundation, and GEO focuses on being understood and cited in AI-generated answers.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-<p>
-  Google&rsquo;s December 2026 updates turn AI Search visibility into something businesses can measure. Clicks and CTR show what AI appearances deliver, query groups show the topics involved, and impression share shows how much of each topic a site holds. Favorites and Search Profiles add audience-building tools that carry across Search and Discover.
+  Comptech builds AI systems and enterprise IT infrastructure, so our GEO consulting in India covers the technical setup as well as the content. In a free AI visibility audit, we&rsquo;ll review your Search Console and Bing data, test the questions your buyers actually ask, and give you a short list of fixes in order of impact.
 </p>
 <p>
-  The practical takeaway: record a baseline now, track query groups and impression share as they reach your account, and pair SEO fundamentals with GEO practices. Comptech Enterprises helps organizations put that into practice through its <a href="/geo">GEO services</a> and its in-depth <a href="/blog/generative-engine-optimization-geo-guide-2026">Generative Engine Optimization guide for 2026</a>.
+  <a href="/geo">Explore our Generative Engine Optimization services</a> or <a href="/contact">book your free audit</a>.
 </p>
-
-<h2 id="sources">Sources</h2>
-<ul>
-  <li>Google Blog: Search discovery updates and insights (December 1, 2026)</li>
-  <li>Google Search Central: Search generative AI insights (December 2026)</li>
-  <li>Google Search Central: Introducing Search Generative AI performance reports (June 2026)</li>
-  <li>Google Blog: A new profile to help publishers and creators highlight their work on Search</li>
-</ul>
+<p><strong>Last updated:</strong> 12 December 2026. First published 11 December 2026, with all changes up to 9 December 2026.</p>
 
 <h2 id="related-reading">Related Reading</h2>
 <ul>
