@@ -66,6 +66,12 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // Post moved to a URL that matches its new title (Dec 2026).
+        source: "/blog/google-search-console-ai-clicks-query-groups-impression-share",
+        destination: "/blog/google-december-2026-ai-search-update",
+        permanent: true,
+      },
+      {
         source: "/annual-management-contracts",
         destination: "/services#amc",
         permanent: true,

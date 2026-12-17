@@ -44,7 +44,7 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    slug: "google-search-console-ai-clicks-query-groups-impression-share",
+    slug: "google-december-2026-ai-search-update",
     shortTitle: "Google December 2026 AI Search Update",
     title: "Google's December 2026 AI Search Update: What Changed and How to Get Recommended by AI",
     metaTitle: "Google's December 2026 AI Search Update: A GEO Action Plan",
