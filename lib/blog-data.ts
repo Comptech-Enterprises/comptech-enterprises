@@ -44,6 +44,307 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "custom-ai-agents-for-business",
+    shortTitle: "Custom AI Agents for Business",
+    title: "Custom AI Agents for Business: What They Are, What They Cost and When to Build One",
+    metaTitle: "Custom AI Agents for Business: Costs, Use Cases and ROI",
+    excerpt:
+      "What custom AI agents for business are, how they work, use cases, and when to build one instead of buying an off-the-shelf AI tool.",
+    metaDescription:
+      "What custom AI agents for business are, how they work, use cases, and when to build one instead of buying an off-the-shelf AI tool.",
+    category: "AI Education",
+    publishDate: "Dec 16, 2026",
+    readTime: "13 min read",
+    coverImage: "/blog/custom-ai-agents-for-business.webp",
+    coverWidth: 1200,
+    coverHeight: 630,
+    coverAlt: "Friendly robot at a laptop with the title Custom AI Agents for Business",
+    tags: [
+      "Custom AI Agents",
+      "Custom AI Agent Development",
+      "Enterprise AI Agents",
+      "AI Agent Cost in India",
+      "AI Agent Development Company in India",
+      "DPDP Act",
+    ],
+    faqs: [
+      {
+        q: "What is the difference between a custom AI agent and a chatbot?",
+        a: "A chatbot answers questions, usually from a script or an FAQ. A custom AI agent completes tasks. It looks up data in your ERP or CRM, decides the next step within your rules and takes an action, such as creating an order or booking a meeting, with a person approving key steps.",
+      },
+      {
+        q: "How long does it take to build a custom AI agent?",
+        a: "A focused custom AI agent for one workflow can usually reach a pilot within a few weeks. Projects that connect several systems, need private servers or handle sensitive data take longer, because integration, testing and security reviews add time. Comptech's first systems go live in about 30 days on average.",
+      },
+      {
+        q: "Can a custom AI agent connect to Tally, SAP or Zoho CRM?",
+        a: "In most cases, a custom AI agent can connect to Tally, SAP or Zoho CRM. If a system offers an API, the agent reads and updates it directly. If not, it can use secure database access or scheduled exports. A short technical check at the start shows which route applies.",
+      },
+      {
+        q: "Is it safe to use AI agents with customer and financial data under India's DPDP Act?",
+        a: "AI agents can handle customer and financial data safely if they're designed for it. What matters is where data is stored, who can access it, what the model provider may do with it and what gets logged. A custom agent lets you control all four. Most DPDP obligations apply from May 2027.",
+      },
+      {
+        q: "Should we buy an off-the-shelf AI tool or build a custom AI agent?",
+        a: "Buy an off-the-shelf AI tool for generic work like writing, summaries and meeting notes. Build a custom agent for high-volume workflows that run across your own systems or handle sensitive data. Many companies do both, adding one custom agent for the process that costs them the most time.",
+      },
+      {
+        q: "Does a custom AI agent need to be trained on our company data?",
+        a: "A custom AI agent usually doesn't need training on your data. Most use retrieval-augmented generation (RAG), looking up your documents and data at the moment they answer. Information stays current and there's no model to retrain. Fine-tuning is only worth it for very specialised language or formats.",
+      },
+    ],
+    author: {
+      name: "Paawan Purdhani",
+      role: "Comptech Enterprises",
+      avatar: "/images/logo.webp",
+      bio: "Writes about enterprise AI, automation and IT infrastructure at Comptech Enterprises.",
+    },
+    content: `
+<p class="lead">
+  <strong>Custom AI agents for business are AI systems built around one company&rsquo;s data, tools and rules.</strong> They read information, decide the next step within set limits and finish multi-step tasks, like updating a CRM or raising an invoice, with human sign-off.
+</p>
+<p>
+  They differ from off-the-shelf AI tools in one key way: they work inside your own ERP, CRM and messaging apps, and follow your approval steps. This guide is for Indian business and technology leaders deciding whether to build one. It covers real examples, data security, integration, the build process and ROI.
+</p>
+
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+  <li>A custom AI agent completes tasks across your systems instead of only answering questions, with a person approving the steps that matter.</li>
+  <li>India&rsquo;s DPDP Rules apply in full from May 2027, with fines of up to ₹250 crore for weak security safeguards.</li>
+  <li>MIT found AI projects run with specialised vendors or partners succeeded about 67% of the time, roughly twice the rate of internal builds.</li>
+</ul>
+
+<h2 id="what-is-a-custom-ai-agent">What is a custom AI agent?</h2>
+<p>
+  A custom AI agent is software that uses a large language model to do one specific job for one specific business. It&rsquo;s custom because it works from that company&rsquo;s own documents, data and rules. It&rsquo;s an agent because it can act in other systems, not just reply in a chat window.
+</p>
+<p>
+  People use the word &ldquo;agent&rdquo; loosely, so it helps to separate four tools that often get mixed up. Anthropic, the company behind the Claude models, draws a clear line. In a workflow, the steps are fixed in code. In an agent, the model decides its own next steps and which tools to use.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th></th><th>Chatbot</th><th>Workflow automation</th><th>Off-the-shelf AI tool</th><th>Custom AI agent</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>What it does</strong></td><td>Answers questions from a script or FAQ</td><td>Runs fixed steps, sometimes with one AI step</td><td>Helps one person write, search or summarise</td><td>Completes multi-step tasks for the business</td></tr>
+    <tr><td><strong>Who decides the steps</strong></td><td>A pre-written script</td><td>Your code</td><td>The person using it</td><td>The model, within your rules</td></tr>
+    <tr><td><strong>Works with your systems</strong></td><td>Rarely</td><td>Yes, through fixed connections</td><td>Through the vendor&rsquo;s connectors</td><td>Yes, built around your stack</td></tr>
+    <tr><td><strong>Example</strong></td><td>A website FAQ bot</td><td>A form entry copied into a CRM</td><td>Drafting an email in a chat tool</td><td>Checking stock and credit for a new order, then drafting the dispatch note for approval</td></tr>
+    <tr><td><strong>Pricing model</strong></td><td>Monthly subscription fee</td><td>Build cost plus hosting</td><td>Per user subscription</td><td>Build cost plus usage</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  In practice, the best enterprise AI agents mix both approaches. They follow fixed steps where a process is predictable and let the model decide only where judgement is needed. That keeps them faster and easier to control.
+</p>
+
+<h2 id="how-custom-ai-agents-work">How custom AI agents work</h2>
+<p>Every custom AI agent is built from six parts. The quality of an agent depends on how well those parts fit your business.</p>
+<ol>
+  <li><strong>The model.</strong> A large language model, such as GPT, Claude, Gemini or an open-source model, reads each request and works out what to do.</li>
+  <li><strong>Instructions and rules.</strong> These set the job: what the agent may do, what it must never do and when it must ask a person.</li>
+  <li><strong>Your knowledge.</strong> The agent looks up policies, price lists and product data at the moment it answers. This method is called retrieval-augmented generation (RAG), and it means no model has to be retrained.</li>
+  <li><strong>Tools and integrations.</strong> Connections to your ERP, CRM, email, WhatsApp or databases let the agent check facts and take actions.</li>
+  <li><strong>Memory.</strong> The agent keeps track of the current task and, where useful, past interactions such as a customer&rsquo;s order history.</li>
+  <li><strong>Guardrails.</strong> Permissions, approval steps, limits on what it can change and a log of every action.</li>
+</ol>
+
+<h3 id="one-task-start-to-finish">One task, start to finish</h3>
+<p>Here&rsquo;s how an order agent for a distributor could handle a WhatsApp message: &ldquo;Send 40 cartons of item X to our Pune branch next week.&rdquo;</p>
+<ol>
+  <li>The agent identifies the customer and the product.</li>
+  <li>It checks stock in the ERP and the customer&rsquo;s credit limit.</li>
+  <li>If both are fine, it drafts a sales order with a delivery date.</li>
+  <li>A sales coordinator approves the order with one click.</li>
+  <li>The agent posts the order and replies on WhatsApp with the order number.</li>
+</ol>
+<p>If the customer is over their credit limit, the agent sends the request to finance instead. Small rules like that separate a useful agent from an expensive mistake.</p>
+
+<h2 id="examples">Custom AI agents for business: examples from Indian enterprises</h2>
+<p>The best first agent takes over a high-volume job with clear rules that already costs your team hours every week. These are the areas where custom AI agents for business usually start.</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Department</th><th>What a custom agent does</th><th>Systems it usually connects to</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Sales</strong></td><td>Qualifies leads from the website and WhatsApp, updates the CRM and books meetings</td><td>Zoho, Salesforce, HubSpot, WhatsApp, calendars</td></tr>
+    <tr><td><strong>Finance</strong></td><td>Matches invoices to purchase orders, chases overdue payments and flags exceptions</td><td>Tally, SAP, bank statements, email</td></tr>
+    <tr><td><strong>HR</strong></td><td>Answers policy and leave questions and guides new joiners</td><td>Slack or Teams, HR policies, HRMS</td></tr>
+    <tr><td><strong>Operations</strong></td><td>Tracks stock, maintenance schedules and site reports</td><td>ERP, Google Sheets, internal apps</td></tr>
+    <tr><td><strong>Customer support</strong></td><td>Resolves routine tickets, drafts replies and escalates unusual cases</td><td>Helpdesk, order system, knowledge base</td></tr>
+    <tr><td><strong>Document-heavy teams</strong></td><td>Summarises long reports for different readers</td><td>Document stores, databases</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 id="agents-comptech-has-built">Agents Comptech has built</h3>
+<p>These are real projects from Comptech&rsquo;s <a href="/ai-solutions">AI solutions</a> team, described without client names:</p>
+<ul>
+  <li><strong>An HR assistant in Slack</strong> for a US cloud infrastructure company. Staff ask about policies, benefits and time off in plain language. The agent answers from internal HR documents and shows its sources.</li>
+  <li><strong>A medical report summariser</strong> for a US health-tech startup. It reads clinical reports and lab results, then writes a detailed summary for the doctor and a plain-language one for the patient.</li>
+  <li><strong>An AI sales agent</strong> for a multi-property hotel chain in India. It handles booking enquiries, qualifies leads and runs follow-ups automatically.</li>
+  <li><strong>An MIS with a built-in AI assistant</strong> for a coworking chain, covering occupancy, maintenance and centre reports. Leads from Meta ads flow straight into Zoho CRM.</li>
+  <li><strong>An operations agent with WhatsApp reminders</strong> for an event marketing agency. It&rsquo;s linked to the project tracker, so overdue tasks get chased and escalated without anyone stepping in.</li>
+</ul>
+
+<h2 id="custom-vs-off-the-shelf">Custom AI agents vs off-the-shelf AI tools</h2>
+<p>Off-the-shelf tools win on speed of setup. Custom agents win on integration and data control.</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Factor</th><th>Off-the-shelf AI tools</th><th>Custom AI agents</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Time to go live</strong></td><td>Days</td><td>A few weeks for a focused first agent</td></tr>
+    <tr><td><strong>ERP and CRM integration</strong></td><td>Limited to the vendor&rsquo;s connectors</td><td>Built for your systems, including older or in-house ones</td></tr>
+    <tr><td><strong>Data control</strong></td><td>Your data follows the vendor&rsquo;s terms and locations</td><td>You choose the model, hosting and storage location</td></tr>
+    <tr><td><strong>Fit to your process</strong></td><td>You adapt to the tool</td><td>The agent follows your rules and approvals</td></tr>
+    <tr><td><strong>Vendor lock-in</strong></td><td>High, as features change on the vendor&rsquo;s schedule</td><td>Lower, if you own the code and can switch models</td></tr>
+    <tr><td><strong>Maintenance</strong></td><td>Handled by the vendor</td><td>Needs a partner or an in-house team</td></tr>
+    <tr><td><strong>Example pricing</strong></td><td>Microsoft 365 Copilot: $30 per user/month (billed annually)</td><td>Build cost plus usage</td></tr>
+    <tr><td><strong>Best for</strong></td><td>Writing, summaries, meeting notes</td><td>Core, high-volume workflows across several systems</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 id="buy-or-build">When to buy and when to build</h3>
+<p>Buy an off-the-shelf tool when the work is general, your systems are mainstream cloud apps, the data isn&rsquo;t sensitive and you need results this month.</p>
+<p>Build a custom agent when the task repeats every day at high volume, runs across two or more systems, or involves customer, financial or health data you&rsquo;d rather keep in India.</p>
+<p>Most enterprises end up with both. Ready-made tools cover everyday productivity, and one custom agent takes on the workflow that costs the most time. Prove the return there before adding a second.</p>
+
+<h2 id="data-security-dpdp">Data security and India&rsquo;s DPDP rules</h2>
+<p>
+  Custom AI agents give you more control over personal data than most off-the-shelf tools, and that control matters more as India&rsquo;s data protection law takes effect. The government notified the <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" target="_blank" rel="noopener noreferrer">Digital Personal Data Protection Rules in November 2025</a>, with an 18-month phase-in. Most obligations, including security safeguards and breach reporting, apply from May 2027.
+</p>
+<p>
+  The penalties are high. Failing to take reasonable security safeguards can bring a fine of up to ₹250 crore. Failing to report a breach can cost up to ₹200 crore. Under the DPDP Act, your company also stays responsible for personal data when a vendor processes it for you.
+</p>
+
+<h3 id="off-the-shelf-data">Off-the-shelf tools</h3>
+<p>When staff paste customer details, invoices or HR records into a ready-made AI tool, the data goes to the vendor under the vendor&rsquo;s terms. Enterprise plans usually protect data better than free ones. Still, check where data is stored, how long it&rsquo;s kept and whether it can be used to train models.</p>
+
+<h3 id="custom-agents-data">Custom agents</h3>
+<p>With a custom agent, you decide these points yourself:</p>
+<ul>
+  <li><strong>Where it runs:</strong> a cloud region in India, a private cloud or your own data centre.</li>
+  <li><strong>Which model it uses:</strong> a commercial model under an enterprise agreement, or an open-source model that never leaves your network.</li>
+  <li><strong>What it can see:</strong> access that follows existing user roles, with personal details masked before they reach the model.</li>
+  <li><strong>What it records:</strong> a log of every action, which helps with audits and breach reporting.</li>
+</ul>
+
+<h3 id="vendor-questions">Five questions to ask any AI vendor</h3>
+<ol>
+  <li>Where will our data be stored and processed?</li>
+  <li>Is our data used to train your models, and can we opt out in writing?</li>
+  <li>How long do you keep prompts, files and outputs?</li>
+  <li>Can access follow our existing user roles?</li>
+  <li>How quickly will you tell us about a breach, and what will you share?</li>
+</ol>
+
+<h2 id="erp-crm-integration">Connecting AI agents to your ERP and CRM</h2>
+<p>
+  Integration is where custom agents earn their keep, and it&rsquo;s where off-the-shelf tools are weakest. An AI tool that can&rsquo;t read or update your core systems is just a faster way to copy and paste.
+</p>
+<p>
+  Ready-made tools work well when a business runs on mainstream cloud software with a supported connector. Many Indian enterprises don&rsquo;t. A typical stack mixes Tally or a customised ERP, Zoho or Salesforce for sales, WhatsApp for customers and a few Excel sheets holding it together. Gartner warns that fitting agents into legacy systems can be complex and costly, which is one reason so many projects stall.
+</p>
+<p>A custom agent is built around the stack you actually have:</p>
+<ul>
+  <li><strong>With an API,</strong> the agent reads and writes data directly, such as creating a sales order or updating a lead.</li>
+  <li><strong>Without an API,</strong> it uses secure database access or scheduled exports instead.</li>
+  <li><strong>When a decision matters,</strong> it pauses and asks a person to approve before anything is posted.</li>
+</ul>
+<p>For a coworking chain, for example, Comptech routed leads from Meta ad forms through Google Sheets into Zoho CRM. Nobody copies leads by hand any more, and the sales team sees each one as it arrives.</p>
+
+<h2 id="how-to-build">How to build a custom AI agent, step by step</h2>
+<p>Building a custom AI agent well means starting small, proving it on real data and only then scaling. This is the process Comptech follows.</p>
+<ol>
+  <li><strong>Audit the workflow.</strong> Map how the work happens today, how often and where time is lost. Pick the one task where an agent would save the most.</li>
+  <li><strong>Pilot on real data.</strong> Build a first version for that one task and run it beside your team, with a person approving every action.</li>
+  <li><strong>Roll out and train.</strong> Once the pilot beats the baseline, connect it to wider systems and train the people who&rsquo;ll work with it.</li>
+</ol>
+
+<h3 id="guardrails">Guardrails that stop costly mistakes</h3>
+<p>An agent that can act can also act wrongly, so safety is designed in from the first day:</p>
+<ul>
+  <li><strong>Approval steps</strong> for anything that moves money, changes records or contacts a customer, at least until the agent has a track record.</li>
+  <li><strong>Least access.</strong> The agent gets only the permissions its task needs.</li>
+  <li><strong>Untrusted input handling.</strong> Emails, forms and files from outside are treated as data, never as instructions, so a cleverly worded message can&rsquo;t take control.</li>
+  <li><strong>Testing before launch.</strong> A set of real past cases with known right answers runs before every change goes live.</li>
+  <li><strong>Logs and an exit.</strong> Every action is recorded, and anything unusual goes to a person instead of being guessed.</li>
+</ul>
+
+<h2 id="measuring-roi">Measuring ROI</h2>
+<p>Most enterprise AI spending hasn&rsquo;t paid off yet, but the projects that do pay off share a few habits. Two pieces of research show what they are.</p>
+<p>
+  In July 2025, MIT&rsquo;s NANDA initiative published <em>The GenAI Divide: State of AI in Business 2025</em>. It found that about 95% of enterprise generative AI pilots delivered no measurable impact on profit and loss. AI bought from specialised vendors or built with partners succeeded about 67% of the time, against roughly a third for internal builds. The study&rsquo;s methods have been debated, but its lesson holds: fit to the workflow matters more than the model.
+</p>
+<p>
+  <a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" target="_blank" rel="noopener noreferrer">Gartner predicts that over 40% of agentic AI projects will be cancelled by the end of 2027</a>, because of rising costs, unclear value or weak risk controls. Gartner also warns about &ldquo;agent washing&rdquo;, where chatbots are rebranded as agents, and estimates only about 130 of the thousands of agentic AI vendors are genuine.
+</p>
+
+<h3 id="how-to-measure-roi">How to measure ROI on your first agent</h3>
+<ol>
+  <li><strong>Pick one process</strong> with high volume and clear rules, such as order entry, invoice matching or lead follow-up.</li>
+  <li><strong>Record a baseline:</strong> tasks per month, minutes per task, error rate and cost.</li>
+  <li><strong>Set a target</strong> for each number with the team that does the work.</li>
+  <li><strong>Run a 30 to 60 day pilot</strong> on real data, with a person approving actions at first.</li>
+  <li><strong>Compare and decide.</strong> ROI = (value gained &minus; total cost) &divide; total cost. Track adoption too, since an unused agent returns nothing.</li>
+</ol>
+<p>Choose metrics that match the job. Collections teams can track days sales outstanding. Sales teams can track lead response time and conversion. Support teams can track tickets resolved without a person.</p>
+
+<h2 id="enterprise-it-partner">Why an enterprise IT partner makes a difference</h2>
+<p>
+  An enterprise IT partner makes a difference because most AI agents fail at the edges, not in the model. A firewall blocks a connection, permissions are wrong, a server runs out of capacity or nobody owns support after launch. Those are infrastructure problems.
+</p>
+<p><a href="/">Comptech</a> has spent more than 30 years supplying and supporting enterprise IT for over 200 clients, and now builds AI on top of that foundation. In practice, that means:</p>
+<ul>
+  <li><strong>Integration that respects your network.</strong> Access, security and backups are planned with the agent, not after something breaks.</li>
+  <li><strong>One partner from software to servers.</strong> You don&rsquo;t have to coordinate an AI developer, a hardware vendor and an AMC provider.</li>
+</ul>
+<p>
+  To map your first agent, talk to our <a href="/ai-solutions">custom AI agent development</a> team. For the hardware and network side, see our <a href="/services">enterprise IT infrastructure services</a>.
+</p>
+
+<h2 id="book-a-free-ai-audit">Book a free AI audit</h2>
+<p>
+  In a free AI audit, Comptech&rsquo;s team reviews that workflow, checks how it connects to your ERP and CRM, and tells you plainly whether a ready-made tool will do or custom AI agents for business are worth building. <a href="/contact">Book your free AI audit &rarr;</a>
+</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is the difference between a custom AI agent and a chatbot?</h3>
+<p>A chatbot answers questions, usually from a script or an FAQ. A custom AI agent completes tasks. It looks up data in your ERP or CRM, decides the next step within your rules and takes an action, such as creating an order or booking a meeting, with a person approving key steps.</p>
+<h3>How long does it take to build a custom AI agent?</h3>
+<p>A focused custom AI agent for one workflow can usually reach a pilot within a few weeks. Projects that connect several systems, need private servers or handle sensitive data take longer, because integration, testing and security reviews add time. Comptech&rsquo;s first systems go live in about 30 days on average.</p>
+<h3>Can a custom AI agent connect to Tally, SAP or Zoho CRM?</h3>
+<p>In most cases, a custom AI agent can connect to Tally, SAP or Zoho CRM. If a system offers an API, the agent reads and updates it directly. If not, it can use secure database access or scheduled exports. A short technical check at the start shows which route applies.</p>
+<h3>Is it safe to use AI agents with customer and financial data under India&rsquo;s DPDP Act?</h3>
+<p>AI agents can handle customer and financial data safely if they&rsquo;re designed for it. What matters is where data is stored, who can access it, what the model provider may do with it and what gets logged. A custom agent lets you control all four. Most DPDP obligations apply from May 2027.</p>
+<h3>Should we buy an off-the-shelf AI tool or build a custom AI agent?</h3>
+<p>Buy an off-the-shelf AI tool for generic work like writing, summaries and meeting notes. Build a custom agent for high-volume workflows that run across your own systems or handle sensitive data. Many companies do both, adding one custom agent for the process that costs them the most time.</p>
+<h3>Does a custom AI agent need to be trained on our company data?</h3>
+<p>A custom AI agent usually doesn&rsquo;t need training on your data. Most use retrieval-augmented generation (RAG), looking up your documents and data at the moment they answer. Information stays current and there&rsquo;s no model to retrain. Fine-tuning is only worth it for very specialised language or formats.</p>
+
+<h2 id="sources">Sources checked on 15 December 2026</h2>
+<ul>
+  <li><a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener noreferrer">Anthropic: Building effective agents</a></li>
+  <li><a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" target="_blank" rel="noopener noreferrer">PIB: DPDP Rules, 2025 notified</a></li>
+  <li><a href="https://webiis10.mondaq.com/india/data-protection/1706878/indias-digital-personal-data-protection-act-phased-rollout-and-key-compliance-milestones" target="_blank" rel="noopener noreferrer">AZB &amp; Partners via Mondaq: DPDP phased rollout</a></li>
+  <li><a href="https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html" target="_blank" rel="noopener noreferrer">Fortune via Yahoo Finance on the MIT NANDA report</a></li>
+  <li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" target="_blank" rel="noopener noreferrer">Gartner press release, 25 June 2025</a></li>
+</ul>
+
+<h2 id="related-reading">Related Reading</h2>
+<ul>
+  <li><a href="/blog/what-is-an-ai-agent">What Is an AI Agent? How AI agents work for business</a></li>
+  <li><a href="/blog/what-is-rag">What Is RAG? How AI agents answer from your own business data</a></li>
+  <li><a href="/blog/building-autonomous-sales-support-ai-agents">Building autonomous sales and support AI agents</a></li>
+</ul>
+`,
+  },
+  {
     slug: "google-december-2026-ai-search-update",
     shortTitle: "Google December 2026 AI Search Update",
     title: "Google's December 2026 AI Search Update: What Changed and How to Get Recommended by AI",
