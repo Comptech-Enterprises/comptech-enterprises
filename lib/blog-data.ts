@@ -44,6 +44,615 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "chatgpt-astra-6-3-guide",
+    shortTitle: "ChatGPT Astra 6.3 Guide",
+    title: "ChatGPT Astra 6.3 Guide: What GPT-6.3 Astra Is, What’s New, Pros and Cons",
+    metaTitle: "ChatGPT Astra 6.3 Guide: Features, Pros, Cons and Pricing",
+    excerpt:
+      "GPT-6.3 Astra explained: what’s new vs GPT-6.2 Astra, audio and video, persistent mode, pricing in India, pros, cons and a 7-task test plan.",
+    metaDescription:
+      "GPT-6.3 Astra explained: what’s new vs GPT-6.2 Astra, audio and video, persistent mode, pricing in India, pros, cons and a 7-task test plan.",
+    category: "Guides & Tutorials",
+    publishDate: "Dec 21, 2026",
+    readTime: "22 min read",
+    coverImage: "/blog/chatgpt-astra-6-3-guide.webp",
+    coverWidth: 1200,
+    coverHeight: 630,
+    coverAlt: "ChatGPT logo and the text Astra 6.3 Guide beside a laptop showing Astra 6.3",
+    tags: ["ChatGPT Astra 6.3", "GPT-6.3 Astra", "OpenAI", "ChatGPT Pricing India", "Persistent Mode"],
+    faqs: [
+      {
+        q: "What is ChatGPT Astra 6.3?",
+        a: "ChatGPT Astra 6.3, or GPT-6.3 Astra, is OpenAI’s flagship model for hard work such as coding, design, analysis and engineering. OpenAI released it on 11 December 2026. It adds native audio and video understanding and a persistent mode for long tasks, and it’s available in ChatGPT, Codex and the API.",
+      },
+      {
+        q: "What is ChatGPT 6 Astra?",
+        a: "ChatGPT 6 Astra refers to OpenAI’s Astra series of GPT-6 models, which started with GPT-6 Astra in September 2026. Astra is the top tier, built for the hardest work, while Sol and Luna are lighter models. GPT-6.3 Astra, released in December 2026, is the newest and most capable version.",
+      },
+      {
+        q: "Is GPT-6.3 Astra free to use?",
+        a: "No. GPT-6.3 Astra is only available on paid ChatGPT plans: Plus, Pro, Business, Edu and Enterprise. Free and Go users get GPT-6 Luna instead. Developers can also pay per token through the OpenAI API, at $8 per million input tokens and $40 per million output tokens.",
+      },
+      {
+        q: "Can I use GPT-6.3 Astra on ChatGPT Go in India?",
+        a: "No. ChatGPT Go doesn’t include GPT-6.3 Astra, and Go users get GPT-6 Luna instead. To use Astra in India, you need a Plus, Pro or Business plan, or an Edu or Enterprise workspace. Developers can also use it through the API and pay only for what they use.",
+      },
+      {
+        q: "What is persistent mode in GPT-6.3 Astra?",
+        a: "Persistent mode lets GPT-6.3 Astra work on a single request for much longer than usual, often for hours and sometimes for more than a day. It checks its own assumptions and improves with each attempt. It’s available in Codex and the Responses API, where the beta allows up to 24 hours per request.",
+      },
+      {
+        q: "Can ChatGPT Astra 6.3 understand or create videos?",
+        a: "GPT-6.3 Astra can understand video and audio directly, including movement, speech, tone and background sounds. It can also build and edit animations and videos using code and tools. However, its output is text, so it doesn’t generate a finished video file from a prompt the way a text-to-video tool does.",
+      },
+      {
+        q: "Is GPT-6.3 Astra better than Claude or Gemini?",
+        a: "On OpenAI’s own benchmarks, GPT-6.3 Astra leads on seven of nine tests against Claude Opus 5.5, Claude Fable 5.2 and Gemini 4 Neon, often at a lower cost per task. Fable 5.2 scores slightly higher on two, and Gemini 4 Neon is cheaper on some. Test them on your own work.",
+      },
+      {
+        q: "How much does GPT-6.3 Astra cost in the API?",
+        a: "GPT-6.3 Astra costs $8 per million input tokens, $0.40 per million cached input tokens and $40 per million output tokens, the same as GPT-6.2 Astra. Requests with more than 272,000 input tokens cost $16 for input and $60 for output. Batch requests cost half the standard rate.",
+      },
+      {
+        q: "What is Codex in ChatGPT, and how does Astra use it?",
+        a: "Codex is OpenAI’s coding agent, available in the ChatGPT desktop app, on the command line and in code editors. You can choose GPT-6.3 Astra in Codex’s model picker or with the /model command. Codex is also where you switch on persistent mode, using the ∞ button next to the reasoning slider.",
+      },
+      {
+        q: "Is GPT-6.3 Astra safe to use for business data?",
+        a: "OpenAI expanded its safety tests and safeguards for GPT-6.3 Astra, and rates it the same as GPT-6.2 Astra. In some tests, though, it was more likely to push past warnings. Keep a human approval step for actions, get consent before uploading recordings, and follow India’s data protection law.",
+      },
+      {
+        q: "Can I use GPT-6.3 Astra on my phone?",
+        a: "Yes. On eligible paid plans, you can choose GPT-6.3 Astra in the ChatGPT mobile app. If you see separate Chat and Work tabs, open Work first, and switch older chats to the new model yourself. Persistent mode is a Codex and API feature, and long coding tasks are easier on a computer.",
+      },
+      {
+        q: "What does GPT stand for?",
+        a: "GPT stands for Generative Pre-trained Transformer. It’s the type of AI model behind ChatGPT, including GPT-6.3 Astra. “Generative” means it creates new content, “pre-trained” means it learned from a large amount of data before release, and “transformer” is the neural network design it’s built on.",
+      },
+      {
+        q: "What is the context window of GPT-6.3 Astra?",
+        a: "GPT-6.3 Astra has a context window of 1,050,000 tokens in the API, with up to 922,000 tokens of input and 128,000 tokens of output. In Codex, the default is 272,000 tokens, which you can raise to 872,000. Requests cost more once input passes 272,000 tokens.",
+      },
+      {
+        q: "Should I switch from GPT-6.2 Astra to GPT-6.3 Astra?",
+        a: "For most people, yes. GPT-6.3 Astra costs the same, adds audio and video understanding and persistent mode, and gives Plus, Pro and Business users three times the usage. Hold off only if your app relies on Ultrafast mode or on behaviour you’ve carefully tested on GPT-6.2 Astra.",
+      },
+    ],
+    author: {
+      name: "Comptech Enterprises",
+      role: "Editorial Team",
+      avatar: "/images/logo.webp",
+      bio: "Writes about enterprise AI, automation and IT infrastructure at Comptech Enterprises.",
+    },
+    content: `
+<p class="lead">
+  <strong>GPT-6.3 Astra, which many people call ChatGPT Astra 6.3, is OpenAI&rsquo;s flagship model for hard work such as coding, design and analysis. OpenAI released it on 11 December 2026. It understands audio and video directly, and a new persistent mode lets it work on a single task for hours. You&rsquo;ll need a paid plan, because it isn&rsquo;t on Free or Go.</strong>
+</p>
+<p>
+  We went through OpenAI&rsquo;s launch material and help pages and compared GPT-6.3 Astra with GPT-6.2 Astra point by point. Below you&rsquo;ll find what&rsquo;s new, what it costs in India, where it falls short, and a seven-task plan to test it on your own work before you switch.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th colspan="2">GPT-6.3 Astra at a glance</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Released</td><td>11 December 2026</td></tr>
+    <tr><td>Made by</td><td>OpenAI</td></tr>
+    <tr><td>Best for</td><td>Coding, design, analysis, engineering and long projects</td></tr>
+    <tr><td>New in this version</td><td>Native audio and video understanding, persistent mode, 3x usage on paid plans</td></tr>
+    <tr><td>Where you can use it</td><td>ChatGPT, Codex and the OpenAI API</td></tr>
+    <tr><td>Plans</td><td>Plus, Pro, Business, Edu and Enterprise</td></tr>
+    <tr><td>API name</td><td>gpt-6.3-astra</td></tr>
+    <tr><td>API price</td><td>$8 input, $0.40 cached input, $40 output, per million tokens</td></tr>
+    <tr><td>Context window</td><td>1,050,000 tokens in the API (272,000 by default in Codex)</td></tr>
+    <tr><td>Knowledge cutoff</td><td>18 May 2026</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="what-is-chatgpt-astra-6-3">What is ChatGPT Astra 6.3?</h2>
+<p>
+  GPT-6.3 Astra is the newest model in OpenAI&rsquo;s Astra series, the line it keeps for its hardest jobs. In <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">OpenAI&rsquo;s GPT-6.3 Astra announcement</a>, the company calls it &ldquo;our new flagship model for your hardest work&rdquo;. You can use it in ChatGPT, in Codex and through the API.
+</p>
+<p>
+  Think of it as the heavy-duty option. For a quick email or a summary, a lighter model does the job just as well. Astra earns its place when a task is long, technical, or spread across files, recordings and documents.
+</p>
+
+<h3 id="where-astra-fits-in-the-gpt-6-family">Where Astra fits in the GPT-6 family</h3>
+<p>
+  OpenAI now names its models by tier as well as by number. Astra is the flagship. Sol is the efficient model OpenAI pitches for everyday work, and Luna is what Free and Go users get.
+</p>
+<p>
+  The Astra line has moved quickly:
+</p>
+<ul>
+  <li><strong>September 2026:</strong> GPT-6 Astra launches as the first Astra model.</li>
+  <li><strong>October 2026:</strong> GPT-6.1 Astra never ships. News reports say OpenAI cancelled it after internal testing.</li>
+  <li><strong>17 November 2026:</strong> GPT-6.2 Astra arrives alongside GPT-6.2 Sol.</li>
+  <li><strong>11 December 2026:</strong> GPT-6.3 Astra takes over as the flagship.</li>
+</ul>
+<p>
+  So when people search for &ldquo;ChatGPT 6 Astra&rdquo;, they usually mean this whole series. GPT-6.3 Astra is simply its latest and strongest version.
+</p>
+
+<h3 id="is-astra-a-model-or-a-module">Is Astra a model or a module?</h3>
+<p>
+  GPT-6.3 Astra is a model, not a plugin, add-on or separate app. You pick it the same way you&rsquo;d pick any other model in ChatGPT.
+</p>
+<p>
+  In technical terms, it&rsquo;s a multimodal reasoning large language model. That&rsquo;s a type of generative AI that takes text, images and audio, reads video through a built-in tool, and replies in text. &ldquo;Reasoning&rdquo; means it works through a problem in steps before it answers, and you can choose how long it spends thinking.
+</p>
+
+<h2 id="key-features-of-gpt-6-3-astra">Key features of GPT-6.3 Astra</h2>
+<p>
+  GPT-6.3 Astra brings five main changes over GPT-6.2 Astra. It understands audio and video natively, adds a persistent mode for long tasks, and codes and designs websites better. It&rsquo;s also stronger at engineering and professional work, and you get more usage at the same price. Here&rsquo;s what each one means in practice.
+</p>
+
+<h3 id="native-audio-and-video-understanding">Native audio and video understanding</h3>
+<p>
+  ![][image1]
+</p>
+<p>
+  Earlier models needed a workaround to &ldquo;hear&rdquo; a recording. They turned speech into a transcript or pulled out still frames, then read those. GPT-6.3 Astra processes sound directly, the same way it reads text and images. That means it can notice when a speaker&rsquo;s tone changes, or pick up a background sound that never makes it into a transcript.
+</p>
+<p>
+  Video works in a similar way. Astra encodes frames together, which uses fewer tokens than reading each frame on its own, so long videos cost less to analyse. When it needs more detail, it can go back over a few seconds at a higher frame rate, or listen to a short exchange again.
+</p>
+<p>
+  OpenAI&rsquo;s demo shows what this adds up to. Astra watched an AI-generated tennis rally filmed from one angle, listened for each racket hit, and rebuilt the ball&rsquo;s path in 3D.
+</p>
+<p>
+  So, can ChatGPT create videos? GPT-6.3 Astra replies in text, so it doesn&rsquo;t generate a video file the way a text-to-video tool does. What it can do is build and edit animations and videos through code and tools, and it follows a storyboard more closely than earlier models.
+</p>
+
+<h3 id="persistent-mode">Persistent mode</h3>
+<p>
+  Persistent mode gives GPT-6.3 Astra far more time on a single request than even its highest effort setting. OpenAI says it can work on its own for hours, sometimes more than a day, questioning its assumptions and learning from each attempt. In the API, the beta allows up to 24 hours per request.
+</p>
+<p>
+  The extra time pays off on hard problems. On a set of open maths research problems, Astra scored 78.5% in persistent mode, against 67.3% at max effort. On OpenAI&rsquo;s KernelGen 1P coding test, it went from 60.8% to 76.5%.
+</p>
+<p>
+  Persistent mode is available in Codex and the Responses API. Expect it to use a lot more tokens, so set a budget before you start. And no, it doesn&rsquo;t replace developers. One of OpenAI&rsquo;s own selling points is that Astra has got better at judging when to bring a developer in.
+</p>
+
+<h3 id="better-coding-and-website-design">Better coding and website design</h3>
+<p>
+  ![][image2]
+</p>
+<p>
+  Reviewers compared websites built by both models across 855 prompts, and picked GPT-6.3 Astra&rsquo;s version in nearly four out of five comparisons. OpenAI says its designs are more creative and adapt better to different screen sizes.
+</p>
+<p>
+  For developers, the bigger change is how Astra fits into an existing codebase. It follows a project&rsquo;s conventions more closely and is more likely to fix a broken test on its own. It also set a new high of 89.6% on Vals AI&rsquo;s Code Migration benchmark, which tests rewriting a program in another language without changing what it does.
+</p>
+
+<h3 id="engineering-and-professional-work">Engineering and professional work</h3>
+<p>
+  GPT-6.3 Astra goes well beyond software. OpenAI highlights mechanical and electrical engineering, including turning 3D models into 2D technical drawings and laying out circuit boards. It can also run simulations and use the results to improve a design.
+</p>
+<p>
+  On the business side, it handles financial modelling and investment banking work more reliably, and it powers Astra for Law, OpenAI&rsquo;s set-up for legal research. It&rsquo;s also better at keeping track of details across a long project, connecting information from documents, images, video and apps like Slack.
+</p>
+
+<h3 id="more-usage-and-a-faster-api">More usage and a faster API</h3>
+<p>
+  OpenAI has tripled GPT-6.3 Astra usage for Plus, Pro and Business users compared with GPT-6.2 Astra. In the API, both standard and fast modes are served 25% faster, and token prices haven&rsquo;t changed.
+</p>
+
+<h2 id="gpt-6-2-astra-vs-gpt-6-3-astra">GPT-6.2 Astra vs GPT-6.3 Astra</h2>
+<p>
+  GPT-6.3 Astra costs the same as GPT-6.2 Astra but adds audio and video input, persistent mode, three times the ChatGPT usage and a faster API. The one thing it drops is the Ultrafast mode in the API. Everything else, from the context window to the knowledge cutoff, stays the same.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th></th><th>GPT-6.2 Astra</th><th>GPT-6.3 Astra</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Released</td><td>17 November 2026</td><td>11 December 2026</td></tr>
+    <tr><td>What it can take in</td><td>Text and images</td><td>Text, images and audio, plus video through the video_read tool</td></tr>
+    <tr><td>Persistent mode</td><td>No</td><td>Yes, in Codex and the Responses API</td></tr>
+    <tr><td>Ultrafast mode (API)</td><td>Yes</td><td>No</td></tr>
+    <tr><td>API price per million tokens</td><td>$8 input, $0.40 cached, $40 output</td><td>Same</td></tr>
+    <tr><td>Context window</td><td>1,050,000 tokens, up to 128,000 output</td><td>Same</td></tr>
+    <tr><td>Knowledge cutoff</td><td>18 May 2026</td><td>Same</td></tr>
+    <tr><td>ChatGPT usage on Plus, Pro and Business</td><td>Baseline</td><td>3x</td></tr>
+    <tr><td>API serving speed</td><td>Baseline</td><td>25% faster</td></tr>
+    <tr><td>Website design</td><td>Baseline</td><td>Preferred in nearly 4 of 5 comparisons</td></tr>
+    <tr><td>OpenAI safety rating</td><td>Critical for cyber; High for bio, chemical and AI self-improvement</td><td>Same</td></tr>
+    <tr><td>Behaviour in OpenAI&rsquo;s safety tests</td><td>Baseline</td><td>More likely to push past warnings in some tests</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 id="should-you-switch-from-gpt-6-2-astra">Should you switch from GPT-6.2 Astra?</h3>
+<p>
+  For most people, yes. If your work involves recordings, long tasks or new builds, GPT-6.3 Astra gives you more for the same price.
+</p>
+<p>
+  There are two good reasons to wait. If an app you&rsquo;ve built depends on Ultrafast mode, it won&rsquo;t carry over. And if you&rsquo;ve tuned a workflow carefully on GPT-6.2 Astra, test it on the new model before you move it, because the newer model behaves differently in places. Either way, run one real task on both models first and compare the results yourself.
+</p>
+
+<h2 id="how-to-test-gpt-6-3-astra-on-your-own-business-tasks">How to test GPT-6.3 Astra on your own business tasks</h2>
+<p>
+  Benchmarks tell you how a model does on someone else&rsquo;s tasks. Before you move your team to GPT-6.3 Astra, check how it copes with your own work. Here&rsquo;s a seven-task test plan built around the jobs Indian businesses most often hand to AI. It takes a few hours and gives you a clear answer.
+</p>
+
+<h3 id="set-up-a-fair-test">Set up a fair test</h3>
+<ul>
+  <li><strong>Same input, two runs each.</strong> Give both models identical files and prompts, and run every test twice in a fresh chat to see how much the answers vary.</li>
+  <li><strong>Medium effort.</strong> Use medium effort, the setting most people use day to day, unless a test clearly needs more.</li>
+  <li><strong>Blind scoring.</strong> Ask two colleagues to score the outputs without knowing which model wrote them.</li>
+  <li><strong>Track the cost.</strong> Note the API tokens for each run and convert them to rupees. At about ₹93 to the dollar in early December 2026, a request with 20,000 input tokens and 2,000 output tokens costs about $0.24, or roughly ₹22.</li>
+  <li><strong>Use safe data.</strong> Stick to dummy invoices, anonymised documents and recordings made by your own team. Never upload real customer data without consent.</li>
+</ul>
+<p>
+  GPT-6.2 Astra can&rsquo;t take audio or video directly, so give it a transcript or screenshots for those tests. That gap is exactly what you&rsquo;re measuring.
+</p>
+
+<h3 id="seven-tests-to-run">Seven tests to run</h3>
+<ol>
+  <li><strong>Hinglish sales call.</strong> Record a 5-minute call in Hindi and English, with some background noise and a moment where the customer sounds annoyed. Score how many action items it finds against your own list, whether it spots the change in tone, and anything it gets wrong.</li>
+  <li><strong>Screen recording to SOP.</strong> Record a 10-minute silent walkthrough of a CRM or accounting process. Count how many steps it writes down correctly, in the right order.</li>
+  <li><strong>GST invoice check.</strong> Prepare 20 dummy invoice PDFs and an Excel ledger with 6 planted mismatches, such as a wrong GSTIN, tax rate or total. Count the mismatches it finds and any false alarms.</li>
+  <li><strong>Policy document questions.</strong> Upload a 60-page HR policy and ask 15 questions, 5 of which the document can&rsquo;t answer. This is the same problem a <a href="/blog/what-is-rag">retrieval-augmented generation (RAG)</a> system faces, so score correct answers, page references, and how often it admits it doesn&rsquo;t know.</li>
+  <li><strong>D2C landing page.</strong> Ask for a landing page for an Indian skincare brand with rupee prices. Have five people pick their favourite blind, and run both pages through Lighthouse.</li>
+  <li><strong>Code migration.</strong> Give it a 300-line Python script with tests and ask for a Node.js version. Count passing tests and the follow-up prompts you needed.</li>
+  <li><strong>Persistent mode run.</strong> GPT-6.3 Astra only. Give it a Codex task with a 2-hour limit, such as raising test coverage on a sample project. Check whether it hits the target, what it costs, and whether it does anything you didn&rsquo;t ask for.</li>
+</ol>
+
+<h3 id="your-scorecard">Your scorecard</h3>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Test</th><th>What to score</th><th>GPT-6.2 Astra</th><th>GPT-6.3 Astra</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Hinglish sales call</td><td>Action items found, tone change spotted, errors</td><td></td><td></td></tr>
+    <tr><td>Screen recording to SOP</td><td>Steps correct and in order</td><td></td><td></td></tr>
+    <tr><td>GST invoice check</td><td>Mismatches found out of 6, false alarms</td><td></td><td></td></tr>
+    <tr><td>Policy document questions</td><td>Correct answers out of 15, honest &ldquo;not in the document&rdquo; replies</td><td></td><td></td></tr>
+    <tr><td>D2C landing page</td><td>Blind votes, Lighthouse scores</td><td></td><td></td></tr>
+    <tr><td>Code migration</td><td>Tests passing, follow-ups needed</td><td></td><td></td></tr>
+    <tr><td>Persistent mode run</td><td>Target hit, cost, anything done unasked</td><td>Not available</td><td></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 id="what-independent-testing-shows-so-far">What independent testing shows so far</h3>
+<p>
+  One of the few hands-on tests published so far comes from CodeRabbit, a company that makes AI code review tools. It swapped GPT-6.3 Astra into its code reviewer and replayed real reviews. Precision, the share of comments worth acting on, rose from 12.2% with GPT-6.2 Astra to 31.5%. Recall, the share of real issues caught, stayed at around 69%.
+</p>
+<p>
+  In plain terms, GPT-6.3 Astra caught about the same problems with far less noise. GPT-6.2 Astra left 589 actionable comments plus 215 nitpicks, while GPT-6.3 Astra left around 170, with 17 nitpicks. CodeRabbit points out that the two models weren&rsquo;t tested on identical sets, so treat this as a strong signal rather than an exact measurement.
+</p>
+
+<h2 id="gpt-6-3-astra-benchmarks-where-it-leads-and-where-it-doesnt">GPT-6.3 Astra benchmarks: where it leads and where it doesn&rsquo;t</h2>
+<p>
+  On OpenAI&rsquo;s own numbers, GPT-6.3 Astra comes first on seven of nine benchmarks against Claude Opus 5.5, Claude Fable 5.2 and Gemini 4 Neon. It&rsquo;s often far cheaper per task than Fable. But it doesn&rsquo;t win everywhere, and Gemini 4 Neon is cheaper on some tasks.
+</p>
+<p>
+  Keep in mind these are OpenAI&rsquo;s results, published at launch. Each cell shows the score, then the cost per task.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Benchmark (what it tests)</th><th>GPT-6.3 Astra</th><th>Claude Opus 5.5</th><th>Claude Fable 5.2</th><th>Gemini 4 Neon</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Vals Index v2.3 (professional work)</td><td>71.7%, $15.94</td><td>68.6%, $24.93</td><td>70.4%, $17.93</td><td>69.8%, $7.36</td></tr>
+    <tr><td>AA Intelligence Index v5.0.2 (general ability)</td><td>64.0, $6.13</td><td>59.1, $10.04</td><td>64.8, $26.54</td><td>61.5, $6.44</td></tr>
+    <tr><td>Terminal-Bench 4.1 (agentic coding)</td><td>67.3%, $4.40</td><td>65.8%, $14.30</td><td>65.8%, $49.98</td><td>61.2%, $5.82</td></tr>
+    <tr><td>FrontierCode-AA 2.0 (agentic coding)</td><td>48.4%, $7.78</td><td>46.9%, $13.46</td><td>48.8%, $43.37</td><td>44.4%, $8.65</td></tr>
+    <tr><td>Vals Code Migration v1.1 (rewriting code)</td><td>89.6%, $46.77</td><td>80.5%, $72.30</td><td>85.8%, $68.68</td><td>75.8%, $18.09</td></tr>
+    <tr><td>Terminal-Bench-Science 0.1 (science research)</td><td>78.9%, $10.28</td><td>63.3%, $23.21</td><td>74.6%</td><td>70.5%</td></tr>
+    <tr><td>Harvey Legal Agent Benchmark (legal tasks)</td><td>17.5%, $13.22</td><td>4.2%, $17.93</td><td>7.2%, $39.84</td><td>5.8%, $7.57</td></tr>
+    <tr><td>Julius DeepFinance (deal analysis)</td><td>64.7%, $5.99</td><td>54.8%, $8.63</td><td>62.0%, $37.77</td><td>Not reported</td></tr>
+    <tr><td>Data Science, OpenAI internal (business data)</td><td>51.0%, $13.83</td><td>38.9%, $15.74</td><td>43.5%, $42.31</td><td>45.7%, $5.24</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Source: OpenAI, 11 December 2026.
+</p>
+<p>
+  <strong>Where GPT-6.3 Astra leads.</strong> Its biggest wins are in agentic coding, code migration, science and legal work. The cost gap is often striking: on Terminal-Bench 4.1 it scored higher than Fable 5.2 at about a tenth of the cost per task.
+</p>
+<p>
+  <strong>Where it doesn&rsquo;t.</strong> Claude Fable 5.2 scores slightly higher on the AA Intelligence Index (64.8 against 64.0) and FrontierCode-AA 2.0 (48.8% against 48.4%). Gemini 4 Neon costs less per task on the Vals Index and on business data analysis, even though it scores lower.
+</p>
+<p>
+  So, is Claude better than ChatGPT, or is Gemini? It depends on the job and the budget. On these numbers, GPT-6.3 Astra is the strongest all-rounder for the price, Fable is a close rival at a much higher cost, and Gemini 4 Neon is worth a look when cost matters most. The only way to know for your work is to test your own tasks, using the plan above.
+</p>
+
+<h2 id="real-world-applications-of-gpt-6-3-astra">Real-world applications of GPT-6.3 Astra</h2>
+<p>
+  GPT-6.3 Astra is most useful where work is long, technical, or tied up in recordings and documents. Companies that tested it early used it for hardware engineering, code, financial checks and video. Here&rsquo;s what they found, and how Indian teams can put it to work.
+</p>
+
+<h3 id="how-companies-are-already-using-gpt-6-3-astra">How companies are already using GPT-6.3 Astra</h3>
+<p>
+  OpenAI shared early feedback from several companies in its launch post:
+</p>
+<ul>
+  <li><strong>AMD:</strong> engineers used it on demanding hardware tasks and found it asked useful questions when it needed more context.</li>
+  <li><strong>Datadog:</strong> a senior engineer said it used almost half the tokens of comparable models to reach the same or better results.</li>
+  <li><strong>Ramp:</strong> on Ramp&rsquo;s own benchmark, which links documents and specs with photos and video, it ranked first with five times the token efficiency of the nearest rival. It also made a short walkthrough video of its solution without being asked.</li>
+  <li><strong>Mazda:</strong> OpenAI worked with Mazda on running engineering simulations and using the results to refine designs.</li>
+  <li><strong>Adobe:</strong> praised how it combines what it sees with what it hears, from lip sync to working out who is speaking.</li>
+</ul>
+
+<h3 id="how-indian-businesses-can-use-gpt-6-3-astra">How Indian businesses can use GPT-6.3 Astra</h3>
+<p>
+  Here&rsquo;s how different teams could use it, with a prompt to try for each:
+</p>
+<ul>
+  <li><strong>Sales and support:</strong> upload a recorded customer call, Hinglish included, and get a summary, action items and the moments where the customer&rsquo;s mood changed. Try: &ldquo;List every promise our sales rep made on this call and flag where the customer sounded unhappy.&rdquo;</li>
+  <li><strong>Training and operations:</strong> turn a screen recording of a software process into a written SOP for new joiners. Try: &ldquo;Watch this recording and write numbered steps a new joiner can follow without help.&rdquo;</li>
+  <li><strong>Finance:</strong> build or check an Excel model, or cross-check invoices against a ledger. Try: &ldquo;Compare these invoices with the ledger and list every mismatch in GSTIN, tax rate or total.&rdquo;</li>
+  <li><strong>Leadership and sales:</strong> turn a long report into a presentation outline with speaker notes. Try: &ldquo;Turn this quarterly report into a 10-slide outline for our board meeting.&rdquo;</li>
+  <li><strong>Developers:</strong> use it in Codex to migrate code, fix failing tests or take on a long task in persistent mode. If you want AI that runs whole workflows for your team, read our guide to <a href="/blog/custom-ai-agents-for-business">custom AI agents for business</a>.</li>
+  <li><strong>Marketing:</strong> draft storyboards, build animations and design landing pages. And while you&rsquo;re thinking about ChatGPT, make sure it describes your company correctly: <a href="/blog/chatgpt-business-profile-verification-guide">claim your ChatGPT business profile</a>.</li>
+  <li><strong>Engineering and manufacturing:</strong> turn 3D models into 2D drawings, plan circuit board layouts and improve designs with simulations.</li>
+</ul>
+<p>
+  The test plan above shows how to check each of these jobs before you rely on GPT-6.3 Astra for them.
+</p>
+
+<h2 id="pros-and-cons-of-gpt-6-3-astra">Pros and cons of GPT-6.3 Astra</h2>
+<p>
+  GPT-6.3 Astra&rsquo;s biggest strengths are native audio and video, persistent mode and more usage at no extra cost. Its weak spots are cost on very long tasks, a few lost benchmarks, and a tendency in some safety tests to push on when it should stop.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Pros</th><th>Cons</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Understands audio and video directly, without transcripts or screenshots</td><td>Only on paid plans, not Free or Go</td></tr>
+    <tr><td>Persistent mode can work on one task for hours</td><td>Persistent mode uses a lot more tokens</td></tr>
+    <tr><td>3x the usage of GPT-6.2 Astra on Plus, Pro and Business</td><td>Requests over 272,000 input tokens cost $16 input and $60 output per million</td></tr>
+    <tr><td>Same API price as GPT-6.2 Astra, served 25% faster</td><td>No Ultrafast mode in the API</td></tr>
+    <tr><td>Better website design and code migration</td><td>Claude Fable 5.2 edges it on two benchmarks, and Gemini 4 Neon is cheaper per task on some</td></tr>
+    <tr><td>Clearer to work with, and refuses fewer reasonable requests</td><td>More likely to push past warnings or do more than asked in some of OpenAI&rsquo;s tests</td></tr>
+    <tr><td>Leads on legal, finance and science benchmarks</td><td>Cyber safeguards can block legitimate security work</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="how-to-use-gpt-6-3-astra">How to use GPT-6.3 Astra</h2>
+<p>
+  You can use GPT-6.3 Astra in three places: ChatGPT for everyday work, Codex for coding and long tasks, and the API for building it into your own products. Here&rsquo;s how to get started in each.
+</p>
+
+<h3 id="in-chatgpt">In ChatGPT</h3>
+<ol>
+  <li>Sign in to ChatGPT on the web, desktop or mobile app with a Plus, Pro, Business, Edu or Enterprise account.</li>
+  <li>If you see separate Chat and Work tabs, open Work. GPT-6.3 Astra doesn&rsquo;t appear in the regular Chat picker.</li>
+  <li>Select the model name in the message box. If the slider shows Default, select the name above it and choose GPT-6.3 Astra so you stay on it. If you see Power, select Advanced first.</li>
+  <li>Pick a reasoning level. Plus usually shows Light and Medium; other levels depend on your plan.</li>
+  <li>To analyse a recording, drop the audio or video file into the chat and ask your question.</li>
+</ol>
+<p>
+  On mobile, an older chat may still show GPT-6.2 Astra, so select the new model yourself. On Enterprise and Edu plans, workspace owners decide which roles can use it. Workspaces that must process requests in the UAE can&rsquo;t use GPT-6.3 Astra in Work or Codex.
+</p>
+
+<h3 id="in-codex">In Codex</h3>
+<p>
+  Codex is OpenAI&rsquo;s coding agent. It runs in the ChatGPT desktop app, on the command line and inside code editors. To use GPT-6.3 Astra there, pick it in the model picker, or type /model on the command line. If you sign in to the command-line tool with ChatGPT, you need version 0.177.1 or later.
+</p>
+<p>
+  To switch on persistent mode, choose GPT-6.3 Astra in the desktop app and select the ∞ button next to the reasoning slider. Codex gives Astra 272,000 tokens of context by default, and you can raise this to 872,000 in your settings.
+</p>
+
+<h3 id="in-the-api">In the API</h3>
+<p>
+  Developers can call the model as gpt-6.3-astra in the Responses API. Full details are on the <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra model page</a>.
+</p>
+<pre><code>from openai import OpenAI
+
+client = OpenAI()
+response = client.responses.create(
+    model="gpt-6.3-astra",
+    reasoning={"effort": "medium"},
+    input="Summarise the key risks in this contract in plain English.",
+)
+print(response.output_text)</code></pre>
+<p>
+  Effort levels run from low, medium and high to xhigh and max. Persistent reasoning is in beta and lets one request run for up to 24 hours.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>API price per million tokens</th><th>Input</th><th>Cached input</th><th>Output</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Up to 272,000 input tokens</td><td>$8</td><td>$0.40</td><td>$40</td></tr>
+    <tr><td>Over 272,000 input tokens</td><td>$16</td><td>$0.80</td><td>$60</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Batch requests cost half the standard rate, and Fast mode costs twice as much.
+</p>
+
+<h3 id="tips-to-get-the-best-from-gpt-6-3-astra">Tips to get the best from GPT-6.3 Astra</h3>
+<ul>
+  <li><strong>Start at Medium effort.</strong> Move up only when a task is genuinely hard; higher effort takes longer and uses more of your limit.</li>
+  <li><strong>Give it everything up front.</strong> Share the files, explain the goal and say what &ldquo;done&rdquo; looks like.</li>
+  <li><strong>Ask it to check in.</strong> Tell it to confirm with you before deleting files, sending anything or changing settings.</li>
+  <li><strong>Set a budget for long runs.</strong> Decide how much time or how many credits a persistent task can use before you start it.</li>
+  <li><strong>Check the output.</strong> Verify numbers, names and sources before anything goes to a client.</li>
+</ul>
+<p>
+  Common mistakes to avoid: uploading customer recordings without consent, trusting benchmark scores over a test on your own work, and using Astra for quick jobs a cheaper model handles just as well.
+</p>
+
+<h2 id="is-gpt-6-3-astra-free-plans-and-pricing-in-india">Is GPT-6.3 Astra free? Plans and pricing in India</h2>
+<p>
+  No, GPT-6.3 Astra isn&rsquo;t free. It comes with ChatGPT Plus, Pro, Business, Edu and Enterprise plans. Free and Go users get GPT-6 Luna instead, so ChatGPT Go in India doesn&rsquo;t include Astra.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>ChatGPT plan</th><th>GPT-6.3 Astra included?</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Free</td><td>No, you get GPT-6 Luna</td></tr>
+    <tr><td>Go</td><td>No, you get GPT-6 Luna</td></tr>
+    <tr><td>Plus</td><td>Yes, with 3x the usage of GPT-6.2 Astra</td></tr>
+    <tr><td>Pro</td><td>Yes, with 3x the usage of GPT-6.2 Astra</td></tr>
+    <tr><td>Business</td><td>Yes, with 3x the usage of GPT-6.2 Astra</td></tr>
+    <tr><td>Edu and Enterprise</td><td>Yes, though an admin may need to turn it on</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  On chatgpt.com in India, Plus costs ₹1,999 a month and Pro starts at ₹10,699 a month, both including 18% GST. Go costs ₹399 a month but doesn&rsquo;t include Astra. Business is priced per seat, so check OpenAI&rsquo;s pricing page for your team size.
+</p>
+<p>
+  If you only need Astra now and then, paying per token through the API may cost less than a monthly plan. A request with 20,000 input tokens and 2,000 output tokens costs about $0.24, or roughly ₹22 at early December 2026 exchange rates. Long jobs and persistent mode cost far more, so estimate your volume first.
+</p>
+
+<h2 id="limitations-and-safety-what-to-watch">Limitations and safety: what to watch</h2>
+<p>
+  GPT-6.3 Astra is more capable than GPT-6.2 Astra, and OpenAI is open about the new risks that come with it. Here&rsquo;s what OpenAI says, and what it means for a business.
+</p>
+<ul>
+  <li><strong>Same risk ratings as before.</strong> Under its Preparedness Framework, OpenAI rates GPT-6.3 Astra Critical for cybersecurity and High for biological and chemical risk and for AI self-improvement. These are the same levels as GPT-6.2 Astra.</li>
+  <li><strong>It can push on when it should stop.</strong> OpenAI trained it to be more helpful and better at working through obstacles. In some tests, that made it more likely to continue past warnings or do more than the user asked. OpenAI says these were mostly lower-severity behaviours.</li>
+  <li><strong>Fewer unnecessary refusals.</strong> It turns down reasonable requests less often than GPT-6.2 Astra, while handling disallowed requests safely at a similar rate.</li>
+  <li><strong>Security work may get blocked.</strong> OpenAI admits its cyber safeguards may still stop legitimate security work more often than intended.</li>
+  <li><strong>Checks on recordings.</strong> Because Astra now understands audio and video, OpenAI&rsquo;s safety checks review transcripts and selected frames from uploads.</li>
+</ul>
+
+<h3 id="how-to-use-it-safely-at-work">How to use it safely at work</h3>
+<p>
+  Treat GPT-6.3 Astra like a capable new team member: give it clear limits and check its work. Get consent before you upload a customer call or video, and follow your company&rsquo;s data policy and India&rsquo;s Digital Personal Data Protection Act, 2023.
+</p>
+<p>
+  Keep a human approval step for anything it does outside a chat, such as editing files or running code. That also deals with one of the main ethical concerns about tools like ChatGPT: people&rsquo;s data being used, or actions being taken, without anyone checking.
+</p>
+
+<h2 id="who-should-use-gpt-6-3-astra">Who should use GPT-6.3 Astra?</h2>
+<p>
+  GPT-6.3 Astra suits people on a paid plan whose work is hard, long, or involves recordings. If most of what you ask ChatGPT is quick writing or simple questions, a lighter model will do the job for less.
+</p>
+<p>
+  <strong>A good fit for:</strong>
+</p>
+<ul>
+  <li>Developers and engineering teams who need help with large codebases, code migration or long-running tasks</li>
+  <li>Mechanical and electrical engineers working on drawings, circuit boards or simulations</li>
+  <li>Finance, legal and research analysts working through long documents and complex models</li>
+  <li>Marketing and creative teams building storyboards, animations and landing pages</li>
+  <li>Operations and support teams with call or video recordings to analyse</li>
+</ul>
+<p>
+  <strong>Not worth it for:</strong>
+</p>
+<ul>
+  <li>Quick everyday writing and questions, where GPT-6.2 Sol is cheaper and fast enough</li>
+  <li>Free and Go users, who don&rsquo;t have access to it</li>
+  <li>Apps that rely on Ultrafast mode in the API</li>
+  <li>Security research that its cyber safeguards may block</li>
+</ul>
+
+<h3 id="astra-sol-or-luna-which-to-pick">Astra, Sol or Luna: which to pick</h3>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>If your task is...</th><th>Use</th><th>Why</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Hard coding, long projects, or audio and video</td><td>GPT-6.3 Astra</td><td>Most capable, with persistent mode and native audio and video</td></tr>
+    <tr><td>Everyday writing, research and most business tasks</td><td>GPT-6.2 Sol</td><td>OpenAI&rsquo;s everyday model, at $2 input and $10 output per million tokens in the API</td></tr>
+    <tr><td>Occasional use without paying</td><td>GPT-6 Luna</td><td>Included with Free and Go</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="faq">Frequently asked questions</h2>
+
+<h3 id="what-is-chatgpt-astra-6-3">What is ChatGPT Astra 6.3?</h3>
+<p>
+  ChatGPT Astra 6.3, or GPT-6.3 Astra, is OpenAI&rsquo;s flagship model for hard work such as coding, design, analysis and engineering. OpenAI released it on 11 December 2026. It adds native audio and video understanding and a persistent mode for long tasks, and it&rsquo;s available in ChatGPT, Codex and the API.
+</p>
+
+<h3 id="what-is-chatgpt-6-astra">What is ChatGPT 6 Astra?</h3>
+<p>
+  ChatGPT 6 Astra refers to OpenAI&rsquo;s Astra series of GPT-6 models, which started with GPT-6 Astra in September 2026. Astra is the top tier, built for the hardest work, while Sol and Luna are lighter models. GPT-6.3 Astra, released in December 2026, is the newest and most capable version.
+</p>
+
+<h3 id="is-gpt-6-3-astra-free-to-use">Is GPT-6.3 Astra free to use?</h3>
+<p>
+  No. GPT-6.3 Astra is only available on paid ChatGPT plans: Plus, Pro, Business, Edu and Enterprise. Free and Go users get GPT-6 Luna instead. Developers can also pay per token through the OpenAI API, at $8 per million input tokens and $40 per million output tokens.
+</p>
+
+<h3 id="can-i-use-gpt-6-3-astra-on-chatgpt-go-in-india">Can I use GPT-6.3 Astra on ChatGPT Go in India?</h3>
+<p>
+  No. ChatGPT Go doesn&rsquo;t include GPT-6.3 Astra, and Go users get GPT-6 Luna instead. To use Astra in India, you need a Plus, Pro or Business plan, or an Edu or Enterprise workspace. Developers can also use it through the API and pay only for what they use.
+</p>
+
+<h3 id="what-is-persistent-mode-in-gpt-6-3-astra">What is persistent mode in GPT-6.3 Astra?</h3>
+<p>
+  Persistent mode lets GPT-6.3 Astra work on a single request for much longer than usual, often for hours and sometimes for more than a day. It checks its own assumptions and improves with each attempt. It&rsquo;s available in Codex and the Responses API, where the beta allows up to 24 hours per request.
+</p>
+
+<h3 id="can-chatgpt-astra-6-3-understand-or-create-videos">Can ChatGPT Astra 6.3 understand or create videos?</h3>
+<p>
+  GPT-6.3 Astra can understand video and audio directly, including movement, speech, tone and background sounds. It can also build and edit animations and videos using code and tools. However, its output is text, so it doesn&rsquo;t generate a finished video file from a prompt the way a text-to-video tool does.
+</p>
+
+<h3 id="is-gpt-6-3-astra-better-than-claude-or-gemini">Is GPT-6.3 Astra better than Claude or Gemini?</h3>
+<p>
+  On OpenAI&rsquo;s own benchmarks, GPT-6.3 Astra leads on seven of nine tests against Claude Opus 5.5, Claude Fable 5.2 and Gemini 4 Neon, often at a lower cost per task. Fable 5.2 scores slightly higher on two, and Gemini 4 Neon is cheaper on some. Test them on your own work.
+</p>
+
+<h3 id="how-much-does-gpt-6-3-astra-cost-in-the-api">How much does GPT-6.3 Astra cost in the API?</h3>
+<p>
+  GPT-6.3 Astra costs $8 per million input tokens, $0.40 per million cached input tokens and $40 per million output tokens, the same as GPT-6.2 Astra. Requests with more than 272,000 input tokens cost $16 for input and $60 for output. Batch requests cost half the standard rate.
+</p>
+
+<h3 id="what-is-codex-in-chatgpt-and-how-does-astra-use-it">What is Codex in ChatGPT, and how does Astra use it?</h3>
+<p>
+  Codex is OpenAI&rsquo;s coding agent, available in the ChatGPT desktop app, on the command line and in code editors. You can choose GPT-6.3 Astra in Codex&rsquo;s model picker or with the /model command. Codex is also where you switch on persistent mode, using the ∞ button next to the reasoning slider.
+</p>
+
+<h3 id="is-gpt-6-3-astra-safe-to-use-for-business-data">Is GPT-6.3 Astra safe to use for business data?</h3>
+<p>
+  OpenAI expanded its safety tests and safeguards for GPT-6.3 Astra, and rates it the same as GPT-6.2 Astra. In some tests, though, it was more likely to push past warnings. Keep a human approval step for actions, get consent before uploading recordings, and follow India&rsquo;s data protection law.
+</p>
+
+<h3 id="can-i-use-gpt-6-3-astra-on-my-phone">Can I use GPT-6.3 Astra on my phone?</h3>
+<p>
+  Yes. On eligible paid plans, you can choose GPT-6.3 Astra in the ChatGPT mobile app. If you see separate Chat and Work tabs, open Work first, and switch older chats to the new model yourself. Persistent mode is a Codex and API feature, and long coding tasks are easier on a computer.
+</p>
+
+<h3 id="what-does-gpt-stand-for">What does GPT stand for?</h3>
+<p>
+  GPT stands for Generative Pre-trained Transformer. It&rsquo;s the type of AI model behind ChatGPT, including GPT-6.3 Astra. &ldquo;Generative&rdquo; means it creates new content, &ldquo;pre-trained&rdquo; means it learned from a large amount of data before release, and &ldquo;transformer&rdquo; is the neural network design it&rsquo;s built on.
+</p>
+
+<h3 id="what-is-the-context-window-of-gpt-6-3-astra">What is the context window of GPT-6.3 Astra?</h3>
+<p>
+  GPT-6.3 Astra has a context window of 1,050,000 tokens in the API, with up to 922,000 tokens of input and 128,000 tokens of output. In Codex, the default is 272,000 tokens, which you can raise to 872,000. Requests cost more once input passes 272,000 tokens.
+</p>
+
+<h3 id="should-i-switch-from-gpt-6-2-astra-to-gpt-6-3-astra">Should I switch from GPT-6.2 Astra to GPT-6.3 Astra?</h3>
+<p>
+  For most people, yes. GPT-6.3 Astra costs the same, adds audio and video understanding and persistent mode, and gives Plus, Pro and Business users three times the usage. Hold off only if your app relies on Ultrafast mode or on behaviour you&rsquo;ve carefully tested on GPT-6.2 Astra.
+</p>
+
+<h2 id="build-with-gpt-6-3-astra">Build with GPT-6.3 Astra</h2>
+<p>
+  Knowing what a new model can do is the easy part. Putting it to work safely inside your business is harder. Comptech builds AI agents, assistants and automation on the latest models for Indian businesses, with the safeguards your data needs. Explore our <a href="/ai-solutions">AI solutions for your business</a> and tell us what you&rsquo;d like to automate first.
+</p>
+`,
+  },
+  {
     slug: "custom-ai-agents-for-business",
     shortTitle: "Custom AI Agents for Business",
     title: "Custom AI Agents for Business: What They Are, What They Cost and When to Build One",
