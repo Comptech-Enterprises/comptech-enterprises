@@ -7,6 +7,12 @@ import { Check, Share2 } from "lucide-react";
 import { BlogPost } from "@/lib/blog-data";
 import { BlogScrollTracker } from "@/components/blog/BlogScrollTracker";
 
+// Dates are stored as "Dec 19, 2026"; parse as UTC so server and browser agree.
+const toDate = (d: string) => new Date(`${d} UTC`);
+const isoDay = (d: string) => toDate(d).toISOString().slice(0, 10);
+const longDate = (d: string) =>
+  toDate(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
 export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; relatedPosts: BlogPost[] }) {
   const [copied, setCopied] = useState(false);
 
@@ -43,9 +49,12 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
               <span className="relative h-8 w-8 overflow-hidden rounded-full bg-[#f1f3f4]">
                 <Image src={post.author.avatar} alt={`${post.author.name}, ${post.author.role}`} fill className="object-cover" />
               </span>
-              <span className="font-medium text-[#121317]">{post.author.name}</span>
+              <span className="font-medium text-[#121317]">By {post.author.name}</span>
               <span aria-hidden>·</span>
-              <span>{post.publishDate}</span>
+              <span>
+                {post.modifiedDate ? "Updated " : ""}
+                <time dateTime={isoDay(post.modifiedDate ?? post.publishDate)}>{longDate(post.modifiedDate ?? post.publishDate)}</time>
+              </span>
               <span aria-hidden>·</span>
               <span>{post.readTime}</span>
             </div>
@@ -117,9 +126,9 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
       {/* More posts */}
       {relatedPosts.length > 0 && (
         <aside aria-label="More posts" className="mx-auto mt-24 max-w-[1440px] px-5 sm:px-10">
-          <h2 className="text-[34px] tracking-[-0.02em]" style={{ fontWeight: 450 }}>
+          <p className="text-[34px] tracking-[-0.02em]" style={{ fontWeight: 450 }}>
             More posts
-          </h2>
+          </p>
           <div className="mt-8 grid grid-cols-1 gap-x-12 gap-y-12 lg:grid-cols-2">
             {relatedPosts.slice(0, 4).map((rel) => (
               <div
@@ -128,9 +137,9 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
               >
                 <div className="flex min-w-0 max-w-[440px] flex-col gap-5">
                   <Link href={`/blog/${rel.slug}`}>
-                    <h3 className="text-[24px] leading-[1.15] tracking-[-0.01em] text-[#2f3034]" style={{ fontWeight: 450 }}>
+                    <p className="text-[24px] leading-[1.15] tracking-[-0.01em] text-[#2f3034]" style={{ fontWeight: 450 }}>
                       {rel.title}
-                    </h3>
+                    </p>
                   </Link>
                   <div className="text-[13px] text-[#5f6368]">
                     {rel.publishDate} · {rel.readTime}

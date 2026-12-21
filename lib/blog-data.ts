@@ -1298,37 +1298,82 @@ print(response.output_text)</code></pre>
   {
     slug: "chatgpt-business-profile-verification-guide",
     shortTitle: "ChatGPT Business Profiles",
-    title: "ChatGPT Business Profiles (OpenAI Business Hub): What They Are, Why They Matter, and How to Verify Yours",
-    metaTitle: "ChatGPT Business Profiles (Business Hub): What They Are & How to Verify Yours",
+    title: "ChatGPT Business Profile: How to Claim and Verify Your Business in Business Hub (2026)",
+    metaTitle: "ChatGPT Business Profile: Claim and Verify via Business Hub",
     excerpt:
-      "Learn what ChatGPT Business Profiles (OpenAI Business Hub) are, why they matter for AI search visibility, and how to claim and verify your business step-by-step.",
+      "Claim your ChatGPT business profile at chatgpt.com/business-hub. Who can claim in India, how verification works, what insights show and Business Agents.",
     metaDescription:
-      "Learn what ChatGPT Business Profiles (OpenAI Business Hub) are, why they matter for AI search visibility, and how to claim and verify your business step-by-step.",
+      "Claim your ChatGPT business profile at chatgpt.com/business-hub. Who can claim in India, how verification works, what insights show and Business Agents.",
     category: "GEO & Search",
     publishDate: "Dec 04, 2026",
-    readTime: "6 min read",
-    coverImage: "/blog/chatgpt-business-profile-verification-guide.webp",
-    coverWidth: 1194,
-    coverHeight: 670,
+    modifiedDate: "Dec 19, 2026",
+    readTime: "17 min read",
+    coverImage: "/blog/chatgpt-business-profile-claim-verify.webp",
+    coverWidth: 1200,
+    coverHeight: 630,
     coverAlt:
-      "Introducing Businesses in ChatGPT graphic with the verified badge for a ChatGPT Business Profile in OpenAI Business Hub",
-    tags: ["ChatGPT Business Profile", "OpenAI Business Hub", "Verify Business on ChatGPT", "GEO", "AI Search Visibility"],
+      "ChatGPT Business Profile: claim and verify via Business Hub, with a verified profile card",
+    tags: ["ChatGPT Business Profile", "ChatGPT Business Hub", "ChatGPT Business Verification", "GEO", "AI Search Visibility"],
     faqs: [
       {
-        q: "What is a ChatGPT Business Profile?",
-        a: "A ChatGPT Business Profile, managed through OpenAI's Business Hub (chatgpt.com/business-hub), is an official, verified listing that lets companies control how ChatGPT represents their brand, products, services, operating hours, and contact details.",
+        q: "What is chatgpt.com/business-hub?",
+        a: "chatgpt.com/business-hub is the address of ChatGPT Business Hub, OpenAI’s dashboard for businesses. Sign in to ChatGPT on the web and open it to find and claim your business. Once you’re verified, you can update your details there and see how people find you in ChatGPT.",
       },
       {
-        q: "Is a ChatGPT Business Profile free?",
-        a: "Yes. Claiming, verifying, and managing your business listing through OpenAI's Business Hub is free for eligible businesses.",
+        q: "Is a ChatGPT business profile free?",
+        a: "Yes. OpenAI says you can claim an eligible business, manage its information and use the available insights without buying ads or publishing an agent. You don’t need an ads account or a ChatGPT Enterprise agreement either. Sponsoring your Business Agent with ChatGPT Ads is optional and paid.",
       },
       {
-        q: "Does verifying my ChatGPT Business Profile guarantee #1 rankings in ChatGPT?",
-        a: "No. Verification ensures ChatGPT has accurate, official facts about your business, but it does not boost rankings on its own. To appear more frequently in AI recommendations, you need Generative Engine Optimization (GEO)—including structured schema markup, authoritative third-party citations, and clear, quotable service pages.",
+        q: "Is a ChatGPT business profile the same as ChatGPT Business?",
+        a: "No. ChatGPT Business is OpenAI’s paid plan that gives teams a shared workspace with admin controls. A business profile is your public listing inside ChatGPT, managed in Business Hub. You can claim a profile without paying for ChatGPT Business, though a company workspace can be used to claim one.",
       },
       {
-        q: "How long does ChatGPT Business Profile verification take?",
-        a: "DNS and email ownership checks typically clear within minutes to a few hours, while the Persona identity verification review usually completes within 24 to 48 hours.",
+        q: "Can Indian businesses claim a ChatGPT business profile?",
+        a: "Yes, where ChatGPT and verification are available. Indian ecommerce and online service businesses can claim or add a profile and, since 19 November 2026, publish a Business Agent. Local shops, clinics and offices should search for their existing listing and check which verification options appear for their location.",
+      },
+      {
+        q: "How long does ChatGPT business verification take?",
+        a: "OpenAI doesn’t give a fixed time. After you prove ownership and finish the Persona identity check, OpenAI reviews your claim and emails you a decision or a request for more information. A pending status doesn’t mean you need to submit again, so check your email first.",
+      },
+      {
+        q: "What if someone else has claimed my business on ChatGPT?",
+        a: "If a colleague or your agency manages it, ask them to add you as an admin. If you think the wrong person controls it, open the more options menu (•••) and choose Dispute ownership, then verify with Persona. A dispute doesn’t change how the profile appears while OpenAI reviews it.",
+      },
+      {
+        q: "Can an agency manage my ChatGPT business profile?",
+        a: "Yes. A profile admin can add your agency under Admins, then Add member, using the email of the agency person’s own ChatGPT account. They can then manage the profile for you. Ownership, and any steps reserved for the owner, stay with you, so keep personal claim invitations private.",
+      },
+      {
+        q: "Do I need a separate profile for each brand?",
+        a: "Yes. Each brand gets its own profile, even when several brands belong to one company. There’s no parent profile, and claiming your main brand doesn’t claim its locations. One admin can still manage several profiles from the same ChatGPT account, which helps agencies and groups.",
+      },
+      {
+        q: "Does claiming my profile improve my ranking in ChatGPT?",
+        a: "No. OpenAI says claiming doesn’t guarantee more visibility or control over ChatGPT’s independent recommendations. It makes sure ChatGPT has accurate facts from you. To be recommended more often, you need GEO: pages that answer buyer questions, facts with sources, structured data and mentions on trusted third-party sites.",
+      },
+      {
+        q: "How do I verify my business on ChatGPT?",
+        a: "To verify your business on ChatGPT, open your listing in Business Hub and pick a method it offers. The options are a code to your business phone or email, a website domain check, or a Shopify connection. Then complete OpenAI’s Persona identity check, which may ask for registration details, proof of authority and your own ID.",
+      },
+      {
+        q: "Does my business need a website to claim a ChatGPT profile?",
+        a: "Not always. Online businesses add or claim a ChatGPT business profile using their website, and a Business Agent needs one. Local shops and offices claim an existing listing instead, and some can verify with a business phone number. A website still helps, because it adds the domain verification option and gives ChatGPT more to cite.",
+      },
+      {
+        q: "Can customers find my business in ChatGPT without a claimed profile?",
+        a: "Yes. ChatGPT can already show a listing for your business, and describe it using other sources, before anyone claims it. Eligible Shopify products also appear through Shopify Catalog. OpenAI says claiming a profile doesn’t change its visibility in ChatGPT. What claiming changes is who controls the details, and whether you can see insights or add an agent.",
+      },
+      {
+        q: "Can I change my business name or logo on ChatGPT?",
+        a: "You can change your business name in Business Hub once every 60 days, and the new name must be related to the original. Capitalisation can change at any time. Logos can’t be updated at the moment. OpenAI reviews every change before it appears, so updates can take a while to show up in ChatGPT.",
+      },
+      {
+        q: "Can I delete my ChatGPT business profile?",
+        a: "Only an unpublished draft can be deleted, from the more options menu (•••) on its Overview page in Business Hub. Once a ChatGPT business profile is published, OpenAI Support can’t delete, unpublish or hide it as part of a setup or ownership request. You can still update its details or dispute who controls it.",
+      },
+      {
+        q: "Does ChatGPT share customer conversations with my business?",
+        a: "No. Businesses don’t receive individual prompts or conversations from ChatGPT, including chats with their own Business Agent. Business Hub insights are aggregated and only appear once there’s enough activity to meet OpenAI’s reporting thresholds. Discovery topics group common themes from answers that mentioned you, rather than showing what any one person asked.",
       },
     ],
     author: {
@@ -1339,107 +1384,386 @@ print(response.output_text)</code></pre>
     },
     content: `
 <p class="lead">
-  <strong>A ChatGPT Business Profile&mdash;managed through OpenAI&rsquo;s Business Hub (chatgpt.com/business-hub)&mdash;is an official, verified listing that lets companies control how ChatGPT represents their brand, products, services, and contact details.</strong> Similar to Google Business Profile for traditional search, claiming your ChatGPT Business Profile ensures AI answer engines cite accurate, first-party facts rather than outdated third-party scrapes.
+  <strong>A ChatGPT business profile is your company&rsquo;s official listing inside ChatGPT. You claim it at chatgpt.com/business-hub, prove you own the business, then pass a Persona identity check. Once OpenAI approves you, your listing gets a blue check, and you can edit your details and see how people find you.</strong>
 </p>
 <p>
-  As millions of buyers shift from typing keywords into Google to asking ChatGPT for vendor recommendations, having a verified profile has become a foundational step in <strong>Generative Engine Optimization (GEO)</strong>.
+  What&rsquo;s new (December 2026)
 </p>
-
-<h2 id="what-is-a-chatgpt-business-profile">What Is a ChatGPT Business Profile?</h2>
-<p>
-  OpenAI&rsquo;s <strong>Business Hub</strong> is a centralized portal inside ChatGPT where businesses can claim existing auto-generated listings or create new profiles. Once verified, you receive an official <strong>verified checkmark</strong> and a dashboard to manage your company&rsquo;s core facts.
-</p>
-<p>Unlike traditional directories, ChatGPT uses this structured, first-party data to ground its conversational answers when users ask questions like:</p>
 <ul>
-  <li><em>&ldquo;What does [Your Company] do?&rdquo;</em></li>
-  <li><em>&ldquo;What are [Your Company]&rsquo;s operating hours or service areas?&rdquo;</em></li>
-  <li><em>&ldquo;Where can I buy [Product/Service]?&rdquo;</em></li>
+  <li><strong>19 November:</strong> ecommerce and online service businesses based outside the US, such as those in India, became eligible to claim their business and publish a Business Agent.</li>
+  <li><strong>7 December:</strong> businesses can now share a direct link to their Business Agent from the Overview page in Business Hub.</li>
 </ul>
-<p>
-  <strong>Important note:</strong> Claiming your profile guarantees <strong>factual accuracy</strong>, not paid placement. OpenAI explicitly states that verification does not manually override ChatGPT&rsquo;s organic recommendation rankings&mdash;which is why pairing your profile with strong <strong>GEO and entity optimization</strong> remains essential.
-</p>
-
-<h2 id="why-a-chatgpt-business-profile-is-useful">Why Is a ChatGPT Business Profile Useful for Your Business?</h2>
 <div style="overflow-x:auto">
 <table>
+  <caption>At a glance</caption>
   <thead>
-    <tr><th>Benefit</th><th>What it does for your brand</th></tr>
+    <tr><th>Question</th><th>Answer</th></tr>
   </thead>
   <tbody>
-    <tr><td><strong>Eliminates AI hallucinations</strong></td><td>Prevents ChatGPT from pulling outdated pricing, wrong phone numbers, or closed office addresses from old web scrapes.</td></tr>
-    <tr><td><strong>28-day engagement insights</strong></td><td>Unlocks analytics showing how often ChatGPT mentions your business and how many users click through to your website.</td></tr>
-    <tr><td><strong>Direct product and service feeds</strong></td><td>Lets eligible businesses upload structured catalogs, return policies, and service descriptions directly to OpenAI.</td></tr>
-    <tr><td><strong>Conversational business agents</strong></td><td>Eligible e-commerce and online service brands can configure custom agents inside ChatGPT to answer customer inquiries.</td></tr>
-    <tr><td><strong>Higher buyer trust</strong></td><td>Displays a verified badge, signaling to AI-assisted shoppers and B2B buyers that your company information is official.</td></tr>
+    <tr><td>What is it?</td><td>Your business&rsquo;s listing inside ChatGPT, managed in Business Hub</td></tr>
+    <tr><td>Where do I claim it?</td><td>chatgpt.com/business-hub, or Business Hub in the ChatGPT sidebar on the web</td></tr>
+    <tr><td>What does it cost?</td><td>Nothing to claim. No ads account or ChatGPT Enterprise agreement needed</td></tr>
+    <tr><td>Who can claim?</td><td>The owner, or someone authorised to represent the business</td></tr>
+    <tr><td>How do I verify?</td><td>Business phone, business email, website domain or Shopify, then a Persona identity check</td></tr>
+    <tr><td>How long does it take?</td><td>No fixed time. OpenAI emails you its decision</td></tr>
+    <tr><td>What do I get?</td><td>A blue check, editable details, product feeds, insights and, if eligible, a Business Agent</td></tr>
+    <tr><td>Does it improve rankings?</td><td>No. It keeps ChatGPT&rsquo;s facts about you correct</td></tr>
   </tbody>
 </table>
 </div>
 
-<h2 id="how-to-claim-and-verify">Step-by-Step: How to Claim and Verify Your ChatGPT Business Profile</h2>
+<h2 id="what-is-a-chatgpt-business-profile">What is a ChatGPT business profile?</h2>
 <p>
-  Before starting, prepare a <strong>permanent company email</strong> (avoid personal Gmail accounts), access to your <strong>domain DNS settings</strong> (Cloudflare, GoDaddy, Hostinger, etc.), and a <strong>government-issued ID</strong> for the final security check.
+  A ChatGPT business profile is the listing ChatGPT keeps for your company: your name, website, description, category and, for online shops, your products. When your business comes up in an answer, people can click through to see it. OpenAI launched profiles as part of <a href="https://openai.com/index/introducing-businesses-chatgpt/" target="_blank" rel="noopener noreferrer">Businesses in ChatGPT</a> on 10 November 2026, as a beta.
+</p>
+<p>
+  You manage the profile in Business Hub. After verification, you can update your details, add product feeds with prices and stock levels, and see how people engage with your business in ChatGPT.
+</p>
+<p>
+  Don&rsquo;t confuse it with <a href="https://chatgpt.com/business/" target="_blank" rel="noopener noreferrer">ChatGPT Business</a>, OpenAI&rsquo;s paid workspace plan for teams. A business profile is a free listing. You don&rsquo;t need that subscription to claim one.
 </p>
 
-<h3 id="step-1">Step 1: Access the OpenAI Business Hub</h3>
+<h2 id="what-can-you-do-with-a-chatgpt-business-profile">What can you do with a ChatGPT business profile?</h2>
+<p>
+  A ChatGPT business profile lets you manage how your business appears inside ChatGPT. Once your claim and Persona check are approved, you can do six things from Business Hub.
+</p>
 <ol>
-  <li>Log in to your primary work account at <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">chatgpt.com</a>.</li>
-  <li>Open the left sidebar and select <strong>Business Hub</strong>, or navigate directly to chatgpt.com/business-hub.</li>
+  <li><strong>Correct your business details.</strong> Update your website, description, category, and delivery and return policies. OpenAI reviews each change before it goes live.</li>
+  <li><strong>Share products and prices.</strong> Connect a CSV product feed, a hosted feed URL or your Shopify catalogue, so ChatGPT has your current prices and stock.</li>
+  <li><strong>See how people find you.</strong> Insights show mentions, website clicks and discovery topics for the last 7 or 28 days.</li>
+  <li><strong>Set up a Business Agent.</strong> Eligible online businesses can publish a chat assistant that answers questions about their products and policies.</li>
+  <li><strong>Share or promote your agent.</strong> Send customers a direct link to your agent, or sponsor it as the landing point for ChatGPT Ads.</li>
+  <li><strong>Bring in your team.</strong> Add teammates or your agency as admins, while ownership stays with you.</li>
 </ol>
 
-<h3 id="step-2">Step 2: Search for and Claim Your Listing</h3>
-<ol>
-  <li>Enter your exact business name in the Business Hub search bar.</li>
-  <li><strong>If your business appears:</strong> Select the matching listing (OpenAI auto-generates many profiles from public business registries and maps data).</li>
-  <li><strong>If your business does not appear:</strong> Select the option to create a new profile if your business category and region are eligible.</li>
-</ol>
-
-<h3 id="step-3">Step 3: Complete Ownership Verification</h3>
-<p>To prove you are authorized to represent the company, complete one of the ownership checks offered for your listing:</p>
+<h2 id="why-should-your-business-claim-its-chatgpt-profile">Why should your business claim its ChatGPT profile?</h2>
+<p>
+  Claiming your ChatGPT business profile gives you control over the facts ChatGPT shares about you, plus OpenAI&rsquo;s own data on how often you show up. OpenAI says 1.2 billion people use ChatGPT every week, so that listing is already being seen.
+</p>
 <ul>
-  <li><strong>Website domain (DNS TXT record):</strong> Copy the unique TXT record provided by OpenAI and add it to your domain&rsquo;s DNS settings.</li>
-  <li><strong>Official business email:</strong> Receive a verification code at a corporate email address matching your company domain.</li>
-  <li><strong>Business phone:</strong> Receive an automated SMS or voice call with a one-time code.</li>
-  <li><strong>Shopify integration:</strong> E-commerce brands on Shopify can connect and verify their store directly from the dashboard.</li>
+  <li><strong>Your listing may already exist.</strong> Many businesses have a listing in ChatGPT before anyone claims it. Claiming yours is how you check what it says and correct it.</li>
+  <li><strong>Verified businesses get a blue check.</strong> After Persona approval, the blue check tells people an owner or authorised representative manages the profile.</li>
+  <li><strong>You see real numbers.</strong> Mentions, clicks and discovery topics show which questions bring people to you, even though the counts are partial.</li>
+  <li><strong>Shoppers see current products.</strong> A product feed keeps your prices and availability up to date in ChatGPT.</li>
+  <li><strong>Customers can ask you directly.</strong> A Business Agent answers their questions and sends them to your website.</li>
+  <li><strong>Nobody else gets there first.</strong> If someone else claims your listing, getting it back means a dispute and a Persona check.</li>
+</ul>
+<p>
+  Be clear about what claiming doesn&rsquo;t do. OpenAI says it doesn&rsquo;t guarantee more visibility, and claiming on its own doesn&rsquo;t change how visible your profile is in ChatGPT. Getting recommended more often takes GEO, covered further down.
+</p>
+
+<h2 id="where-is-chatgpt-business-hub">Where is ChatGPT Business Hub?</h2>
+<p>
+  ChatGPT Business Hub is at <strong>chatgpt.com/business-hub</strong>. Sign in to ChatGPT on the web, then open that address or select Business Hub in the sidebar.
+</p>
+<ul>
+  <li><strong>Type the address exactly.</strong> Typos such as &ldquo;chatgpt.con&rdquo; or &ldquo;chatgpt.vom&rdquo; won&rsquo;t reach OpenAI, and could land you on a lookalike site.</li>
+  <li><strong>Use the web version.</strong> OpenAI&rsquo;s steps are written for ChatGPT on the web.</li>
+  <li><strong>Pick the right account.</strong> Sign in with the ChatGPT account you want to manage the profile from. If you started a claim earlier, finish it from that same account.</li>
+  <li><strong>Using a company workspace?</strong> You can claim with your business&rsquo;s ChatGPT workspace, or link a verified profile to it later. Some listings ask the admin of your ChatGPT Enterprise workspace to start the claim.</li>
 </ul>
 
-<h3 id="step-4">Step 4: Pass Identity Verification (Persona ID Check)</h3>
-<p>Once your ownership claim is reviewed, OpenAI requires a personal identity check&mdash;typically processed through <strong>Persona</strong>&mdash;to prevent profile hijacking:</p>
-<ol>
-  <li>Follow the prompt to upload a valid <strong>government-issued ID</strong>.</li>
-  <li>Complete the quick selfie/liveness check if requested.</li>
-  <li>Once approved, your profile receives its <strong>verified badge</strong>, unlocking full editing rights, product feeds, and 28-day insights.</li>
-</ol>
+<h2 id="who-can-claim-a-chatgpt-business-profile">Who can claim a ChatGPT business profile?</h2>
+<p>
+  Anyone who owns a business, or is authorised to represent it, can claim its ChatGPT business profile. You don&rsquo;t need an ads account or a ChatGPT Enterprise agreement. What you can do depends on the type of business and where it is.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Type of business</th><th>What you can do</th><th>Good to know</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Ecommerce and online services</td><td>Claim an existing profile or add a new one</td><td>Since 19 November 2026 this includes businesses outside the US. Eligible businesses with a website can also set up a Business Agent.</td></tr>
+    <tr><td>Local shops, restaurants and offices</td><td>Search for your existing listing and claim it</td><td>Outside the US, some listings can be claimed by business phone or website domain. If Business Hub offers to create your business, follow those prompts.</td></tr>
+    <tr><td>OpenAI Enterprise customers and advertisers</td><td>Claim through your OpenAI representative</td><td>OpenAI says these customers can work directly with their representative.</td></tr>
+  </tbody>
+</table>
+</div>
 
-<h3 id="step-5">Step 5: Optimize Your Profile for GEO</h3>
-<p>After verification, immediately populate every available field:</p>
+<h2 id="claiming-a-chatgpt-business-profile-from-india">Claiming a ChatGPT business profile from India</h2>
+<p>
+  Indian businesses can claim a ChatGPT business profile wherever ChatGPT and the verification steps are available. What you can do depends on how you sell.
+</p>
 <ul>
-  <li>Write a clear, <strong>30&ndash;45 word summary</strong> of what your company does and who you serve.</li>
-  <li>Add your exact <strong>website URL, operating hours, and service locations</strong>.</li>
-  <li>Ensure your website&rsquo;s <strong>Organization JSON-LD schema</strong> and <code>sameAs</code> links match your ChatGPT Business Profile word-for-word to reinforce entity trust across all AI engines.</li>
+  <li><strong>Online businesses</strong> such as ecommerce stores, SaaS companies and agencies can claim their existing profile or add a new one with their website. Since 19 November, they can also publish a Business Agent.</li>
+  <li><strong>Local businesses</strong> such as shops, clinics and restaurants should search for their listing first, then select their location to see which verification options appear.</li>
+  <li><strong>Phone codes</strong> arrive by SMS, WhatsApp or automated call, depending on the country. Some internet (VoIP) numbers aren&rsquo;t accepted.</li>
+  <li><strong>Legal name</strong> means the name on your registration documents, not your brand. If your café trades as Green Leaf Café but is registered as Mehta Hospitality Private Limited, the legal name field gets Mehta Hospitality Private Limited.</li>
+  <li><strong>ID</strong> must be your own. If Persona doesn&rsquo;t list your ID type, contact OpenAI Support rather than using someone else&rsquo;s.</li>
 </ul>
 
-<h2 id="faqs">Frequently Asked Questions (FAQ)</h2>
-<h3>What is a ChatGPT Business Profile?</h3>
-<p>A ChatGPT Business Profile, managed through OpenAI&rsquo;s Business Hub (chatgpt.com/business-hub), is an official, verified listing that lets companies control how ChatGPT represents their brand, products, services, operating hours, and contact details.</p>
-
-<h3>Is a ChatGPT Business Profile free?</h3>
-<p>Yes. Claiming, verifying, and managing your business listing through OpenAI&rsquo;s Business Hub is free for eligible businesses.</p>
-
-<h3>Does verifying my ChatGPT Business Profile guarantee #1 rankings in ChatGPT?</h3>
-<p>No. Verification ensures ChatGPT has accurate, official facts about your business, but it does not boost rankings on its own. To appear more frequently in AI recommendations, you need Generative Engine Optimization (GEO)&mdash;including structured schema markup, authoritative third-party citations, and clear, quotable service pages.</p>
-
-<h3>How long does ChatGPT Business Profile verification take?</h3>
-<p>DNS and email ownership checks typically clear within minutes to a few hours, while the Persona identity verification review usually completes within 24 to 48 hours.</p>
-
-<h2 id="get-help">Need Help Getting Your Business Cited by ChatGPT and AI Search?</h2>
+<h2 id="what-you-need-before-you-start">What you need before you start</h2>
 <p>
-  Claiming your ChatGPT Business Profile is only step one. At <strong>Comptech Enterprises</strong>, we help B2B and enterprise brands build complete <strong>AI Search Visibility (GEO)</strong>&mdash;from structured JSON-LD entity graphing and crawler optimization to custom <strong>Autonomous AI Agents</strong> that convert AI-referred traffic.
+  Before you claim a ChatGPT business profile, have these ready:
+</p>
+<ul>
+  <li>The ChatGPT account you&rsquo;ll manage the profile from. A business-owned login is better than a personal one.</li>
+  <li>Access to one way of proving ownership: your business phone, business email, website or Shopify admin.</li>
+  <li>Your own government-issued ID.</li>
+  <li>Business registration details and proof that you can represent the business, in case Persona asks.</li>
+  <li>Your legal business name as registered, and the trading name customers know you by.</li>
+  <li>If you&rsquo;ll verify by domain, access to your DNS settings or the person who manages them.</li>
+</ul>
+
+<h2 id="how-to-claim-and-verify-your-chatgpt-business-profile">How to claim and verify your ChatGPT business profile</h2>
+<p>
+  It takes six steps: find your business, claim it, prove it&rsquo;s yours, verify your identity, wait for approval, then fill in your profile. OpenAI&rsquo;s own <a href="https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt" target="_blank" rel="noopener noreferrer">setup guide</a> covers the less common cases.
+</p>
+
+<h3 id="step-1-open-business-hub-and-search">Step 1: Open Business Hub and search</h3>
+<p>
+  Sign in to ChatGPT on the web, open chatgpt.com/business-hub and search for your business name. Check the website and, for a local business, the street address and city. Several locations can share one website, so pick the exact one.
+</p>
+
+<h3 id="step-2-claim-your-listing-or-add-your-business">Step 2: Claim your listing or add your business</h3>
+<p>
+  Select your listing and confirm the ChatGPT account that will manage it. Can&rsquo;t find it? Try the name customers know you by before adding a new one. Don&rsquo;t claim a different location, or list a local shop as an online business, just to get through. Choose your name with care: after approval you can change it once every 60 days, and the new name must be related to the old one.
+</p>
+
+<h3 id="step-3-prove-you-own-the-business">Step 3: Prove you own the business</h3>
+<p>
+  Choose one of the methods your listing offers. Not every listing shows all four.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Method</th><th>How it works</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Business phone</td><td>A code by SMS, WhatsApp or automated call. The options vary by country.</td></tr>
+    <tr><td>Business email</td><td>A code sent to your business email address.</td></tr>
+    <tr><td>Website domain</td><td>A DNS TXT record, an HTML meta tag on your homepage, an HTML file upload, or Cloudflare if it&rsquo;s offered.</td></tr>
+    <tr><td>Shopify store</td><td>Connect from the ChatGPT app in your Shopify admin, or from Business Hub.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Using a DNS record? Copy the type, host and value exactly. Many DNS providers add your domain to the host name for you, so pasting the full host can leave your domain in it twice, and the check fails. If someone else runs your website, select Someone else updates it to get instructions you can send them.
 </p>
 <p>
-  <a href="/contact"><strong>Book a GEO &amp; AI Visibility Audit with Comptech Enterprises &rarr;</strong></a>
+  Never share a verification code or TXT value with anyone, including OpenAI Support.
+</p>
+
+<h3 id="step-4-verify-your-identity-with-persona">Step 4: Verify your identity with Persona</h3>
+<p>
+  Proving you own the business and proving who you are are separate checks. OpenAI runs the second one through Persona, which may ask for business registration details, proof of authority or a government-issued ID. Use your own ID and keep the business country accurate. You can also do it later from the Business tab, under Complete verification with Persona.
 </p>
 <p>
-  Learn more about our <a href="/geo">GEO services</a> or read our guide to <a href="/blog/what-is-geo">what GEO is and how it works</a>.
+  Persona approval gives your listing the blue check, which tells people an owner or authorised representative manages it. Several features ask for it before you can use them, so it&rsquo;s worth doing straight away.
+</p>
+
+<h3 id="step-5-wait-for-approval">Step 5: Wait for approval</h3>
+<p>
+  OpenAI emails you its decision or asks for more information. Review times vary, and there&rsquo;s no fixed timeline. You can cancel while your claim is under review. If you see Review in progress, you don&rsquo;t need to submit again.
+</p>
+
+<h3 id="step-6-complete-your-profile">Step 6: Complete your profile</h3>
+<p>
+  Once you&rsquo;re approved, open the profile to see which features you can use and any steps left. Then fill in every field you can.
+</p>
+
+<h2 id="what-to-update-after-your-profile-is-approved">What to update after your profile is approved</h2>
+<p>
+  Once your ChatGPT business profile is approved, open it in the Business tab and start with these:
+</p>
+<ul>
+  <li><strong>Website, description and category.</strong> Write a plain 30 to 45 word description that matches your website&rsquo;s About page.</li>
+  <li><strong>Delivery and return policies,</strong> if you sell online.</li>
+  <li><strong>Product feeds.</strong> Upload a CSV that follows OpenAI&rsquo;s product feed specification, enter a hosted feed URL, or use your Shopify catalogue. Eligible Shopify products can already appear in ChatGPT through Shopify Catalog.</li>
+  <li><strong>Team and agency access.</strong> Go to Admins, then Add member, and enter the email of the person&rsquo;s own ChatGPT account. Admins can manage the profile, but ownership stays with you.</li>
+</ul>
+<p>
+  Know the current limits:
+</p>
+<ul>
+  <li>Some changes need the owner to finish Persona verification first.</li>
+  <li>You can&rsquo;t change your logo at the moment.</li>
+  <li>You can change your business name once every 60 days, and its capitalisation at any time.</li>
+  <li>OpenAI reviews each change before it appears, and ChatGPT may still use other sources.</li>
+  <li>Some VoIP numbers aren&rsquo;t accepted, so keep your current number until a new one is approved.</li>
+  <li>Each brand needs its own profile, and claiming your main brand doesn&rsquo;t claim its locations.</li>
+  <li>Only unpublished drafts can be deleted. OpenAI Support can&rsquo;t delete, unpublish or hide a published profile.</li>
+</ul>
+<p>
+  <strong>Our GEO tip:</strong> use the same business name, description, address and phone number on your website, your Organization schema, your Google Business Profile and your ChatGPT profile. Matching facts help every AI tool recognise your business.
+</p>
+
+<h2 id="what-chatgpt-business-hub-insights-show">What ChatGPT Business Hub insights show</h2>
+<p>
+  ChatGPT Business Hub insights show how often ChatGPT mentions your business, how many people click through to your website, and the themes behind those answers. Open your profile and select Insights. Where it&rsquo;s available, you can switch between 7 and 28 days.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>Insight</th><th>What it counts</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Mentions</td><td>Online businesses: times ChatGPT linked to or cited your website, or showed an offer from your store in shopping results. Your brand name alone doesn&rsquo;t count. Local businesses: times ChatGPT showed a listing for your location, or a link or citation that identifies it.</td></tr>
+    <tr><td>Website clicks</td><td>Clicks from ChatGPT through to your website.</td></tr>
+    <tr><td>Discovery topics</td><td>Common themes in ChatGPT answers that mentioned or cited your business. They don&rsquo;t show individual prompts.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 id="how-to-read-the-numbers">How to read the numbers</h3>
+<ul>
+  <li><strong>Mentions are really citations.</strong> ChatGPT can name your brand without it counting, so third-party AI visibility tools often show higher numbers.</li>
+  <li><strong>A click isn&rsquo;t a visit.</strong> OpenAI&rsquo;s own tooltip says clicks don&rsquo;t confirm visits or conversions. Compare them with referral sessions from chatgpt.com in Google Analytics 4.</li>
+  <li><strong>Blank doesn&rsquo;t mean zero.</strong> A blank tile can mean activity is below the reporting threshold or the data is still coming in.</li>
+  <li><strong>Discovery topics are content ideas.</strong> If a theme keeps appearing, answer it clearly on your website.</li>
+  <li><strong>Profile views may appear.</strong> Early reports also show a profile views count. OpenAI&rsquo;s help article doesn&rsquo;t list it yet, so don&rsquo;t build reports around it.</li>
+</ul>
+<p>
+  You never see individual prompts or conversations, including chats with your Business Agent.
+</p>
+
+<h2 id="what-is-a-chatgpt-business-agent">What is a ChatGPT Business Agent?</h2>
+<p>
+  A ChatGPT Business Agent is an optional chat assistant on your business profile. It answers questions about your products and policies and links people to your website. When you claim an eligible business, Business Hub builds a first version from your website and any connected product feed.
+</p>
+<ul>
+  <li><strong>Who gets it:</strong> eligible ecommerce and online service businesses with a website. Since 19 November 2026, that includes businesses outside the US.</li>
+  <li><strong>Launch:</strong> by default it goes live three days after it&rsquo;s ready. You can turn off Publish automatically or cancel the launch.</li>
+  <li><strong>Testing:</strong> use Review your agent and Test in ChatGPT to check its answers before customers see them.</li>
+  <li><strong>Limits:</strong> it can&rsquo;t take payments, make bookings or check orders. Customers finish those on your website.</li>
+  <li><strong>Verification:</strong> if it publishes before your Persona check, you have 30 days to finish it. Editing its instructions also needs Persona first.</li>
+  <li><strong>Sharing:</strong> since 7 December 2026 you can share a direct link to your agent. Go to Overview in Business Hub and select Share your business.</li>
+  <li><strong>Ads:</strong> you can sponsor your agent and use it as the landing point for ChatGPT Ads. Sponsored placements are labelled and kept apart from ChatGPT&rsquo;s own answers.</li>
+</ul>
+
+<h2 id="common-business-hub-errors-and-how-to-fix-them">Common Business Hub errors and how to fix them</h2>
+<p>
+  Most Business Hub errors come from an unfinished earlier claim, a locked listing or a verification code that didn&rsquo;t arrive. Here&rsquo;s what each message means and what to do.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th>What you see</th><th>What it means</th><th>What to do</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>&ldquo;A business profile has already been submitted for this website&rdquo;</td><td>A claim was already started</td><td>Sign in with the account that started it, open Business, and select Continue setup.</td></tr>
+    <tr><td>&ldquo;Contact support&rdquo; on a listing</td><td>The listing needs OpenAI Support</td><td>Select it and send the email draft, keeping the Business Profile ID in it.</td></tr>
+    <tr><td>&ldquo;Review in progress&rdquo;</td><td>OpenAI is reviewing your claim</td><td>Wait for the decision email.</td></tr>
+    <tr><td>&ldquo;Verification cannot be started&rdquo;</td><td>The domain check can&rsquo;t run</td><td>Don&rsquo;t change your DNS. Contact OpenAI Support.</td></tr>
+    <tr><td>&ldquo;This phone verification attempt has ended without completing your claim&rdquo;</td><td>The call or code didn&rsquo;t go through</td><td>Use another method on the listing, such as email or website domain.</td></tr>
+    <tr><td>A phone or email code never arrives</td><td>The message is delayed or blocked</td><td>Select Check status, then Retry sending if it&rsquo;s offered.</td></tr>
+    <tr><td>Someone else has claimed your business</td><td>Another account manages the profile</td><td>Open the ••• menu, choose Dispute ownership, then verify with Persona.</td></tr>
+    <tr><td>Persona shows someone else&rsquo;s details</td><td>You may be in the wrong session</td><td>Stop. Don&rsquo;t upload your ID. Contact OpenAI Support.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="does-a-chatgpt-business-profile-help-you-rank-in-chatgpt">Does a ChatGPT business profile help you rank in ChatGPT?</h2>
+<p>
+  No. OpenAI says claiming a ChatGPT business profile doesn&rsquo;t guarantee more visibility or give you control over ChatGPT&rsquo;s independent recommendations. Advertising doesn&rsquo;t influence those answers either. What the profile does is make sure ChatGPT has your facts right.
+</p>
+<p>
+  Getting recommended is a different job, called generative engine optimization (GEO): pages that answer buyer questions, facts with sources, structured data, and mentions on sites ChatGPT already trusts. Start with our guide to <a href="/blog/what-is-geo">what GEO is</a>, then see how <a href="/blog/google-december-2026-ai-search-update">Google&rsquo;s December 2026 AI search update</a> changes things on the Google side.
+</p>
+
+<h2 id="chatgpt-business-profile-vs-google-business-profile">ChatGPT business profile vs Google Business Profile</h2>
+<p>
+  A ChatGPT business profile controls how your business appears inside ChatGPT, while a Google Business Profile controls how it appears in Google Search and Maps. Both are free to claim, and most businesses need both.
+</p>
+<div style="overflow-x:auto">
+<table>
+  <thead>
+    <tr><th></th><th>ChatGPT business profile</th><th>Google Business Profile</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Where it shows</td><td>ChatGPT answers and profile pages</td><td>Google Search and Google Maps</td></tr>
+    <tr><td>What you manage</td><td>Details, policies, products and a Business Agent</td><td>Details, hours, photos, posts and reviews</td></tr>
+    <tr><td>Reviews</td><td>No review feature announced</td><td>Customers leave reviews and you can reply</td></tr>
+    <tr><td>Insights</td><td>Mentions, website clicks and discovery topics</td><td>Views, searches, calls, direction requests and website clicks</td></tr>
+    <tr><td>Cost to claim</td><td>Free</td><td>Free</td></tr>
+    <tr><td>Status</td><td>Beta since November 2026</td><td>Established</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Keep both. They reach people at different moments, and the facts on each should match.
+</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+
+<h3 id="what-is-chatgpt-com-business-hub">What is chatgpt.com/business-hub?</h3>
+<p>
+  chatgpt.com/business-hub is the address of ChatGPT Business Hub, OpenAI&rsquo;s dashboard for businesses. Sign in to ChatGPT on the web and open it to find and claim your business. Once you&rsquo;re verified, you can update your details there and see how people find you in ChatGPT.
+</p>
+
+<h3 id="is-a-chatgpt-business-profile-free">Is a ChatGPT business profile free?</h3>
+<p>
+  Yes. OpenAI says you can claim an eligible business, manage its information and use the available insights without buying ads or publishing an agent. You don&rsquo;t need an ads account or a ChatGPT Enterprise agreement either. Sponsoring your Business Agent with ChatGPT Ads is optional and paid.
+</p>
+
+<h3 id="is-a-chatgpt-business-profile-the-same-as-chatgpt-business">Is a ChatGPT business profile the same as ChatGPT Business?</h3>
+<p>
+  No. ChatGPT Business is OpenAI&rsquo;s paid plan that gives teams a shared workspace with admin controls. A business profile is your public listing inside ChatGPT, managed in Business Hub. You can claim a profile without paying for ChatGPT Business, though a company workspace can be used to claim one.
+</p>
+
+<h3 id="can-indian-businesses-claim-a-chatgpt-business-profile">Can Indian businesses claim a ChatGPT business profile?</h3>
+<p>
+  Yes, where ChatGPT and verification are available. Indian ecommerce and online service businesses can claim or add a profile and, since 19 November 2026, publish a Business Agent. Local shops, clinics and offices should search for their existing listing and check which verification options appear for their location.
+</p>
+
+<h3 id="how-long-does-chatgpt-business-verification-take">How long does ChatGPT business verification take?</h3>
+<p>
+  OpenAI doesn&rsquo;t give a fixed time. After you prove ownership and finish the Persona identity check, OpenAI reviews your claim and emails you a decision or a request for more information. A pending status doesn&rsquo;t mean you need to submit again, so check your email first.
+</p>
+
+<h3 id="what-if-someone-else-has-claimed-my-business-on-chatgpt">What if someone else has claimed my business on ChatGPT?</h3>
+<p>
+  If a colleague or your agency manages it, ask them to add you as an admin. If you think the wrong person controls it, open the more options menu (•••) and choose Dispute ownership, then verify with Persona. A dispute doesn&rsquo;t change how the profile appears while OpenAI reviews it.
+</p>
+
+<h3 id="can-an-agency-manage-my-chatgpt-business-profile">Can an agency manage my ChatGPT business profile?</h3>
+<p>
+  Yes. A profile admin can add your agency under Admins, then Add member, using the email of the agency person&rsquo;s own ChatGPT account. They can then manage the profile for you. Ownership, and any steps reserved for the owner, stay with you, so keep personal claim invitations private.
+</p>
+
+<h3 id="do-i-need-a-separate-profile-for-each-brand">Do I need a separate profile for each brand?</h3>
+<p>
+  Yes. Each brand gets its own profile, even when several brands belong to one company. There&rsquo;s no parent profile, and claiming your main brand doesn&rsquo;t claim its locations. One admin can still manage several profiles from the same ChatGPT account, which helps agencies and groups.
+</p>
+
+<h3 id="does-claiming-my-profile-improve-my-ranking-in-chatgpt">Does claiming my profile improve my ranking in ChatGPT?</h3>
+<p>
+  No. OpenAI says claiming doesn&rsquo;t guarantee more visibility or control over ChatGPT&rsquo;s independent recommendations. It makes sure ChatGPT has accurate facts from you. To be recommended more often, you need GEO: pages that answer buyer questions, facts with sources, structured data and mentions on trusted third-party sites.
+</p>
+
+<h3 id="how-do-i-verify-my-business-on-chatgpt">How do I verify my business on ChatGPT?</h3>
+<p>
+  To verify your business on ChatGPT, open your listing in Business Hub and pick a method it offers. The options are a code to your business phone or email, a website domain check, or a Shopify connection. Then complete OpenAI&rsquo;s Persona identity check, which may ask for registration details, proof of authority and your own ID.
+</p>
+
+<h3 id="does-my-business-need-a-website-to-claim-a-chatgpt-profile">Does my business need a website to claim a ChatGPT profile?</h3>
+<p>
+  Not always. Online businesses add or claim a ChatGPT business profile using their website, and a Business Agent needs one. Local shops and offices claim an existing listing instead, and some can verify with a business phone number. A website still helps, because it adds the domain verification option and gives ChatGPT more to cite.
+</p>
+
+<h3 id="can-customers-find-my-business-in-chatgpt-without-a-claimed-profile">Can customers find my business in ChatGPT without a claimed profile?</h3>
+<p>
+  Yes. ChatGPT can already show a listing for your business, and describe it using other sources, before anyone claims it. Eligible Shopify products also appear through Shopify Catalog. OpenAI says claiming a profile doesn&rsquo;t change its visibility in ChatGPT. What claiming changes is who controls the details, and whether you can see insights or add an agent.
+</p>
+
+<h3 id="can-i-change-my-business-name-or-logo-on-chatgpt">Can I change my business name or logo on ChatGPT?</h3>
+<p>
+  You can change your business name in Business Hub once every 60 days, and the new name must be related to the original. Capitalisation can change at any time. Logos can&rsquo;t be updated at the moment. OpenAI reviews every change before it appears, so updates can take a while to show up in ChatGPT.
+</p>
+
+<h3 id="can-i-delete-my-chatgpt-business-profile">Can I delete my ChatGPT business profile?</h3>
+<p>
+  Only an unpublished draft can be deleted, from the more options menu (•••) on its Overview page in Business Hub. Once a ChatGPT business profile is published, OpenAI Support can&rsquo;t delete, unpublish or hide it as part of a setup or ownership request. You can still update its details or dispute who controls it.
+</p>
+
+<h3 id="does-chatgpt-share-customer-conversations-with-my-business">Does ChatGPT share customer conversations with my business?</h3>
+<p>
+  No. Businesses don&rsquo;t receive individual prompts or conversations from ChatGPT, including chats with their own Business Agent. Business Hub insights are aggregated and only appear once there&rsquo;s enough activity to meet OpenAI&rsquo;s reporting thresholds. Discovery topics group common themes from answers that mentioned you, rather than showing what any one person asked.
+</p>
+
+<h2 id="want-chatgpt-to-recommend-your-business">Want ChatGPT to recommend your business?</h2>
+<p>
+  Claiming your profile is step one. Comptech&rsquo;s GEO team checks how ChatGPT, Gemini, Perplexity and Google&rsquo;s AI features describe your business, then fixes what&rsquo;s missing or wrong. See how our <a href="/geo">GEO services</a> work and book a free AI visibility audit.
 </p>
 `,
   },
