@@ -55,9 +55,9 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Guides & Tutorials",
     publishDate: "Dec 21, 2026",
     readTime: "22 min read",
-    coverImage: "/blog/chatgpt-astra-6-3-guide.webp",
-    coverWidth: 1200,
-    coverHeight: 630,
+    coverImage: "/blog/chatgpt-astra-6-3-guide-cover.webp",
+    coverWidth: 1600,
+    coverHeight: 837,
     coverAlt: "ChatGPT logo and the text Astra 6.3 Guide beside a laptop showing Astra 6.3",
     tags: ["ChatGPT Astra 6.3", "GPT-6.3 Astra", "OpenAI", "ChatGPT Pricing India", "Persistent Mode"],
     faqs: [
@@ -190,9 +190,9 @@ export const BLOG_POSTS: BlogPost[] = [
 </p>
 
 <h3 id="native-audio-and-video-understanding">Native audio and video understanding</h3>
-<p>
-  ![][image1]
-</p>
+<figure style="margin:1.5rem 0">
+  <img src="/blog/astra-video-to-sop.webp" alt="GPT-6.3 Astra in ChatGPT turning a CRM screen recording into a step-by-step SOP" width="1586" height="992" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:1rem" />
+</figure>
 <p>
   Earlier models needed a workaround to &ldquo;hear&rdquo; a recording. They turned speech into a transcript or pulled out still frames, then read those. GPT-6.3 Astra processes sound directly, the same way it reads text and images. That means it can notice when a speaker&rsquo;s tone changes, or pick up a background sound that never makes it into a transcript.
 </p>
@@ -218,9 +218,9 @@ export const BLOG_POSTS: BlogPost[] = [
 </p>
 
 <h3 id="better-coding-and-website-design">Better coding and website design</h3>
-<p>
-  ![][image2]
-</p>
+<figure style="margin:1.5rem 0">
+  <img src="/blog/astra-website-design.webp" alt="GPT-6.3 Astra in ChatGPT showing code and a preview of a marketing agency landing page" width="1536" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:1rem" />
+</figure>
 <p>
   Reviewers compared websites built by both models across 855 prompts, and picked GPT-6.3 Astra&rsquo;s version in nearly four out of five comparisons. OpenAI says its designs are more creative and adapt better to different screen sizes.
 </p>
