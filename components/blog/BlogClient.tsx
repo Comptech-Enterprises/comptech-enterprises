@@ -35,7 +35,7 @@ export function BlogClient() {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
   // Magnetic scrolling: when scrolling settles, glide to the nearest snap target
-  // (featured block, tabs bar, each card row).
+  // (latest post, tabs bar, each card row).
   useEffect(() => {
     const OFFSET = 96; // fixed navbar clearance
     let timer: ReturnType<typeof setTimeout>;
@@ -68,17 +68,19 @@ export function BlogClient() {
     };
   }, []);
 
-  const featured = useMemo(
-    () => BLOG_POSTS.find((p) => p.featured) || BLOG_POSTS[0],
+  // The hero always shows the newest post by publish date.
+  const latest = useMemo(
+    () => [...BLOG_POSTS].sort((a, b) => Date.parse(b.publishDate) - Date.parse(a.publishDate))[0],
     []
   );
 
   const posts = useMemo(
     () =>
-      BLOG_POSTS.filter(
-        (p) => selectedCategory === "All" || p.category === selectedCategory
+      BLOG_POSTS.filter((p) =>
+        // "All" skips the hero post so it is not listed twice.
+        selectedCategory === "All" ? p.slug !== latest.slug : p.category === selectedCategory
       ),
-    [selectedCategory]
+    [selectedCategory, latest]
   );
 
   return (
@@ -87,35 +89,35 @@ export function BlogClient() {
       <div className="mx-auto max-w-[1440px] px-5 pb-[120px] pt-32 sm:px-10 md:pt-[205px]">
         <h1 className="sr-only">Comptech Blog: AI Agents, GEO and Enterprise IT Insights</h1>
 
-        {/* Featured: text left, wide 16:9 media right */}
-        {featured && (
+        {/* Latest post: text left, wide 16:9 media right */}
+        {latest && (
           <section data-snap className="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
             <div className="flex flex-col">
               <h2
                 className="text-[48px] leading-[1] tracking-[-0.03em] md:text-[72px]"
                 style={{ fontWeight: 450 }}
               >
-                Featured
+                Latest
               </h2>
               <Link
-                href={`/blog/${featured.slug}`}
+                href={`/blog/${latest.slug}`}
                 className="mt-8 block max-w-[560px] text-[28px] leading-[1.1] tracking-[-0.02em] md:text-[40px]"
                 style={{ fontWeight: 450 }}
               >
-                {featured.title}
+                {latest.title}
               </Link>
               <div className="mt-8 flex flex-col gap-5">
-                <Meta post={featured} />
-                <ReadButton slug={featured.slug} />
+                <Meta post={latest} />
+                <ReadButton slug={latest.slug} />
               </div>
             </div>
             <Link
-              href={`/blog/${featured.slug}`}
+              href={`/blog/${latest.slug}`}
               className="relative order-first block aspect-video w-full overflow-hidden rounded-3xl border border-black/10 bg-[#f1f3f4] md:order-none"
             >
               <Image
-                src={featured.coverImage}
-                alt={featured.title}
+                src={latest.coverImage}
+                alt={latest.coverAlt ?? latest.title}
                 fill
                 priority
                 fetchPriority="high"
@@ -126,7 +128,7 @@ export function BlogClient() {
           </section>
         )}
 
-        {/* Latest: toolbar + single-column card grid */}
+        {/* All posts: toolbar + single-column card grid */}
         <section className="mt-24">
           <div data-snap className="flex items-center justify-between gap-4 border-b border-[rgba(33,34,38,0.06)]">
             <ul
