@@ -219,7 +219,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h3 id="better-coding-and-website-design">Better coding and website design</h3>
 <figure style="margin:1.5rem 0">
-  <img src="/blog/astra-website-design.webp" alt="GPT-6.3 Astra in ChatGPT showing code and a preview of a marketing agency landing page" width="525" height="350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:1rem" />
+  <img src="/blog/astra-website-design.webp" alt="GPT-6.3 Astra in ChatGPT showing code and a preview of a marketing agency landing page" width="1536" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:1rem" />
 </figure>
 <p>
   Reviewers compared websites built by both models across 855 prompts, and picked GPT-6.3 Astra&rsquo;s version in nearly four out of five comparisons. OpenAI says its designs are more creative and adapt better to different screen sizes.
