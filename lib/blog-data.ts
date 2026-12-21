@@ -248,7 +248,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <div style="overflow-x:auto">
 <table>
   <thead>
-    <tr><th></th><th>GPT-6.2 Astra</th><th>GPT-6.3 Astra</th></tr>
+    <tr><th>-</th><th>GPT-6.2 Astra</th><th>GPT-6.3 Astra</th></tr>
   </thead>
   <tbody>
     <tr><td>Released</td><td>17 November 2026</td><td>11 December 2026</td></tr>
@@ -310,13 +310,13 @@ export const BLOG_POSTS: BlogPost[] = [
     <tr><th>Test</th><th>What to score</th><th>GPT-6.2 Astra</th><th>GPT-6.3 Astra</th></tr>
   </thead>
   <tbody>
-    <tr><td>Hinglish sales call</td><td>Action items found, tone change spotted, errors</td><td></td><td></td></tr>
-    <tr><td>Screen recording to SOP</td><td>Steps correct and in order</td><td></td><td></td></tr>
-    <tr><td>GST invoice check</td><td>Mismatches found out of 6, false alarms</td><td></td><td></td></tr>
-    <tr><td>Policy document questions</td><td>Correct answers out of 15, honest &ldquo;not in the document&rdquo; replies</td><td></td><td></td></tr>
-    <tr><td>D2C landing page</td><td>Blind votes, Lighthouse scores</td><td></td><td></td></tr>
-    <tr><td>Code migration</td><td>Tests passing, follow-ups needed</td><td></td><td></td></tr>
-    <tr><td>Persistent mode run</td><td>Target hit, cost, anything done unasked</td><td>Not available</td><td></td></tr>
+    <tr><td>Hinglish sales call</td><td>Action items found, tone change spotted, errors</td><td>-</td><td>-</td></tr>
+    <tr><td>Screen recording to SOP</td><td>Steps correct and in order</td><td>-</td><td>-</td></tr>
+    <tr><td>GST invoice check</td><td>Mismatches found out of 6, false alarms</td><td>-</td><td>-</td></tr>
+    <tr><td>Policy document questions</td><td>Correct answers out of 15, honest &ldquo;not in the document&rdquo; replies</td><td>-</td><td>-</td></tr>
+    <tr><td>D2C landing page</td><td>Blind votes, Lighthouse scores</td><td>-</td><td>-</td></tr>
+    <tr><td>Code migration</td><td>Tests passing, follow-ups needed</td><td>-</td><td>-</td></tr>
+    <tr><td>Persistent mode run</td><td>Target hit, cost, anything done unasked</td><td>Not available</td><td>-</td></tr>
   </tbody>
 </table>
 </div>
@@ -733,7 +733,7 @@ print(response.output_text)</code></pre>
 <div style="overflow-x:auto">
 <table>
   <thead>
-    <tr><th></th><th>Chatbot</th><th>Workflow automation</th><th>Off-the-shelf AI tool</th><th>Custom AI agent</th></tr>
+    <tr><th>-</th><th>Chatbot</th><th>Workflow automation</th><th>Off-the-shelf AI tool</th><th>Custom AI agent</th></tr>
   </thead>
   <tbody>
     <tr><td><strong>What it does</strong></td><td>Answers questions from a script or FAQ</td><td>Runs fixed steps, sometimes with one AI step</td><td>Helps one person write, search or summarise</td><td>Completes multi-step tasks for the business</td></tr>
@@ -1668,7 +1668,7 @@ print(response.output_text)</code></pre>
 <div style="overflow-x:auto">
 <table>
   <thead>
-    <tr><th></th><th>ChatGPT business profile</th><th>Google Business Profile</th></tr>
+    <tr><th>-</th><th>ChatGPT business profile</th><th>Google Business Profile</th></tr>
   </thead>
   <tbody>
     <tr><td>Where it shows</td><td>ChatGPT answers and profile pages</td><td>Google Search and Google Maps</td></tr>

@@ -6,6 +6,8 @@ import Link from "next/link";
 import { Check, Share2 } from "lucide-react";
 import { BlogPost } from "@/lib/blog-data";
 import { BlogScrollTracker } from "@/components/blog/BlogScrollTracker";
+import { BlogToc } from "@/components/blog/BlogToc";
+import { BlogCtaForm } from "@/components/blog/BlogCtaForm";
 
 // Dates are stored as "Dec 19, 2026"; parse as UTC so server and browser agree.
 const toDate = (d: string) => new Date(`${d} UTC`);
@@ -83,8 +85,12 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
           </div>
         </div>
 
-        {/* Body */}
-        <div className="mx-auto mt-14 max-w-[1045px] px-5 sm:px-10">
+        {/* Body: contents on the left, article in the middle, form on the right (wide screens) */}
+        <div className="mx-auto mt-14 grid max-w-[1440px] grid-cols-1 gap-10 px-5 sm:px-10 xl:grid-cols-[230px_minmax(0,1fr)_300px] xl:gap-12">
+          <div className="mx-auto w-full max-w-[965px]">
+            <BlogToc content={post.content} />
+          </div>
+          <div className="mx-auto w-full min-w-0 max-w-[965px]">
           <div
             className="blog-body max-w-none text-[17px] leading-[1.6] text-[#2f3034]
               prose-headings:font-normal prose-headings:tracking-[-0.02em] prose-headings:text-[#121317]
@@ -120,6 +126,12 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
               </div>
             </div>
           )}
+          </div>
+          <div className="mx-auto w-full max-w-[965px]">
+            <div className="xl:sticky xl:top-28">
+              <BlogCtaForm key={post.slug} slug={post.slug} />
+            </div>
+          </div>
         </div>
       </article>
 
