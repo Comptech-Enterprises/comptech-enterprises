@@ -55,9 +55,9 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Guides & Tutorials",
     publishDate: "Dec 21, 2026",
     readTime: "22 min read",
-    coverImage: "/blog/chatgpt-astra-6-3-guide.webp",
-    coverWidth: 1200,
-    coverHeight: 630,
+    coverImage: "/blog/chatgpt-astra-6-3-guide-cover.webp",
+    coverWidth: 1600,
+    coverHeight: 837,
     coverAlt: "ChatGPT logo and the text Astra 6.3 Guide beside a laptop showing Astra 6.3",
     tags: ["ChatGPT Astra 6.3", "GPT-6.3 Astra", "OpenAI", "ChatGPT Pricing India", "Persistent Mode"],
     faqs: [
