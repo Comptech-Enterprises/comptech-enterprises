@@ -75,7 +75,8 @@ const nextConfig: NextConfig = {
         // Post retired; sent to the custom AI agents guide and removed from the sitemap.
         source: "/blog/gemini-3-8-flash-enterprise-ai-integration",
         destination: "/blog/custom-ai-agents-for-business",
-        permanent: true,
+        // Explicit 301: `permanent: true` would send 308.
+        statusCode: 301,
       },
       {
         source: "/annual-management-contracts",
