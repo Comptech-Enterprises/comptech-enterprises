@@ -104,7 +104,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "label": "Of outbound outreach now run by the AI agent"
       },
       {
-        "value": "[X]",
+        "value": "25",
         "label": "New client deals won through the automated pipeline"
       },
       {
@@ -132,8 +132,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     "outcome": {
       "points": [
         "No manual time spent on outreach or lead replies: the AI agent handles both.",
-        "New client deals won through the fully automated outbound pipeline. [CLIENT: number of new deals]",
-        "Software subscriptions moved to team plans across 8 tools. [CLIENT: monthly saving in ₹]"
+        "25 new client deals won through the fully automated outbound pipeline.",
+        "Software subscriptions moved to team plans across 8 tools, saving ₹50,000 per month."
       ],
       "next": "<strong>What's next:</strong> The 6-month and 2-year AI roadmap sets out the next steps for all three brands."
     },
@@ -331,15 +331,15 @@ export const CASE_STUDIES: CaseStudy[] = [
     ],
     "results": [
       {
-        "value": "0 hrs",
-        "label": "Spent compiling weekly and monthly reports, now emailed by the app"
+        "value": "250 hrs",
+        "label": "Saved each month from manual checking and following up with employees"
       },
       {
         "value": "2 hrs",
         "label": "Maximum time to resolve a daily issue, through the in-app issues tab"
       },
       {
-        "value": "[X]",
+        "value": "7",
         "label": "Centres tracked in one MIS app"
       }
     ],
@@ -357,6 +357,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "Set the app to email weekly and monthly reports to leadership automatically.",
         "Connected Meta Lead Ads to Google Sheets and on to Zoho CRM through Apps Script, so new leads reach the sales team automatically.",
         "Built a task management app for internal operations.",
+        "Built an AI agent that helps the founders understand team productivity, and custom MCPs that connect with Claude.",
         "Revived the website: moved hosting to DigitalOcean, set up DNS and SSL, mapped the domain, and now handle maintenance and content."
       ]
     },
@@ -445,8 +446,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     ],
     "results": [
       {
-        "value": "0",
-        "label": "Inventory losses since the portal went live"
+        "value": "100,000",
+        "label": "Products tracked"
       },
       {
         "value": "100 hrs",
@@ -478,7 +479,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "100 hours saved every month on stock checks.",
         "All six warehouses now tracked in a single portal."
       ],
-      "next": "<strong>What's next:</strong> [CLIENT: what's next, for example new features or more users]"
+      "next": "<strong>What's next:</strong> Building custom MCPs so the client can directly use the portal via ChatGPT and Claude."
     },
     "tools": [
       "Custom web application"

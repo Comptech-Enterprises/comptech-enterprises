@@ -29,16 +29,13 @@ export const metadata: Metadata = {
 
 export default function CaseStudiesPage() {
   const items = CASE_STUDIES;
-  const sectors = Array.from(new Set(items.map((c) => c.sector)));
-  // India, Germany, the UAE and the US.
-  const countries = 4;
 
   return (
     <>
       <Navbar />
       <Breadcrumbs path="/case-studies" />
       <main>
-        <CaseStudiesHero total={items.length} countries={countries} industries={sectors.length} />
+        <CaseStudiesHero total={items.length} />
 
         <section id="list" className="relative scroll-mt-24 bg-[#FDF8F9] py-16 lg:py-24" aria-label="All case studies">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">

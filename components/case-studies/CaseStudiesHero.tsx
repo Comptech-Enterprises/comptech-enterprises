@@ -1,18 +1,15 @@
 import Link from "next/link";
-import { Counter } from "@/components/ui/Counter";
 
-interface Props {
-  total: number;
-  countries: number;
-  industries: number;
-}
+const TICKER = ["AI Agents", "AI Training", "SEO/GEO", "IT Services"];
+// Repeated so each half is wider than the screen; the animation slides by exactly one half.
+const LOOP = Array.from({ length: 8 }, () => TICKER).flat();
 
-/** Dark grid hero: word-by-word headline, drifting glow orbs and count-up stats. */
-export function CaseStudiesHero({ total, countries, industries }: Props) {
+/** Light grid hero: word-by-word headline, drifting glow orbs and a service ticker. */
+export function CaseStudiesHero({ total }: { total: number }) {
   const words = "AI Case Studies: What We Built and the Results It Delivered".split(" ");
 
   return (
-    <section className="cs-grid-light relative overflow-hidden border-b border-[#D8DDE5] pt-[calc(var(--nav-height)+4.5rem)] text-[#1A1D23]">
+    <section className="cs-grid-light relative overflow-hidden pt-[calc(var(--nav-height)+4.5rem)] text-[#1A1D23]">
       <span className="cs-orb -left-24 top-10 h-72 w-72 bg-[#B91C1C]/15" aria-hidden="true" />
       <span className="cs-orb -right-20 top-40 h-80 w-80 bg-[#F2A7B0]/40" style={{ animationDelay: "-5s" }} aria-hidden="true" />
 
@@ -51,22 +48,25 @@ export function CaseStudiesHero({ total, countries, industries }: Props) {
           </Link>
         </div>
 
-        <dl className="cs-rise mt-10 grid max-w-xl grid-cols-3 gap-4" style={{ animationDelay: "1s" }}>
-          {[
-            { v: String(total), s: "", l: "Client projects" },
-            { v: String(countries), s: "", l: "Countries" },
-            { v: String(industries), s: "", l: "Industries" },
-          ].map((x) => (
-            <div key={x.l} className="rounded-2xl border border-[#D8DDE5] bg-white p-4 shadow-sm">
-              <dd className="font-[family-name:var(--font-sora)] text-3xl font-semibold text-[#5C0F26]">
-                <Counter value={x.v} suffix={x.s} duration={1600} />
-              </dd>
-              <dt className="mt-1 text-xs text-[#5C6270]">{x.l}</dt>
-            </div>
-          ))}
-        </dl>
       </div>
 
+
+      <div className="relative border-t border-[#D8DDE5] bg-white/70 py-5">
+        <ul className="sr-only">
+          {TICKER.map((t) => (
+            <li key={t}>{t}</li>
+          ))}
+        </ul>
+        <div className="cs-marq-mask overflow-hidden" aria-hidden="true">
+          <div className="cs-marq">
+            {LOOP.map((t, i) => (
+              <span key={t + i} className="mr-3 shrink-0 rounded-full border border-[#D8DDE5] bg-white px-4 py-1.5 text-sm text-[#4B5563]">
+                {t}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
