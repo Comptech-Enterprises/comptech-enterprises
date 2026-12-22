@@ -6,20 +6,23 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { RevealWrapper } from "@/components/ui/RevealWrapper";
 import { CaseStudiesHero } from "@/components/case-studies/CaseStudiesHero";
 import { CaseStudyGrid } from "@/components/case-studies/CaseStudyGrid";
-import { CASE_CATEGORIES, CASE_STUDIES } from "@/lib/case-studies";
+import { CASE_STUDIES } from "@/lib/case-studies";
 import { pageAlternates } from "@/lib/seo";
 import "@/components/case-study/case-study.css";
 
+const TITLE = "AI Case Studies: Agents, Training and GEO | Comptech";
+const DESCRIPTION = `See how Comptech built AI agents, software, AI training and GEO for ${CASE_STUDIES.length} clients in India, Germany, the UAE and the US, and the results each delivered.`;
+
 export const metadata: Metadata = {
-  title: "Case Studies",
-  description: "Client work from Comptech Enterprises: AI agents and software, AI training, SEO and GEO, for businesses in India, the US, Germany and the UAE.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: pageAlternates("/case-studies"),
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: "Comptech Enterprises",
-    title: "Case Studies | Comptech Enterprises",
-    description: "Client work from Comptech Enterprises: AI agents and software, AI training, SEO and GEO, for businesses in India, the US, Germany and the UAE.",
+    title: TITLE,
+    description: DESCRIPTION,
     images: [{ url: "/images/logo.webp" }],
   },
 };
@@ -27,17 +30,18 @@ export const metadata: Metadata = {
 export default function CaseStudiesPage() {
   const items = CASE_STUDIES;
   const sectors = Array.from(new Set(items.map((c) => c.sector)));
-  const tools = Array.from(new Set(items.flatMap((c) => c.tech))).slice(0, 12);
-  const countries = new Set(items.map((c) => c.location.split(",").pop()!.split("(")[0].trim())).size;
+  const tools = Array.from(new Set(items.flatMap((c) => c.tools))).slice(0, 12);
+  // India, Germany, the UAE and the US.
+  const countries = 4;
 
   return (
     <>
       <Navbar />
       <Breadcrumbs path="/case-studies" />
       <main>
-        <CaseStudiesHero total={items.length} countries={countries} areas={CASE_CATEGORIES.length} sectors={sectors} tools={tools} />
+        <CaseStudiesHero total={items.length} countries={countries} industries={sectors.length} sectors={sectors} tools={tools} />
 
-        <section className="relative bg-[#FDF8F9] py-16 lg:py-24" aria-label="All case studies">
+        <section id="list" className="relative scroll-mt-24 bg-[#FDF8F9] py-16 lg:py-24" aria-label="All case studies">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <CaseStudyGrid items={items} />
           </div>
@@ -51,13 +55,13 @@ export default function CaseStudiesPage() {
                 Want results like these?
               </h2>
               <p className="text-lg leading-relaxed text-[#4B5563]">
-                Tell us what your team still does by hand. In a free AI audit, we&apos;ll show you what we&apos;d build.
+                Tell us about the process or problem you want to fix. In a free AI audit, we&apos;ll show you what we&apos;d build and how long it would take.
               </p>
               <Link
                 href="/contact"
                 className="inline-flex items-center rounded-full bg-[#B91C1C] px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-[#9F1818]"
               >
-                Book a free AI audit
+                Book a Free AI Audit
               </Link>
             </div>
           </RevealWrapper>

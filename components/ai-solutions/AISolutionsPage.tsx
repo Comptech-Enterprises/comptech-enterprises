@@ -291,7 +291,7 @@ export function AISolutionsPage() {
                   <Link href={`/case-studies/${c.slug}`} className={`${CARD} flex h-full flex-col`}>
                     <span className="mb-3 inline-flex w-fit rounded-full bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">{c.sector}</span>
                     <h4 className="font-display text-lg font-bold text-gray-900">{c.client}</h4>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{c.excerpt}</p>
+                    <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{c.lead}</p>
                     <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
                       Read case study <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1.5" aria-hidden="true" />
                     </span>

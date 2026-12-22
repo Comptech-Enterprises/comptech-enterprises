@@ -71,7 +71,7 @@ export function CaseStudyCardsSection() {
                   <span className="inline-flex w-fit rounded-full bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">{c.sector}</span>
                 </div>
                 <h3 className="font-display text-lg font-bold leading-snug text-gray-900">{c.client}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">{c.excerpt}</p>
+                <p className="mt-3 text-sm leading-relaxed text-gray-600">{c.lead}</p>
                 <p className="mt-4 rounded-xl bg-gray-50 p-3 text-sm font-semibold leading-snug text-[#5C0F26]">
                   Delivered: {c.services.slice(0, 3).join(", ")}
                 </p>

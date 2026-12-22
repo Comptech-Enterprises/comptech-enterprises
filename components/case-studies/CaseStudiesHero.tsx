@@ -1,16 +1,17 @@
+import Link from "next/link";
 import { Counter } from "@/components/ui/Counter";
 
 interface Props {
   total: number;
   countries: number;
-  areas: number;
+  industries: number;
   sectors: string[];
   tools: string[];
 }
 
 /** Dark grid hero: word-by-word headline, drifting glow orbs, count-up stats and a sector ticker. */
-export function CaseStudiesHero({ total, countries, areas, sectors, tools }: Props) {
-  const words = "Real results for real enterprises".split(" ");
+export function CaseStudiesHero({ total, countries, industries, sectors, tools }: Props) {
+  const words = "AI Case Studies: What We Built and the Results It Delivered".split(" ");
   const ticker = [...sectors, ...tools];
 
   return (
@@ -23,27 +24,41 @@ export function CaseStudiesHero({ total, countries, areas, sectors, tools }: Pro
           Case studies
         </span>
 
-        <h1 className="mt-5 max-w-4xl font-[family-name:var(--font-sora)] text-[38px] font-semibold leading-[1.05] tracking-[-0.03em] sm:text-6xl lg:text-[68px]">
+        <h1 className="mt-5 max-w-4xl font-[family-name:var(--font-sora)] text-[34px] font-semibold leading-[1.08] tracking-[-0.03em] sm:text-5xl lg:text-[56px]">
           {words.map((w, i) => (
-            <span
-              key={w + i}
-              className="cs-word mr-[0.28em]"
-              style={{ animationDelay: `${0.1 + i * 0.09}s` }}
-            >
-              <span className={i >= 3 ? "cs-shine-dark" : ""}>{w}</span>
+            <span key={w + i}>
+              <span className="cs-word" style={{ animationDelay: `${0.1 + i * 0.09}s` }}>
+                <span className={i >= 3 ? "cs-shine-dark" : ""}>{w}</span>
+              </span>
+              {i < words.length - 1 ? " " : ""}
             </span>
           ))}
         </h1>
 
         <p className="cs-rise mt-6 max-w-2xl text-lg leading-relaxed text-[#4B5563]" style={{ animationDelay: "0.8s" }}>
-          What we have built for clients in India, the US, Germany and the UAE: AI software, AI training, and SEO and GEO.
+          {total} client projects across India, Germany, the UAE and the US, from AI agents and custom software to AI training and GEO.
         </p>
 
-        <dl className="cs-rise mt-10 grid max-w-xl grid-cols-3 gap-4" style={{ animationDelay: "0.95s" }}>
+        <div className="cs-rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: "0.9s" }}>
+          <Link
+            href="/contact"
+            className="inline-flex items-center rounded-full bg-[#B91C1C] px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-[#9F1818]"
+          >
+            Book a Free AI Audit
+          </Link>
+          <Link
+            href="#list"
+            className="inline-flex items-center rounded-full border border-[#5C0F26]/30 bg-white px-7 py-3.5 text-base font-semibold text-[#5C0F26] transition-colors hover:bg-[#5C0F26] hover:text-white"
+          >
+            Browse case studies
+          </Link>
+        </div>
+
+        <dl className="cs-rise mt-10 grid max-w-xl grid-cols-3 gap-4" style={{ animationDelay: "1s" }}>
           {[
-            { v: String(total), s: "", l: "Case studies" },
+            { v: String(total), s: "", l: "Client projects" },
             { v: String(countries), s: "", l: "Countries" },
-            { v: String(areas), s: "", l: "Service areas" },
+            { v: String(industries), s: "", l: "Industries" },
           ].map((x) => (
             <div key={x.l} className="rounded-2xl border border-[#D8DDE5] bg-white p-4 shadow-sm">
               <dd className="font-[family-name:var(--font-sora)] text-3xl font-semibold text-[#5C0F26]">

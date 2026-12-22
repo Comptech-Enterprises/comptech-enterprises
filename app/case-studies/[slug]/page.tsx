@@ -6,12 +6,11 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { RevealWrapper } from "@/components/ui/RevealWrapper";
-import { DashboardMock } from "@/components/case-study/DashboardMock";
-import { LeadFlow } from "@/components/case-study/LeadFlow";
-import { ProjectPanel } from "@/components/case-study/ProjectPanel";
 import { ReadingProgress } from "@/components/case-study/ReadingProgress";
+import { RichText } from "@/components/case-study/RichText";
 import { StatsRow } from "@/components/case-study/StatsRow";
 import { CASE_STUDIES, getCaseStudy, relatedCaseStudies } from "@/lib/case-studies";
+import { CASE_ART } from "@/lib/case-study-art";
 import { caseStudyTrail } from "@/lib/breadcrumbs";
 import { absoluteUrl, pageAlternates, PROVIDER } from "@/lib/seo";
 import "@/components/case-study/case-study.css";
@@ -31,15 +30,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!cs) return { title: "Case study not found" };
   const path = `/case-studies/${cs.slug}`;
   return {
-    title: `${cs.client} Case Study: ${cs.sector}`,
-    description: cs.excerpt,
+    title: { absolute: cs.metaTitle },
+    description: cs.metaDescription,
     alternates: pageAlternates(path),
     openGraph: {
       type: "article",
       locale: "en_IN",
       siteName: "Comptech Enterprises",
-      title: `${cs.client} Case Study | Comptech Enterprises`,
-      description: cs.excerpt,
+      title: cs.metaTitle,
+      description: cs.metaDescription,
       url: absoluteUrl(path),
       images: [{ url: "/images/logo.webp" }],
     },
@@ -47,6 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const H2 = "font-[family-name:var(--font-sora)] text-[28px] font-semibold leading-tight tracking-[-0.02em] text-[#1A1D23] sm:text-[32px]";
+const BODY = "text-[17px] leading-[1.75] text-[#374151]";
 
 export default async function CaseStudyPage({ params }: Props) {
   const { slug } = await params;
@@ -55,11 +55,12 @@ export default async function CaseStudyPage({ params }: Props) {
 
   const path = `/case-studies/${cs.slug}`;
   const more = relatedCaseStudies(cs.slug);
+  const art = CASE_ART[cs.slug];
   const articleLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: cs.title,
-    description: cs.excerpt,
+    description: cs.metaDescription,
     dateModified: cs.lastModified,
     mainEntityOfPage: absoluteUrl(path),
     author: PROVIDER,
@@ -79,16 +80,16 @@ export default async function CaseStudyPage({ params }: Props) {
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-20 lg:grid-cols-[1.1fr_1fr] lg:px-8 lg:pb-24">
             <div>
               <span className="cs-rise inline-block rounded-full border border-white/20 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#F2A7B0]">
-                {cs.sector} · Case study
+                {cs.eyebrow}
               </span>
               <h1
-                className="cs-rise mt-5 font-[family-name:var(--font-sora)] text-[32px] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[44px] lg:text-[48px]"
+                className="cs-rise mt-5 font-[family-name:var(--font-sora)] text-[32px] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[44px]"
                 style={{ animationDelay: "0.1s" }}
               >
                 {cs.title}
               </h1>
               <p className="cs-rise mt-6 max-w-xl text-lg leading-relaxed text-[#C9CCD3]" style={{ animationDelay: "0.2s" }}>
-                {cs.excerpt}
+                {cs.lead}
               </p>
               <div className="cs-rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: "0.3s" }}>
                 <Link
@@ -107,42 +108,35 @@ export default async function CaseStudyPage({ params }: Props) {
               </div>
             </div>
 
-            <div className="cs-rise" style={{ animationDelay: "0.35s" }}>
-              {cs.visual === "dashboard" ? (
-                <DashboardMock />
-              ) : (
-                <ProjectPanel client={cs.client} services={cs.services} tech={cs.tech} />
-              )}
-            </div>
+            {art && (
+              <div className="cs-rise min-w-0" style={{ animationDelay: "0.35s" }} dangerouslySetInnerHTML={{ __html: art.hero.html }} />
+            )}
           </div>
         </section>
 
         {/* Snapshot */}
         <section className="border-b border-[#D8DDE5] bg-[#FDF8F9]" aria-label="Project snapshot">
-          <dl className="mx-auto grid max-w-7xl grid-cols-2 gap-x-8 gap-y-5 px-6 py-8 sm:grid-cols-4 lg:px-8">
-            {[
-              { label: "Client", value: cs.client },
-              { label: "Industry", value: cs.industry },
-              { label: "Location", value: cs.location },
-              { label: "Service area", value: cs.category },
-            ].map((row) => (
+          <dl className="mx-auto grid max-w-7xl grid-cols-1 gap-x-8 gap-y-5 px-6 py-9 sm:grid-cols-2 lg:grid-cols-5 lg:px-8">
+            {cs.snapshot.map((row) => (
               <div key={row.label}>
                 <dt className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C6270]">{row.label}</dt>
-                <dd className="mt-1 text-[15px] font-semibold leading-snug">{row.value}</dd>
+                <dd className="mt-1 text-[15px] font-semibold leading-snug">
+                  <RichText text={row.value} />
+                </dd>
               </div>
             ))}
           </dl>
         </section>
 
-        {/* Highlights */}
-        <section className="py-16 lg:py-20" aria-labelledby="highlights-title">
+        {/* Results */}
+        <section className="py-16 lg:py-20" aria-labelledby="results-title">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <RevealWrapper className="mb-10">
-              <h2 id="highlights-title" className={H2}>
-                What the project covered
+              <h2 id="results-title" className={H2}>
+                What the project delivered
               </h2>
             </RevealWrapper>
-            <StatsRow stats={cs.highlights} />
+            <StatsRow stats={cs.results} />
           </div>
         </section>
 
@@ -152,57 +146,78 @@ export default async function CaseStudyPage({ params }: Props) {
             <article className="min-w-0 flex-1 space-y-14">
               <RevealWrapper>
                 <div className="border-t border-[#D8DDE5] pt-8">
-                  <h2 className={H2}>The challenge</h2>
-                  <p className="mt-4 text-[17px] leading-[1.75] text-[#374151]">{cs.challenge}</p>
+                  <h2 className={H2}>The problem</h2>
+                  <div className="mt-4 space-y-4">
+                    {cs.problem.map((p) => (
+                      <p key={p} className={BODY}>
+                        <RichText text={p} />
+                      </p>
+                    ))}
+                  </div>
                 </div>
               </RevealWrapper>
 
               <RevealWrapper>
                 <div className="border-t border-[#D8DDE5] pt-8">
-                  <h2 className={H2}>What Comptech built</h2>
+                  <h2 className={H2}>How we helped</h2>
+                  {cs.helped.intro.map((p) => (
+                    <p key={p} className={`${BODY} mt-4`}>
+                      <RichText text={p} />
+                    </p>
+                  ))}
                   <ul className="mt-6 space-y-3">
-                    {cs.built.map((p, i) => (
+                    {cs.helped.steps.map((p, i) => (
                       <RevealWrapper key={p} delay={Math.min(i, 5) * 80}>
                         <li className="flex gap-3 text-base leading-relaxed text-[#374151]">
                           <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#5C0F26] text-white">
                             <Check size={12} strokeWidth={3} />
                           </span>
-                          <span>{p}</span>
+                          <span>
+                            <RichText text={p} />
+                          </span>
                         </li>
                       </RevealWrapper>
                     ))}
                   </ul>
-                  {cs.leadFlow && (
-                    <div className="mt-8 rounded-2xl bg-[#FDF8F9] p-5 sm:p-7">
-                      <LeadFlow steps={cs.leadFlow} />
-                    </div>
+                  {art && (
+                    <figure className="mt-8" aria-label={art.figure.label}>
+                      <div dangerouslySetInnerHTML={{ __html: art.figure.html }} />
+                      {art.figure.caption && <figcaption className="mt-2 text-sm text-[#5C6270]">{art.figure.caption}</figcaption>}
+                    </figure>
                   )}
                 </div>
               </RevealWrapper>
 
               <RevealWrapper>
                 <div className="border-t border-[#D8DDE5] pt-8">
-                  <h2 className={H2}>Services delivered</h2>
-                  <ul className="mt-5 flex flex-wrap gap-2.5">
-                    {cs.services.map((s) => (
-                      <li key={s} className="rounded-full border border-[#D8DDE5] bg-white px-4 py-2 text-sm font-medium">
-                        {s}
+                  <h2 className={H2}>The outcome</h2>
+                  <ul className="mt-6 space-y-3">
+                    {cs.outcome.points.map((p) => (
+                      <li key={p} className="flex gap-3 text-base leading-relaxed text-[#374151]">
+                        <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#5C0F26] text-white">
+                          <Check size={12} strokeWidth={3} />
+                        </span>
+                        <span>
+                            <RichText text={p} />
+                          </span>
                       </li>
                     ))}
                   </ul>
+                  {cs.outcome.next && (
+                    <p className="mt-6 text-base leading-relaxed text-[#374151]">
+                      <RichText text={cs.outcome.next} />
+                    </p>
+                  )}
                 </div>
               </RevealWrapper>
             </article>
 
             <aside className="w-full shrink-0 space-y-5 lg:sticky lg:top-[calc(var(--nav-height)+1.5rem)] lg:w-[320px]">
               <div className="rounded-2xl bg-[#FDF8F9] p-6">
-                <span className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C6270]">Tech stack</span>
+                <span className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C6270]">Tools used</span>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {cs.tech.map((t) => (
-                    <span
-                      key={t}
-                      className="rounded-full border border-[#D8DDE5] bg-white px-3 py-1.5 text-sm font-medium transition-colors hover:border-[#5C0F26] hover:text-[#5C0F26]"
-                    >
+                  {cs.tools.map((t) => (
+                    <span key={t} className="rounded-full border border-[#D8DDE5] bg-white px-3 py-1.5 text-sm font-medium">
                       {t}
                     </span>
                   ))}
@@ -214,7 +229,7 @@ export default async function CaseStudyPage({ params }: Props) {
                 <div className="mt-3 flex flex-col gap-2.5">
                   {cs.related.map((r) => (
                     <Link
-                      key={r.href}
+                      key={r.href + r.label}
                       href={r.href}
                       className="group inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#5C0F26] hover:underline"
                     >
@@ -226,23 +241,36 @@ export default async function CaseStudyPage({ params }: Props) {
               </div>
 
               <div className="cs-grid-bg rounded-2xl p-6 text-white">
-                <h3 className="font-[family-name:var(--font-sora)] text-lg font-semibold">Need something like this?</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#C9CCD3]">
-                  Tell us what your team does by hand today. We&apos;ll show you what we&apos;d build.
-                </p>
+                <p className="font-[family-name:var(--font-sora)] text-lg font-semibold">{cs.asideCta.h}</p>
+                <p className="mt-2 text-sm leading-relaxed text-[#C9CCD3]">{cs.asideCta.p}</p>
                 <Link
                   href="/contact"
                   className="mt-4 inline-flex items-center rounded-full bg-[#B91C1C] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#9F1818]"
                 >
-                  Discuss a similar project
+                  {cs.asideCta.btn}
                 </Link>
               </div>
             </aside>
           </div>
         </section>
 
+        {/* Client quote */}
+        <section className="bg-[#FDF8F9] py-14 lg:py-16" aria-label="Client quote">
+          <RevealWrapper>
+            <figure className="mx-auto flex max-w-[900px] flex-col items-center gap-4 px-6 text-center">
+              <svg aria-hidden="true" width="36" height="28" viewBox="0 0 36 28" fill="none" stroke="#B91C1C" strokeWidth="2.5">
+                <path d="M14 4C8 6 4 11 4 17v7h10v-10H8c0-4 3-7 7-8M32 4c-6 2-10 7-10 13v7h10v-10h-6c0-4 3-7 7-8" />
+              </svg>
+              <blockquote className="font-[family-name:var(--font-sora)] text-xl font-medium leading-[1.5] text-[#1A1D23] sm:text-2xl">
+                {cs.quote.text}
+              </blockquote>
+              <figcaption className="text-[15px] text-[#4B5563]">{cs.quote.by}</figcaption>
+            </figure>
+          </RevealWrapper>
+        </section>
+
         {/* More case studies */}
-        <section className="bg-[#FDF8F9] py-16 lg:py-20" id="more" aria-labelledby="more-title">
+        <section className="py-16 lg:py-20" id="more" aria-labelledby="more-title">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <RevealWrapper className="mb-8">
               <h2 id="more-title" className={H2}>
@@ -257,10 +285,11 @@ export default async function CaseStudyPage({ params }: Props) {
                     className="group flex h-full flex-col gap-3 rounded-2xl border border-[#D8DDE5] bg-white p-6 transition-all hover:-translate-y-1 hover:border-[#5C0F26]/40 hover:shadow-[0_14px_34px_rgba(92,15,38,0.12)]"
                   >
                     <span className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C6270]">
-                      {m.sector} · {m.location.split(" (")[0]}
+                      {m.sector} · {m.location}
                     </span>
-                    <h3 className="font-[family-name:var(--font-sora)] text-lg font-semibold leading-snug">{m.client}</h3>
-                    <p className="text-sm leading-relaxed text-[#4B5563]">{m.excerpt}</p>
+                    <h3 className="font-[family-name:var(--font-sora)] text-lg font-semibold leading-snug">
+                      {m.client}: {m.cardTitle}
+                    </h3>
                     <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
                       Read case study
                       <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
@@ -278,11 +307,9 @@ export default async function CaseStudyPage({ params }: Props) {
           <RevealWrapper>
             <div className="relative mx-auto flex max-w-2xl flex-col items-center gap-5 px-6">
               <h2 className="font-[family-name:var(--font-sora)] text-3xl font-semibold leading-tight tracking-[-0.02em] sm:text-4xl">
-                Want a system like this for your business?
+                {cs.finalCta.h}
               </h2>
-              <p className="text-lg leading-relaxed text-[#C9CCD3]">
-                Tell us which process your team still runs by hand. In a free AI audit, we&apos;ll show you what we&apos;d build and how long it would take.
-              </p>
+              <p className="text-lg leading-relaxed text-[#E0D3D7]">{cs.finalCta.p}</p>
               <div className="flex flex-wrap justify-center gap-3">
                 <Link
                   href="/contact"

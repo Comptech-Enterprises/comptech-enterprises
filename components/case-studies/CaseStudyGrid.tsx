@@ -4,19 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import { Counter } from "@/components/ui/Counter";
 import { CASE_CATEGORIES, type CaseStudy } from "@/lib/case-studies";
-
-/** "99.98%" -> count-up when it has at most one decimal, otherwise shown as is. */
-function MetricValue({ value }: { value: string }) {
-  const m = value.match(/^([^\d]*)(\d[\d,]*(?:\.\d+)?)(.*)$/);
-  if (!m) return <>{value}</>;
-  const [, prefix, num, suffix] = m;
-  const clean = num.replace(/,/g, "");
-  const decimals = clean.includes(".") ? clean.split(".")[1].length : 0;
-  if (decimals > 1) return <>{value}</>;
-  return <Counter value={clean} prefix={prefix} suffix={suffix} duration={1400} />;
-}
 
 function spotlight(e: React.MouseEvent<HTMLElement>) {
   const r = e.currentTarget.getBoundingClientRect();
@@ -32,7 +20,15 @@ export function CaseStudyGrid({ items }: { items: CaseStudy[] }) {
 
   return (
     <>
-      <div className="mb-10 flex gap-2 overflow-x-auto pb-1 scrollbar-hide" role="group" aria-label="Filter case studies">
+      <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+        <h2 className="font-[family-name:var(--font-sora)] text-[28px] font-semibold leading-tight tracking-[-0.02em] text-[#1A1D23] sm:text-[30px]">
+          All case studies
+        </h2>
+        <p className="text-[15px] text-[#4B5563]" aria-live="polite">
+          Showing {shown.length} of {items.length} case studies
+        </p>
+      </div>
+      <div className="mb-10 flex gap-2 overflow-x-auto pb-1 scrollbar-hide" role="group" aria-label="Filter case studies by service">
         {filters.map((f) => (
           <button
             key={f}
@@ -74,35 +70,12 @@ export function CaseStudyGrid({ items }: { items: CaseStudy[] }) {
                 onMouseMove={spotlight}
                 className="cs-card group flex h-full flex-col overflow-hidden rounded-3xl border border-[#D8DDE5] bg-white p-6 shadow-sm transition-all hover:border-[#5C0F26]/40 hover:shadow-[0_18px_40px_rgba(92,15,38,0.12)]"
               >
-                <div className="mb-4 flex flex-wrap items-center gap-2">
-                  <span className="rounded-full border border-[#5C0F26]/20 bg-[#FDF4F6] px-3 py-1 text-xs font-semibold text-[#5C0F26]">
-                    {cs.category}
-                  </span>
-                  <span className="text-xs text-[#5C6270]">{cs.sector}</span>
-                </div>
-
-                <h3 className="font-[family-name:var(--font-sora)] text-xl font-semibold leading-snug text-[#1A1D23]">{cs.client}</h3>
-                <p className="mt-1 text-sm text-[#5C6270]">{cs.location}</p>
-                <p className="mt-4 text-sm leading-relaxed text-[#4B5563]">{cs.excerpt}</p>
-
-                <div className="my-6 grid grid-cols-3 gap-2">
-                  {cs.highlights.map((m) => (
-                    <div key={m.label} className="rounded-xl border border-[#D8DDE5] bg-[#FDF8F9] p-3 text-center">
-                      <div className="font-[family-name:var(--font-sora)] break-words text-base font-semibold leading-tight text-[#5C0F26] sm:text-lg">
-                        <MetricValue value={m.value} />
-                      </div>
-                      <div className="mt-1 text-[11px] leading-tight text-[#5C6270]">{m.label}</div>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="mb-5 flex flex-wrap gap-2">
-                  {cs.tech.slice(0, 3).map((tag) => (
-                    <span key={tag} className="rounded-full border border-[#D8DDE5] px-3 py-1 text-xs text-[#4B5563]">
-                      {tag}
-                    </span>
-                  ))}
-                </div>
+                <span className="text-xs font-semibold uppercase tracking-[0.06em] text-[#5C6270]">
+                  {cs.sector} · {cs.location}
+                </span>
+                <h3 className="mt-3 font-[family-name:var(--font-sora)] text-xl font-semibold leading-snug text-[#1A1D23]">{cs.client}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-[#374151]">{cs.cardTitle}</p>
+                <p className="mb-6 mt-4 font-[family-name:var(--font-sora)] text-lg font-semibold leading-snug text-[#5C0F26]">{cs.cardStat}</p>
 
                 <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
                   Read case study

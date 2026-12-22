@@ -202,7 +202,7 @@ export const AIS_OUTCOMES = {
   ],
   /** Real AI projects from lib/case-studies.ts. They list what was delivered; no measured results exist yet. */
   caseHeading: "AI projects we have delivered",
-  caseSlugs: ["anthem", "onward-workspaces", "coreweave"],
+  caseSlugs: ["anthem-ai-outreach-and-operations", "onward-workspaces-mis-app", "coreweave-data-centre-ai-alarm-system"],
   caseCta: { label: "View AI Case Studies", href: "/case-studies" },
 };
 

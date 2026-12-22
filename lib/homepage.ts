@@ -232,6 +232,6 @@ export const HOME_PAGE_FAQS: FAQItem[] = [
 /** The three real case studies featured on the homepage. Card copy comes from lib/case-studies.ts. */
 export const HOME_CASES = {
   label: "AI case studies",
-  slugs: ["anthem", "onward-workspaces", "coreweave"],
+  slugs: ["anthem-ai-outreach-and-operations", "onward-workspaces-mis-app", "coreweave-data-centre-ai-alarm-system"],
   href: "/case-studies",
 };
