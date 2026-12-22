@@ -1308,9 +1308,9 @@ print(response.output_text)</code></pre>
     publishDate: "Dec 04, 2026",
     modifiedDate: "Dec 19, 2026",
     readTime: "17 min read",
-    coverImage: "/blog/chatgpt-business-profile-claim-verify.webp",
-    coverWidth: 1200,
-    coverHeight: 630,
+    coverImage: "/blog/chatgpt-business-profile-cover.webp",
+    coverWidth: 1733,
+    coverHeight: 908,
     coverAlt:
       "ChatGPT Business Profile: claim and verify via Business Hub, with a verified profile card",
     tags: ["ChatGPT Business Profile", "ChatGPT Business Hub", "ChatGPT Business Verification", "GEO", "AI Search Visibility"],
