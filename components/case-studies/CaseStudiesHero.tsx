@@ -5,17 +5,14 @@ interface Props {
   total: number;
   countries: number;
   industries: number;
-  sectors: string[];
-  tools: string[];
 }
 
-/** Dark grid hero: word-by-word headline, drifting glow orbs, count-up stats and a sector ticker. */
-export function CaseStudiesHero({ total, countries, industries, sectors, tools }: Props) {
+/** Dark grid hero: word-by-word headline, drifting glow orbs and count-up stats. */
+export function CaseStudiesHero({ total, countries, industries }: Props) {
   const words = "AI Case Studies: What We Built and the Results It Delivered".split(" ");
-  const ticker = [...sectors, ...tools];
 
   return (
-    <section className="cs-grid-light relative overflow-hidden pt-[calc(var(--nav-height)+4.5rem)] text-[#1A1D23]">
+    <section className="cs-grid-light relative overflow-hidden border-b border-[#D8DDE5] pt-[calc(var(--nav-height)+4.5rem)] text-[#1A1D23]">
       <span className="cs-orb -left-24 top-10 h-72 w-72 bg-[#B91C1C]/15" aria-hidden="true" />
       <span className="cs-orb -right-20 top-40 h-80 w-80 bg-[#F2A7B0]/40" style={{ animationDelay: "-5s" }} aria-hidden="true" />
 
@@ -70,17 +67,6 @@ export function CaseStudiesHero({ total, countries, industries, sectors, tools }
         </dl>
       </div>
 
-      <div className="relative border-t border-[#D8DDE5] bg-white/70 py-5">
-        <div className="cs-marq-mask overflow-hidden" aria-hidden="true">
-          <div className="cs-marq gap-3">
-            {ticker.concat(ticker).map((t, i) => (
-              <span key={t + i} className="shrink-0 rounded-full border border-[#D8DDE5] bg-white px-4 py-1.5 text-sm text-[#4B5563]">
-                {t}
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
     </section>
   );
 }
