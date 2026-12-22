@@ -72,6 +72,12 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        // Post retired; sent to the custom AI agents guide and removed from the sitemap.
+        source: "/blog/gemini-3-8-flash-enterprise-ai-integration",
+        destination: "/blog/custom-ai-agents-for-business",
+        permanent: true,
+      },
+      {
         source: "/annual-management-contracts",
         destination: "/services#amc",
         permanent: true,
