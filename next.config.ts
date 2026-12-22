@@ -47,7 +47,8 @@ const nextConfig: NextConfig = {
       ...(process.env.NODE_ENV === "production" ? [{ key: "Content-Security-Policy", value: csp }] : []),
     ];
     const cache = [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }];
-    const dirs = ["clients", "blog", "images", "logos", "logo's", "carousel"].map((d) => `/${d}/:path*`);
+    // Only static files. A bare `/blog/:path*` would also cache the blog post HTML pages for 30 days.
+    const dirs = ["clients", "blog", "images", "logos", "logo's", "carousel"].map((d) => `/${d}/:path*.:ext(webp|png|jpe?g|gif|svg|avif|ico|mp4)`);
     const files = [
       "/hero-bg.mp4",
       "/hero-bg-mobile.mp4",
