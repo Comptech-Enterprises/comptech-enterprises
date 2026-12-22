@@ -703,7 +703,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "28% productivity increase across trained staff.",
         "100 hours saved every month on work tracking, after staff learnt to connect AI models to their existing software."
       ],
-      "next": "<strong>What's next:</strong> [CLIENT: results from the AI sales agent, such as inquiries handled or bookings won]"
+      "next": "<strong>What's next:</strong> Integrating and connecting the client's Claude with their social media channels (Instagram and LinkedIn) for automated posting and higher engagement."
     },
     "tools": [
       "ChatGPT",
