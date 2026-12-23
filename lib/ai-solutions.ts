@@ -18,16 +18,7 @@ export const AIS_HERO = {
   intro:
     "Comptech helps enterprises turn manual processes into connected AI workflows. We develop custom AI agents, integrate large language models (LLMs) with business systems and build AI applications around how your teams work. From document processing and customer support to private AI deployment, we help turn your use case into a working solution.",
   points: ["Custom development", "Existing system integration", "Cloud or private deployment options", "Team enablement"],
-  trust: ["Enterprise IT and AI expertise", "Solutions built around your workflows", "Implementation and ongoing support"],
-};
-
-/** 2. Service positioning */
-export const AIS_POSITIONING = {
-  h2: "AI That Works With Your Business, Not Around It",
-  paragraphs: [
-    "A useful AI solution starts with a clear business problem. Which tasks take too long? Where does information get lost between systems? Which decisions need human review? We map those details before recommending a model or architecture.",
-    "As your enterprise AI workflow automation partner, Comptech can help connect information, applications and people within a single process. We design for the data you have, the controls your IT team needs and the results your business wants to measure. You can outsource AI engineering and development for a defined project or work alongside your internal technical team, subject to the agreed scope.",
-  ],
+  trust: ["30+ years in enterprise IT", "200+ clients", "Solutions built around your workflows", "Implementation and ongoing support"],
 };
 
 /** 3. Core services. Each links to its own page (all six exist). */
@@ -39,64 +30,40 @@ export const AIS_SERVICES = {
     {
       title: "Custom AI Agent Development",
       desc: "Build task-specific agents that interpret requests, retrieve information and perform approved actions. From lead qualification to service desk support, agents can work with your tools and escalate exceptions to the right person.",
+      example: "Qualify inbound leads and create CRM records for sales follow-up.",
       href: "/ai-agent-development-services",
     },
     {
       title: "Enterprise AI Workflow Automation",
       desc: "Connect the steps that are still being handled through spreadsheets, inboxes and manual handovers. Automate information intake, classification, routing and updates, while keeping approvals in place for sensitive actions.",
+      example: "Read invoices and purchase orders, flag mismatches and send them to the right reviewer.",
       href: "/ai-workflow-automation",
     },
     {
       title: "AI Software Development and Integration",
       desc: "Add AI features to existing applications or create new internal tools. We plan how the application interacts with your CRM, ERP, databases and APIs so AI becomes part of the workflow, not another disconnected interface.",
+      example: "Reconcile records across systems and draft reports inside your finance tools.",
       href: "/ai-software-development-services",
     },
     {
       title: "RAG Pipeline Development",
       desc: "Make internal information easier to find. Retrieval-augmented generation (RAG) retrieves relevant material from approved sources before generating an answer, helping knowledge assistants reference company documents, policies and product information.",
+      example: "Let staff ask questions across company policies, manuals and SOPs.",
       href: "/rag-development-services",
     },
     {
       title: "LLM Integration and Orchestration",
       desc: "Connect language models to applications, tools and data sources. Design model routing, task sequencing, output validation and fallback handling around your requirements, with running costs considered during architecture design.",
+      example: "Answer customer questions from approved product information and hand complex cases to your team.",
       href: "/rag-development-services",
     },
     {
       title: "Private LLM Deployment",
       desc: "Evaluate running AI models in a controlled cloud environment or on your own infrastructure. We help scope model requirements, compute resources, access controls and integration with internal data.",
+      example: "Run an internal assistant where sensitive data has to stay on your own infrastructure.",
       href: "/private-llm-deployment",
     },
   ],
-};
-
-/** 4. Business use cases */
-export const AIS_USE_CASES = {
-  h2: "What Can Enterprise AI Automate?",
-  intro:
-    "The best opportunities are tasks with recurring inputs, a clear definition of success and a manageable exception process. Here are examples of how AI can fit into day-to-day operations.",
-  items: [
-    {
-      title: "Sales and B2B SaaS",
-      desc: "Qualify inbound leads against business rules, capture missing information and create CRM records for sales follow-up. SaaS teams can also use agents for onboarding assistance, product questions and routing technical requests.",
-    },
-    {
-      title: "Document Processing",
-      desc: "Extract key fields from invoices, purchase orders, applications or emails. Validate extracted information against existing records, flag missing or conflicting details and route documents to the responsible reviewer.",
-    },
-    {
-      title: "Customer Support and Enterprise Chatbots",
-      desc: "Build a custom AI chatbot that answers customer questions using approved product information, retrieves relevant records where permitted and hands complex cases to human support teams.",
-    },
-    {
-      title: "Finance and Back-Office Operations",
-      desc: "Help finance and operations teams categorise incoming requests, reconcile information across systems, draft reports and flag unusual records for investigation. Keep final financial approvals with authorised employees.",
-    },
-    {
-      title: "Internal Knowledge and Employee Support",
-      desc: "Allow teams to search company policies, manuals, SOPs and other approved content using natural-language questions. Provide links to source material where available and respect document access permissions.",
-    },
-  ],
-  cta: { label: "Discuss Your Business Use Case", href: "/contact" },
 };
 
 /** 5. Flagship agent offerings */
@@ -165,24 +132,16 @@ export const AIS_PROCESS = {
     "We break the project into manageable stages, so you know what is being built, how it will be evaluated and what is required to take it live.",
   steps: [
     {
-      title: "Workflow discovery and AI assessment",
-      desc: "Identify the business objective, users, repetitive tasks, data sources, approval rules and existing systems. Agree which use case to prioritise.",
+      title: "Discover and scope",
+      desc: "Agree the business objective, users, data sources and approval rules. Choose the model, integration and hosting, and define deliverables, budget and acceptance criteria.",
     },
     {
-      title: "Architecture and project scope",
-      desc: "Choose the model, integration approach, hosting environment and guardrails. Define deliverables, dependencies, budget and the acceptance criteria for the first release.",
+      title: "Prototype and test",
+      desc: "Build a limited version with approved sample data. Check accuracy, exception handling and the effort it saves compared with the existing process.",
     },
     {
-      title: "Prototype and evaluation",
-      desc: "Build a limited version with approved sample data. Test accuracy, handling of exceptions, retrieval quality and the effort required from staff compared with the existing process.",
-    },
-    {
-      title: "Integration and rollout",
-      desc: "Connect the solution to approved production systems, implement access controls and test with intended users. Complete agreed user acceptance checks before wider deployment.",
-    },
-    {
-      title: "Handover and ongoing improvement",
-      desc: "Provide agreed documentation and training. Establish responsibility for support, usage monitoring, cost reviews and future enhancements.",
+      title: "Roll out and support",
+      desc: "Connect to approved production systems with access controls, run user acceptance checks, then hand over with documentation, training and a support plan.",
     },
   ],
 };
@@ -206,45 +165,12 @@ export const AIS_OUTCOMES = {
   caseCta: { label: "View AI Case Studies", href: "/case-studies" },
 };
 
-/** 9. Why Comptech */
-export const AIS_WHY = {
-  h2: "Why Work With Comptech on Your AI Project?",
-  items: [
-    {
-      title: "A practical engineering approach",
-      desc: "We focus the scope on a business problem, its data, the existing systems and the acceptance criteria, instead of starting with a predetermined AI tool.",
-    },
-    {
-      title: "Software and infrastructure expertise",
-      desc: "Enterprise application integration and infrastructure planning can be considered together when selecting a deployment model.",
-    },
-    {
-      title: "Integration with your working environment",
-      desc: "We evaluate the systems your teams rely on and design around the access, approvals and connections required for the project.",
-    },
-    {
-      title: "Adoption beyond implementation",
-      desc: "Team training and a clear handover help users understand where AI fits, when to review results and how to report exceptions.",
-    },
-  ],
-};
-
 /** 10. Related AI services */
 export const AIS_RELATED = {
-  h2: "Help Your People and Your Brand Adapt to AI",
-  intro:
-    "AI adoption involves more than building the system. Comptech also offers team enablement and AI search visibility services for organisations looking beyond implementation.",
+  h2: "Also from Comptech",
   items: [
-    {
-      title: "Corporate AI Training and Workshops",
-      desc: "Role-based sessions for leadership, business users and engineering teams. Discuss practical AI workflows, responsible usage and hands-on learning around your organisation’s priorities.",
-      cta: { label: "Explore Corporate AI Training", href: "/corporate-ai-training" },
-    },
-    {
-      title: "Generative Engine Optimization (GEO)",
-      desc: "Improve the clarity, discoverability and credibility of your brand information across AI-powered search experiences. Work on content and visibility measurement alongside existing SEO; mentions or rankings cannot be guaranteed.",
-      cta: { label: "Explore GEO Services", href: "/geo" },
-    },
+    { label: "Corporate AI Training", href: "/corporate-ai-training" },
+    { label: "GEO Services", href: "/geo" },
   ],
 };
 

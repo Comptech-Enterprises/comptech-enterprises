@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Check, Cloud, Server, ShieldCheck } from "lucide-react";
+import { CardCarousel } from "@/components/home/CardCarousel";
 import { HeroWires } from "@/components/home/HeroWires";
 import "@/components/case-study/case-study.css";
 import { RevealWrapper } from "@/components/ui/RevealWrapper";
@@ -11,13 +12,10 @@ import {
   AIS_CTA,
   AIS_HERO,
   AIS_OUTCOMES,
-  AIS_POSITIONING,
   AIS_PROCESS,
   AIS_RELATED,
   AIS_SECURITY,
   AIS_SERVICES,
-  AIS_USE_CASES,
-  AIS_WHY,
 } from "@/lib/ai-solutions";
 
 const GRAD_BG = { backgroundImage: "linear-gradient(135deg, #5C0F26 0%, #E8435A 100%)" };
@@ -94,71 +92,31 @@ export function AISolutionsPage() {
         </div>
       </section>
 
-      {/* 2. Positioning */}
-      <section className="py-12 lg:py-16" aria-labelledby="positioning-title">
-        <div className="mx-auto grid max-w-7xl items-start gap-8 px-6 lg:grid-cols-[1fr_1.2fr] lg:gap-14 lg:px-8">
-          <RevealWrapper>
-            <h2 id="positioning-title" className={H2}>
-              {AIS_POSITIONING.h2}
-            </h2>
-            <div className="mt-5 h-1 w-16 rounded-full" style={GRAD_BG} aria-hidden="true" />
-          </RevealWrapper>
-          <RevealWrapper delay={120} className="space-y-4 text-base leading-relaxed text-gray-600 sm:text-lg">
-            {AIS_POSITIONING.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </RevealWrapper>
-        </div>
-      </section>
-
       {/* 3. Core services */}
       <section id="ai-services" className="scroll-mt-24 py-12 lg:py-16" aria-labelledby="services-title">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Heading id="services-title" label="AI Services" intro={AIS_SERVICES.intro}>
             {AIS_SERVICES.h2}
           </Heading>
-          <div role="list" className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <CardCarousel label="Enterprise AI services">
             {AIS_SERVICES.items.map((s, i) => (
-              <RevealWrapper key={s.title} delay={(i % 3) * 90} className="h-full">
-                <div role="listitem" className="h-full">
-                  <Link href={s.href} className={`${CARD} flex h-full flex-col`}>
-                    <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl text-sm font-bold text-white" style={GRAD_BG}>
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <h3 className="font-display text-lg font-bold text-gray-900">{s.title}</h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{s.desc}</p>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
-                      Learn more <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1.5" aria-hidden="true" />
-                    </span>
-                  </Link>
-                </div>
-              </RevealWrapper>
+              <div key={s.title} className="w-[85%] shrink-0 snap-start sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)]">
+                <Link href={s.href} className={`${CARD} flex h-full flex-col`}>
+                  <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl text-sm font-bold text-white" style={GRAD_BG}>
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <h3 className="font-display text-lg font-bold text-gray-900">{s.title}</h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{s.desc}</p>
+                  <p className="mt-3 border-t border-gray-100 pt-3 text-sm leading-relaxed text-gray-600">
+                    <span className="font-semibold text-gray-900">Example:</span> {s.example}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
+                    Learn more <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1.5" aria-hidden="true" />
+                  </span>
+                </Link>
+              </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 4. Use cases */}
-      <section className="py-12 lg:py-16" aria-labelledby="usecases-title">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <Heading id="usecases-title" label="Use cases" intro={AIS_USE_CASES.intro}>
-            {AIS_USE_CASES.h2}
-          </Heading>
-          <div role="list" className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {AIS_USE_CASES.items.map((u, i) => (
-              <RevealWrapper key={u.title} delay={(i % 3) * 90} className="h-full">
-                <div role="listitem" className={`${CARD} h-full`}>
-                  <h3 className="font-display text-lg font-bold text-gray-900">{u.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-gray-600">{u.desc}</p>
-                </div>
-              </RevealWrapper>
-            ))}
-          </div>
-          <RevealWrapper className="mt-8">
-            <Link href={AIS_USE_CASES.cta.href} className="inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white transition-all hover:scale-105" style={BTN}>
-              {AIS_USE_CASES.cta.label} <ArrowRight size={15} aria-hidden="true" />
-            </Link>
-          </RevealWrapper>
+          </CardCarousel>
         </div>
       </section>
 
@@ -308,51 +266,21 @@ export function AISolutionsPage() {
         </div>
       </section>
 
-      {/* 9. Why Comptech */}
-      <section className="py-12 lg:py-16" aria-labelledby="why-title">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <Heading id="why-title" label="Why Comptech">
-            {AIS_WHY.h2}
-          </Heading>
-          <div role="list" className="grid gap-x-10 gap-y-6 md:grid-cols-2">
-            {AIS_WHY.items.map((w, i) => (
-              <RevealWrapper key={w.title} delay={(i % 2) * 100}>
-                <div role="listitem" className="flex  gap-4">
-                  <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#5C0F26] text-white">
-                    <Check size={16} strokeWidth={3} aria-hidden="true" />
-                  </span>
-                  <div>
-                    <h3 className="font-display text-lg font-bold text-gray-900">{w.title}</h3>
-                    <p className="mt-1 text-sm leading-relaxed text-gray-600">{w.desc}</p>
-                  </div>
-                </div>
-              </RevealWrapper>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 10. Related services */}
-      <section className="py-12 lg:py-16" aria-labelledby="related-title">
+      <section className="py-8" aria-labelledby="related-title">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <Heading id="related-title" label="Related services" intro={AIS_RELATED.intro}>
-            {AIS_RELATED.h2}
-          </Heading>
-          <div role="list" className="grid gap-5 md:grid-cols-2">
-            {AIS_RELATED.items.map((r, i) => (
-              <RevealWrapper key={r.title} delay={i * 110} className="h-full">
-                <div role="listitem" className="h-full">
-                  <Link href={r.cta.href} className={`${CARD} flex h-full flex-col`}>
-                    <h3 className="font-display text-xl font-bold text-gray-900">{r.title}</h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{r.desc}</p>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
-                      {r.cta.label} <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1.5" aria-hidden="true" />
-                    </span>
-                  </Link>
-                </div>
-              </RevealWrapper>
-            ))}
-          </div>
+          <RevealWrapper className="flex flex-col gap-5 rounded-3xl border border-[#5C0F26]/10 bg-[#FDF8F9] p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
+            <h2 id="related-title" className="font-display text-xl font-extrabold text-gray-900 sm:text-2xl">
+              {AIS_RELATED.h2}
+            </h2>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              {AIS_RELATED.items.map((r) => (
+                <Link key={r.href} href={r.href} className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-200 bg-white px-6 py-3 text-sm font-semibold text-gray-700 hover:border-gray-300">
+                  {r.label} <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              ))}
+            </div>
+          </RevealWrapper>
         </div>
       </section>
     </main>

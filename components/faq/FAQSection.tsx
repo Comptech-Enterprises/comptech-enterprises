@@ -36,7 +36,7 @@ export function FAQSection({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(allItems)) }}
         />
       )}
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <RevealWrapper className="mb-10 text-center sm:mb-12">
           <SectionLabel className="justify-center">FAQs</SectionLabel>
           <h2 className="mt-3 font-display text-3xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
