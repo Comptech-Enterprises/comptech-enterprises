@@ -109,7 +109,7 @@ export default async function CaseStudyPage({ params }: Props) {
             </div>
 
             {art && (
-              <div className="cs-rise min-w-0" style={{ animationDelay: "0.35s" }} dangerouslySetInnerHTML={{ __html: art.hero.html }} />
+              <div className="cs-art cs-rise min-w-0" style={{ animationDelay: "0.35s" }} dangerouslySetInnerHTML={{ __html: art.hero.html }} />
             )}
           </div>
         </section>
@@ -181,7 +181,7 @@ export default async function CaseStudyPage({ params }: Props) {
                   </ul>
                   {art && (
                     <figure className="mt-8" aria-label={art.figure.label}>
-                      <div dangerouslySetInnerHTML={{ __html: art.figure.html }} />
+                      <div className="cs-art" dangerouslySetInnerHTML={{ __html: art.figure.html }} />
                       {art.figure.caption && <figcaption className="mt-2 text-sm text-[#5C6270]">{art.figure.caption}</figcaption>}
                     </figure>
                   )}

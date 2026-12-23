@@ -197,3 +197,20 @@
   .cs-shine-dark { color: #5c0f26; background: none; }
   .cs-card:hover::after { animation: none; }
 }
+
+/* Diagrams: on narrow screens, stack side-by-side boxes so nothing overlaps.
+   !important is needed to override the inline styles in lib/case-study-art.ts. */
+.cs-art { container-type: inline-size; }
+@container (max-width: 440px) {
+  .cs-flow { flex-direction: column; align-items: stretch !important; }
+  .cs-chart { height: 200px !important; }
+  .cs-flow > [style*=" 1 0"] { flex: none !important; }
+  .cs-flow > [style*="width:210px"] { align-self: center; }
+  .cs-flow > [style*="flex:none"] > svg { transform: rotate(90deg); }
+  .cs-cols4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .cs-cols2, .cs-cols3 { grid-template-columns: minmax(0, 1fr) !important; }
+  .cs-row { gap: 4px !important; }
+  .cs-row, .cs-row * { font-size: 10px !important; min-width: 0; overflow-wrap: anywhere; }
+  .cs-art :has(> [style*="display:inline-flex"]) { flex-wrap: wrap; }
+  .cs-art * { min-width: 0; white-space: normal !important; }
+}
