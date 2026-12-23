@@ -124,7 +124,7 @@ export default function FAQPage() {
                   <h2 className="mb-5 font-display text-xl font-extrabold tracking-tight text-[#5C0F26] sm:text-2xl">
                     {title}
                   </h2>
-                  <FAQList items={items} headingLevel={3} idPrefix={`faq-${id}`} />
+                  <FAQList items={items} headingLevel={3} idPrefix={`faq-${id}`} columns={1} />
                 </div>
               ))}
             </div>

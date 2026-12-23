@@ -177,6 +177,26 @@ export const AIS_RELATED = {
 /** 11. FAQs */
 export const AIS_FAQS = [
   {
+    q: "What are enterprise AI solutions?",
+    a: "Enterprise AI solutions are applications and workflows designed to support business operations using artificial intelligence. They can include custom agents, document processing, knowledge assistants, workflow automation and integrations with existing applications. Comptech scopes these solutions around your business objective and approved data sources.",
+  },
+  {
+    q: "What is the difference between an AI agent and workflow automation?",
+    a: "Workflow automation connects repeatable steps and business rules. An AI agent can interpret unstructured inputs, choose from permitted tools and handle some variation within a defined task. Many enterprise systems combine both: automation handles predictable steps and AI handles language-based or variable inputs, with human review for exceptions.",
+  },
+  {
+    q: "Can Comptech integrate AI with our existing CRM, ERP or SaaS platform?",
+    a: "Yes, subject to the system’s available integration methods and permissions. During discovery we assess APIs, data access, authentication, existing business rules and any legacy system constraints. We then recommend how the AI should read data or perform approved actions.",
+  },
+  {
+    q: "What is RAG, and when does an enterprise need it?",
+    a: "Retrieval-augmented generation (RAG) retrieves relevant information from selected sources before an LLM generates an answer. It is useful when teams need answers based on company documents, policies or product information rather than general model knowledge. Retrieval quality, access permissions and source accuracy still need testing.",
+  },
+  {
+    q: "Can we deploy an LLM without sending sensitive information to public AI services?",
+    a: "Depending on the requirements, a privately hosted or on-premises model may be appropriate. We assess whether the selected model, retrieval system, connectors and supporting services can operate within the required environment. Data flows and provider terms should be reviewed before production deployment.",
+  },
+  {
     q: "How much does enterprise AI development cost?",
     a: "The cost depends on the number of workflows, integration complexity, data preparation, model usage and hosting requirements. Private deployments may also need hardware and ongoing maintenance. After an assessment, we can define the scope and the estimated development and operating costs.",
   },
@@ -185,12 +205,16 @@ export const AIS_FAQS = [
     a: "A focused pilot can be scoped separately from a broader rollout. Timing depends on data readiness, integration access, security review and testing. We agree milestones after discovery rather than applying one timeline to every project.",
   },
   {
-    q: "Can we deploy an LLM without sending sensitive information to public AI services?",
-    a: "Depending on the requirements, a privately hosted or on-premises model may be appropriate. We assess whether the selected model, retrieval system, connectors and supporting services can operate within the required environment. Data flows and provider terms should be reviewed before production deployment.",
+    q: "How can we control LLM usage and running costs?",
+    a: "Model selection, context length, request volume and hosting affect cost. Depending on the project, usage monitoring, token tracking, model routing, caching or request limits can help manage it. We discuss the relevant controls and cost assumptions during technical scoping.",
   },
   {
-    q: "Can Comptech integrate AI with our existing CRM, ERP or SaaS platform?",
-    a: "Yes, subject to the system’s available integration methods and permissions. During discovery we assess APIs, data access, authentication, existing business rules and any legacy system constraints. We then recommend how the AI should read data or perform approved actions.",
+    q: "Can we outsource AI engineering without an in-house AI team?",
+    a: "Yes, a scoped engagement can cover solution design, development and agreed implementation support. Your business and IT stakeholders still need to provide workflow expertise, approve data access and validate the solution. Training and handover requirements can be included in the project scope.",
+  },
+  {
+    q: "Can we begin with a single business process?",
+    a: "Yes. A limited first implementation helps test the approach against your existing workflow and agreed metrics. You can use the results to decide whether to expand to other teams, systems or processes.",
   },
 ];
 
