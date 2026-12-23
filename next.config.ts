@@ -21,8 +21,34 @@ const nextConfig: NextConfig = {
   },
   // Static files in /public are not content-hashed, so give them a 30-day cache (not "immutable").
   async headers() {
+    // Security headers on every page. The CSP allows only the origins the site really uses: Google Analytics,
+    // Microsoft Clarity and the Google Maps embed on /contact. 'unsafe-inline' stays for scripts and styles
+    // because Next.js and the JSON-LD blocks use inline code (a nonce-based policy would make every page dynamic).
+    const csp = [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://scripts.clarity.ms",
+      "style-src 'self' 'unsafe-inline'",
+      "img-src 'self' data: blob: https:",
+      "font-src 'self' data:",
+      "media-src 'self' blob:",
+      "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com",
+      "frame-src https://www.google.com",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "form-action 'self'",
+      "frame-ancestors 'self'",
+    ].join("; ");
+    const security = [
+      { key: "Strict-Transport-Security", value: "max-age=31536000" },
+      { key: "X-Frame-Options", value: "SAMEORIGIN" },
+      { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+      { key: "X-Content-Type-Options", value: "nosniff" },
+      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+      ...(process.env.NODE_ENV === "production" ? [{ key: "Content-Security-Policy", value: csp }] : []),
+    ];
     const cache = [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }];
-    const dirs = ["clients", "blog", "images", "logos", "logo's", "carousel"].map((d) => `/${d}/:path*`);
+    // Only static files. A bare `/blog/:path*` would also cache the blog post HTML pages for 30 days.
+    const dirs = ["clients", "blog", "images", "logos", "logo's", "carousel"].map((d) => `/${d}/:path*.:ext(webp|png|jpe?g|gif|svg|avif|ico|mp4)`);
     const files = [
       "/hero-bg.mp4",
       "/hero-bg-mobile.mp4",
@@ -33,10 +59,26 @@ const nextConfig: NextConfig = {
       "/sales-ai-agent.mp4",
       "/short-social-media-ai.mp4",
     ];
-    return [...dirs, ...files].map((source) => ({ source, headers: cache }));
+    return [
+      { source: "/:path*", headers: security },
+      ...[...dirs, ...files].map((source) => ({ source, headers: cache })),
+    ];
   },
   async redirects() {
     return [
+      {
+        // Post moved to a URL that matches its new title (Dec 2026).
+        source: "/blog/google-search-console-ai-clicks-query-groups-impression-share",
+        destination: "/blog/google-december-2026-ai-search-update",
+        permanent: true,
+      },
+      {
+        // Post retired; sent to the custom AI agents guide and removed from the sitemap.
+        source: "/blog/gemini-3-8-flash-enterprise-ai-integration",
+        destination: "/blog/custom-ai-agents-for-business",
+        // Explicit 301: `permanent: true` would send 308.
+        statusCode: 301,
+      },
       {
         source: "/annual-management-contracts",
         destination: "/services#amc",

@@ -86,9 +86,9 @@ export function Footer() {
 
           {/* AI Services (Col 5-6) */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-5">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-5">
               AI Services
-            </h3>
+            </p>
             <nav className="flex flex-col gap-3">
               {AI_SERVICES.map(({ label, href }) => (
                 <Link
@@ -104,9 +104,9 @@ export function Footer() {
 
           {/* IT Services (Col 7-8) */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-5">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-5">
               IT Solutions
-            </h3>
+            </p>
             <nav className="flex flex-col gap-3">
               {IT_SERVICES.map(({ label, href }) => (
                 <Link
@@ -122,9 +122,9 @@ export function Footer() {
 
           {/* Company (Col 9-10) */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-5">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-5">
               Company
-            </h3>
+            </p>
             <nav className="flex flex-col gap-3">
               {COMPANY_LINKS.map(({ label, href }) => (
                 <Link
@@ -141,9 +141,9 @@ export function Footer() {
           {/* Contact & HQ (Col 11-12) */}
           <div className="col-span-2 md:col-span-4 lg:col-span-2 flex flex-col gap-6">
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-4">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-4">
                 Headquarters
-              </h3>
+              </p>
               <a
                 href="https://maps.google.com/?q=Comptech+Enterprises+Janakpuri+New+Delhi"
                 target="_blank"
@@ -156,9 +156,9 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-3">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-3">
                 Direct Contact
-              </h3>
+              </p>
               <a
                 href={`mailto:${COMPANY.email}`}
                 className="flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors mb-2"
@@ -180,9 +180,9 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-3">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-pink-300 mb-3">
                 Connect
-              </h3>
+              </p>
               <div className="flex items-center gap-2">
                 {SOCIALS.map(({ Icon, href, label }) => (
                   <a

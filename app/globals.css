@@ -5,6 +5,7 @@
 /* Blog article body: base typography for plain HTML in lib/blog-data.ts.
    Inside @layer components via :where() zero-specificity selectors so inline Tailwind utilities still override. */
 @layer components {
+  .blog-body :where(h2, h3) { scroll-margin-top: 7rem; }
   .blog-body :where(h2) { font-size: 2rem; line-height: 1.15; letter-spacing: -0.02em; font-weight: 450; color: #121317; margin: 3.5rem 0 1rem; }
   .blog-body :where(h3) { font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.01em; font-weight: 500; color: #121317; margin: 2.5rem 0 0.75rem; }
   .blog-body :where(p) { margin: 1.25rem 0; }
