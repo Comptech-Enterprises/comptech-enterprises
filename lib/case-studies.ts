@@ -819,7 +819,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "50 people trained on AI tools and on-premise deployment.",
         "Small models deployed on-premise, so data never leaves the company's environment."
       ],
-      "next": "<strong>What's next:</strong> [CLIENT: what's next, for example more teams or more use cases]"
+      "next": "<strong>What's next:</strong> Fine-tuning an open-source AI model on HL Mando data and building an enterprise-wide knowledge base."
     },
     "tools": [
       "ChatGPT",
@@ -925,7 +925,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "30 teachers trained on ethical AI use and data privacy.",
         "Faculty now equipped to bring AI tools into teaching and administration."
       ],
-      "next": "<strong>What's next:</strong> [CLIENT: any follow-up sessions, for example for students]"
+      "next": "<strong>What's next:</strong> Monthly AI sessions to keep the faculty and students up to date with the latest AI developments."
     },
     "tools": [
       "ChatGPT",
@@ -1035,7 +1035,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "Tokens, LLMs, RAG and MCP covered through hands-on learning.",
         "Students built working AI projects during the training."
       ],
-      "next": "<strong>What's next:</strong> [CLIENT: any follow-up, for example a new batch of students]"
+      "next": "<strong>What's next:</strong> New AI training session for students covering AI use cases in financial management and predictive analysis."
     },
     "tools": [
       "ChatGPT",
