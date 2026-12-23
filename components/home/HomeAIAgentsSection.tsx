@@ -3,17 +3,18 @@
 import Link from "next/link";
 import { ArrowRight, Bot, Megaphone, Video } from "lucide-react";
 import { SectionLabel } from "@/components/ui/SectionLabel";
+import { HOME_AGENTS } from "@/lib/homepage";
 
 const AI_AGENTS = [
   {
     id: "sales-agent",
-    title: "Sales AI Employee",
+    title: "Sales AI Agent",
     icon: Bot,
     iconBg: "#FDF4F6",
     iconColor: "#5C0F26",
     borderColor: "hover:border-[#5C0F26]/40",
     href: "/ai-agents",
-    cta: "Explore Sales AI Employee",
+    cta: "Explore Sales AI Agent",
     steps: [
       { step: "1", title: "Qualifies Leads", desc: "Engages inbound prospects 24/7 on WhatsApp & Web." },
       { step: "2", title: "Syncs CRM", desc: "Enriches and logs data directly into HubSpot or Zoho." },
@@ -22,13 +23,13 @@ const AI_AGENTS = [
   },
   {
     id: "social-media-agent",
-    title: "Social Media AI Employee",
+    title: "Social Media AI Agent",
     icon: Megaphone,
     iconBg: "#EFF6FF",
     iconColor: "#1D4ED8",
     borderColor: "hover:border-[#1D4ED8]/40",
     href: "/social-media-ai-agent",
-    cta: "Explore Social Media AI Employee",
+    cta: "Explore Social Media AI Agent",
     steps: [
       { step: "1", title: "Plans Calendar", desc: "Builds monthly editorial strategy tailored to your industry." },
       { step: "2", title: "Drafts Copy", desc: "Writes engaging posts fine-tuned to your exact brand voice." },
@@ -37,13 +38,13 @@ const AI_AGENTS = [
   },
   {
     id: "meeting-agent",
-    title: "Meeting AI Employee",
+    title: "Meeting AI Agent",
     icon: Video,
     iconBg: "#FDF2F8",
     iconColor: "#BE185D",
     borderColor: "hover:border-[#BE185D]/40",
     href: "/ai-solutions#meeting-agent",
-    cta: "Explore Meeting AI Employee",
+    cta: "Explore Meeting AI Agent",
     steps: [
       { step: "1", title: "Joins Calls", desc: "Auto-attends Zoom, Google Meet & Microsoft Teams." },
       { step: "2", title: "Speaks Live", desc: "Voice assistant answers questions and retrieves data in real-time." },
@@ -57,22 +58,22 @@ export function HomeAIAgentsSection() {
     <section id="flagship-agents" className="py-10 lg:py-14 relative overflow-hidden" aria-labelledby="flagship-agents-title">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
-          <SectionLabel className="justify-center mb-2.5">AI Employees</SectionLabel>
+          <SectionLabel className="justify-center mb-2.5">{HOME_AGENTS.label}</SectionLabel>
           <h2
             id="flagship-agents-title"
             className="font-display font-extrabold text-gray-900 tracking-tight leading-tight mb-3"
             style={{ fontSize: "clamp(1.85rem, 3.2vw, 2.7rem)" }}
           >
-            Autonomous AI Employees{" "}
+            {HOME_AGENTS.h2Lead}{" "}
             <span
               className="text-transparent bg-clip-text"
               style={{ backgroundImage: "linear-gradient(135deg, #5C0F26 0%, #E8435A 100%)" }}
             >
-              built for real work
+              {HOME_AGENTS.h2Accent}
             </span>
           </h2>
           <p className="text-gray-500 text-sm sm:text-base leading-relaxed">
-            Pre-engineered autonomous AI employees that automate revenue, content, and operations.
+            {HOME_AGENTS.intro}
           </p>
         </div>
 
@@ -101,6 +102,8 @@ export function HomeAIAgentsSection() {
                   <h3 className="font-display font-extrabold text-gray-900 text-xl sm:text-2xl leading-tight mb-4">
                     {agent.title}
                   </h3>
+
+                  <p className="mb-5 text-sm leading-relaxed text-gray-600">{HOME_AGENTS.descriptions[agent.id]}</p>
 
                   {/* 3 Step Working Flow */}
                   <div className="space-y-3 mb-6">
@@ -140,6 +143,15 @@ export function HomeAIAgentsSection() {
               </Link>
             );
           })}
+        </div>
+
+        <div className="mt-8 flex justify-center">
+          <Link
+            href="/ai-agents"
+            className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white/80 px-8 py-3.5 text-sm font-semibold text-gray-700 backdrop-blur-md transition-all duration-200 hover:border-gray-400 hover:bg-white hover:text-gray-900"
+          >
+            Meet the AI Agents <ArrowRight size={16} />
+          </Link>
         </div>
       </div>
     </section>
