@@ -48,16 +48,23 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
           </h1>
 
           <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-[#5f6368]">
-              <AuthorAvatar author={post.author} size={32} />
-              <span className="font-medium text-[#121317]">By {post.author.name}</span>
-              <span aria-hidden>·</span>
-              <span>
-                {post.modifiedDate ? "Updated " : ""}
-                <time dateTime={isoDay(post.modifiedDate ?? post.publishDate)}>{longDate(post.modifiedDate ?? post.publishDate)}</time>
-              </span>
-              <span aria-hidden>·</span>
-              <span>{post.readTime}</span>
+            <div className="flex items-center gap-3 text-sm text-[#5f6368]">
+              <AuthorAvatar author={post.author} size={44} />
+              <div>
+                <p>
+                  <span className="font-medium text-[#121317]">Reviewed by {post.author.name}</span>
+                  <span className="block text-xs sm:inline sm:text-sm">
+                    <span className="hidden sm:inline">, </span>
+                    {post.author.role}
+                  </span>
+                </p>
+                <p className="mt-1 text-xs sm:text-sm">
+                  Last updated:{" "}
+                  <time dateTime={isoDay(post.modifiedDate ?? post.publishDate)}>{longDate(post.modifiedDate ?? post.publishDate)}</time>
+                  <span aria-hidden> · </span>
+                  {post.readTime}
+                </p>
+              </div>
             </div>
             <button
               onClick={handleShare}
