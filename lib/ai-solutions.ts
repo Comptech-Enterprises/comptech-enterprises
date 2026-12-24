@@ -21,7 +21,7 @@ export const AIS_HERO = {
   trust: ["30+ years in enterprise IT", "200+ clients", "Solutions built around your workflows", "Implementation and ongoing support"],
 };
 
-/** 3. Core services. Each links to its own page (same seven as the homepage, GEO first). */
+/** 3. Core services. Each links to its own page (the homepage and footer reuse this list). */
 export const AIS_SERVICES = {
   h2: "Our Enterprise AI Solutions",
   intro:

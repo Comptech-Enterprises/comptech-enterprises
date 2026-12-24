@@ -45,7 +45,7 @@ export function AISection() {
               <Link
                 key={s.title}
                 href={s.href}
-                className="group relative flex w-[78vw] max-w-[320px] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-3xl border bg-white/90 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl sm:w-[300px] sm:max-w-none sm:p-7 lg:w-[calc((100%-3.75rem)/4)]"
+                className="group relative flex w-[78vw] max-w-[320px] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-3xl border bg-white/90 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl sm:w-[300px] sm:max-w-none sm:p-7 lg:w-[calc((100%-2.5rem)/3)]"
                 style={{ borderColor: `${a.color}25` }}
               >
                 <div>
@@ -59,6 +59,14 @@ export function AISection() {
                   </div>
                   <h3 className="mb-2 font-display text-lg font-bold leading-snug text-gray-900">{s.title}</h3>
                   <p className="text-sm leading-relaxed text-gray-500">{s.desc}</p>
+                </div>
+                <div className="mt-4">
+                  <p className="border-t border-gray-100 pt-4 text-sm leading-relaxed text-gray-500">
+                    <span className="font-semibold text-gray-900">Example:</span> {s.example}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: a.color }}>
+                    Learn more <ArrowRight size={15} aria-hidden="true" />
+                  </span>
                 </div>
               </Link>
             );

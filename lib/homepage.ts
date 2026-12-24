@@ -1,3 +1,4 @@
+import { AIS_SERVICES } from "@/lib/ai-solutions";
 import type { FAQItem } from "@/lib/faqs";
 
 /** Homepage copy from the "Comptech.in Homepage Content" doc (Dec 2026). Items marked [CLIENT] in the doc are left out. */
@@ -20,53 +21,21 @@ export const HOME_POSITIONING = {
   ],
 };
 
+const SERVICE_ICONS: Record<string, string> = {
+  "/geo": "globe",
+  "/ai-agent-development-services": "bot",
+  "/ai-software-development-services": "code",
+  "/ai-workflow-automation": "workflow",
+  "/rag-development-services": "database",
+  "/private-llm-deployment": "lock",
+  "/corporate-ai-training": "graduation",
+};
+
+/** The service list comes from /ai-solutions, so both pages always show the same services. */
 export const HOME_SERVICES = {
   h2: "Our AI Development Services and Solutions",
   intro: "Seven services, one team. Each card links to its own page with scope, examples and what affects the cost.",
-  items: [
-    {
-      icon: "bot",
-      title: "Custom AI Agent Development",
-      desc: "Agents that qualify leads, answer support tickets, read documents and update your systems, so nobody has to copy data between tabs. Built on your data, with a human sign-off wherever it matters.",
-      href: "/ai-agent-development-services",
-    },
-    {
-      icon: "code",
-      title: "AI Software Development",
-      desc: "New AI-powered applications, or AI features added to software you already run. Web, mobile and internal tools, built and maintained by the same team.",
-      href: "/ai-software-development-services",
-    },
-    {
-      icon: "workflow",
-      title: "Enterprise AI Workflow Automation",
-      desc: "Automate the repetitive steps between your apps. You decide what the AI handles alone and what needs a person to approve.",
-      href: "/ai-workflow-automation",
-    },
-    {
-      icon: "database",
-      title: "RAG and LLM Development",
-      desc: "Give your team answers from your own documents, policies and data, with the source shown for every answer. We connect GPT, Claude, Gemini or open-source models to the systems you use.",
-      href: "/rag-development-services",
-    },
-    {
-      icon: "lock",
-      title: "Private LLM Deployment",
-      desc: "Run AI on your own servers or private cloud when the data can't leave your network. We can supply and set up the hardware as well, through our Dell, HP and NVIDIA partnerships.",
-      href: "/private-llm-deployment",
-    },
-    {
-      icon: "graduation",
-      title: "Corporate AI Training and Workshops",
-      desc: "Hands-on sessions for leadership, business and technical teams. People leave with AI workflows they can use the next morning, not a slide deck.",
-      href: "/corporate-ai-training",
-    },
-    {
-      icon: "globe",
-      title: "Generative Engine Optimization (GEO)",
-      desc: "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews, alongside your regular SEO.",
-      href: "/geo",
-    },
-  ],
+  items: AIS_SERVICES.items.map((s) => ({ ...s, icon: SERVICE_ICONS[s.href] ?? "bot" })),
 };
 
 export const HOME_AGENTS = {

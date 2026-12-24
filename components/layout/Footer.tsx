@@ -6,12 +6,10 @@ import { COMPANY } from "@/lib/constants";
 import { HOME_SERVICES } from "@/lib/homepage";
 import { Logo } from "@/components/ui/Logo";
 
-// The hub page first, then GEO, then the other services in the same order as the home page.
+// The hub page first, then the services in the same order as the home page.
 const AI_SERVICES = [
   { label: "AI Solutions", href: "/ai-solutions" },
-  ...[...HOME_SERVICES.items]
-    .sort((a, b) => Number(b.href === "/geo") - Number(a.href === "/geo"))
-    .map((s) => ({ label: s.title, href: s.href })),
+  ...HOME_SERVICES.items.map((s) => ({ label: s.title, href: s.href })),
 ];
 
 const IT_SERVICES = [
