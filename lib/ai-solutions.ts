@@ -34,32 +34,32 @@ export const AIS_SERVICES = {
     },
     {
       title: "Custom AI Agent Development",
-      desc: "Build task-specific agents that interpret requests, retrieve information and perform approved actions. From lead qualification to service desk support, agents can work with your tools and escalate exceptions to the right person.",
+      desc: "Agents that qualify leads, answer support tickets and update your systems, with a person approving where it matters.",
       href: "/ai-agent-development-services",
     },
     {
       title: "AI Software Development",
-      desc: "Add AI features to existing applications or create new internal tools. We plan how the application interacts with your CRM, ERP, databases and APIs so AI becomes part of the workflow, not another disconnected interface.",
+      desc: "New AI applications, or AI features added to software you already run, connected to your CRM, ERP and databases.",
       href: "/ai-software-development-services",
     },
     {
       title: "Enterprise AI Workflow Automation",
-      desc: "Connect the steps that are still being handled through spreadsheets, inboxes and manual handovers. Automate information intake, classification, routing and updates, while keeping approvals in place for sensitive actions.",
+      desc: "Automate the repetitive steps between your apps. You decide what AI handles alone and what needs approval.",
       href: "/ai-workflow-automation",
     },
     {
       title: "RAG and LLM Development",
-      desc: "Make internal information easier to find. Retrieval-augmented generation (RAG) retrieves relevant material from approved sources before generating an answer, helping knowledge assistants reference company documents, policies and product information. We connect GPT, Claude, Gemini or open-source models to the systems you use.",
+      desc: "Give your team answers from your own documents and policies, using GPT, Claude, Gemini or open-source models.",
       href: "/rag-development-services",
     },
     {
       title: "Private LLM Deployment",
-      desc: "Evaluate running AI models in a controlled cloud environment or on your own infrastructure. We help scope model requirements, compute resources, access controls and integration with internal data.",
+      desc: "Run AI on your own servers or private cloud, for when sensitive data can’t leave your network.",
       href: "/private-llm-deployment",
     },
     {
       title: "Corporate AI Training and Workshops",
-      desc: "Hands-on sessions for leadership, business and technical teams, built around the tools you already use. People leave with AI workflows they can apply to their daily work.",
+      desc: "Hands-on sessions for leadership, business and technical teams, built around the tools you already use.",
       href: "/corporate-ai-training",
     },
   ],

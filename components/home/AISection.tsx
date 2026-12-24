@@ -45,11 +45,11 @@ export function AISection() {
               <Link
                 key={s.title}
                 href={s.href}
-                className="group relative flex w-[78vw] max-w-[320px] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-3xl border bg-white/90 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl sm:w-[300px] sm:max-w-none sm:p-7 lg:w-[calc((100%-2.5rem)/3)]"
+                className="group relative flex w-[78vw] max-w-[320px] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-3xl border bg-white/90 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl sm:w-[300px] sm:max-w-none lg:w-[calc((100%-2.5rem)/3)]"
                 style={{ borderColor: `${a.color}25` }}
               >
                 <div>
-                  <div className="mb-5 flex items-center justify-between">
+                  <div className="mb-4 flex items-center justify-between">
                     <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:scale-105" style={{ background: a.bg }}>
                       <Icon size={22} style={{ color: a.color }} />
                     </div>
@@ -60,7 +60,7 @@ export function AISection() {
                   <h3 className="mb-2 font-display text-lg font-bold leading-snug text-gray-900">{s.title}</h3>
                   <p className="text-sm leading-relaxed text-gray-500">{s.desc}</p>
                 </div>
-                <div className="mt-5">
+                <div className="mt-4">
                   <span className="inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: a.color }}>
                     Learn more <ArrowRight size={15} aria-hidden="true" />
                   </span>
