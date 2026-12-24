@@ -30,43 +30,36 @@ export const AIS_SERVICES = {
     {
       title: "Generative Engine Optimization (GEO)",
       desc: "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews, alongside your regular SEO.",
-      example: "Improve key pages so AI answers can cite them when buyers ask about your category.",
       href: "/geo",
     },
     {
       title: "Custom AI Agent Development",
       desc: "Build task-specific agents that interpret requests, retrieve information and perform approved actions. From lead qualification to service desk support, agents can work with your tools and escalate exceptions to the right person.",
-      example: "Qualify inbound leads and create CRM records for sales follow-up.",
       href: "/ai-agent-development-services",
     },
     {
       title: "AI Software Development",
       desc: "Add AI features to existing applications or create new internal tools. We plan how the application interacts with your CRM, ERP, databases and APIs so AI becomes part of the workflow, not another disconnected interface.",
-      example: "Reconcile records across systems and draft reports inside your finance tools.",
       href: "/ai-software-development-services",
     },
     {
       title: "Enterprise AI Workflow Automation",
       desc: "Connect the steps that are still being handled through spreadsheets, inboxes and manual handovers. Automate information intake, classification, routing and updates, while keeping approvals in place for sensitive actions.",
-      example: "Read invoices and purchase orders, flag mismatches and send them to the right reviewer.",
       href: "/ai-workflow-automation",
     },
     {
       title: "RAG and LLM Development",
       desc: "Make internal information easier to find. Retrieval-augmented generation (RAG) retrieves relevant material from approved sources before generating an answer, helping knowledge assistants reference company documents, policies and product information. We connect GPT, Claude, Gemini or open-source models to the systems you use.",
-      example: "Let staff ask questions across company policies, manuals and SOPs.",
       href: "/rag-development-services",
     },
     {
       title: "Private LLM Deployment",
       desc: "Evaluate running AI models in a controlled cloud environment or on your own infrastructure. We help scope model requirements, compute resources, access controls and integration with internal data.",
-      example: "Run an internal assistant where sensitive data has to stay on your own infrastructure.",
       href: "/private-llm-deployment",
     },
     {
       title: "Corporate AI Training and Workshops",
       desc: "Hands-on sessions for leadership, business and technical teams, built around the tools you already use. People leave with AI workflows they can apply to their daily work.",
-      example: "Run a workshop where each department practises AI on its own routine tasks.",
       href: "/corporate-ai-training",
     },
   ],

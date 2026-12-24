@@ -106,9 +106,6 @@ export function AISolutionsPage() {
                   </span>
                   <h3 className="font-display text-lg font-bold text-gray-900">{s.title}</h3>
                   <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{s.desc}</p>
-                  <p className="mt-3 border-t border-gray-100 pt-3 text-sm leading-relaxed text-gray-600">
-                    <span className="font-semibold text-gray-900">Example:</span> {s.example}
-                  </p>
                   <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#5C0F26]">
                     Learn more <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1.5" aria-hidden="true" />
                   </span>

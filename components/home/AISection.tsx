@@ -60,11 +60,8 @@ export function AISection() {
                   <h3 className="mb-2 font-display text-lg font-bold leading-snug text-gray-900">{s.title}</h3>
                   <p className="text-sm leading-relaxed text-gray-500">{s.desc}</p>
                 </div>
-                <div className="mt-4">
-                  <p className="border-t border-gray-100 pt-4 text-sm leading-relaxed text-gray-500">
-                    <span className="font-semibold text-gray-900">Example:</span> {s.example}
-                  </p>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: a.color }}>
+                <div className="mt-5">
+                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: a.color }}>
                     Learn more <ArrowRight size={15} aria-hidden="true" />
                   </span>
                 </div>
