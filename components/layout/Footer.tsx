@@ -3,14 +3,13 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone, Clock, Linkedin, Instagram, ShieldCheck } from "lucide-react";
 import { COMPANY } from "@/lib/constants";
+import { HOME_SERVICES } from "@/lib/homepage";
 import { Logo } from "@/components/ui/Logo";
 
+// The hub page first, then each of the seven services, in the same order as the home page.
 const AI_SERVICES = [
-  { label: "GEO (Generative Engine Optimization)", href: "/geo" },
-  { label: "Custom AI Agents", href: "/ai-solutions#agents" },
-  { label: "AI Automation & Workflows", href: "/ai-solutions#automation" },
-  { label: "AI Audits & Benchmarking", href: "/ai-solutions#audit" },
-  { label: "Enterprise AI Training", href: "/ai-solutions#training" },
+  { label: "AI Solutions", href: "/ai-solutions" },
+  ...HOME_SERVICES.items.map((s) => ({ label: s.title, href: s.href })),
 ];
 
 const IT_SERVICES = [
