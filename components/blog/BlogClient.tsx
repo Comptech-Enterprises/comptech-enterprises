@@ -74,13 +74,10 @@ export function BlogClient() {
     []
   );
 
+  // "All" lists every post, including the one in the hero.
   const posts = useMemo(
-    () =>
-      BLOG_POSTS.filter((p) =>
-        // "All" skips the hero post so it is not listed twice.
-        selectedCategory === "All" ? p.slug !== latest.slug : p.category === selectedCategory
-      ),
-    [selectedCategory, latest]
+    () => BLOG_POSTS.filter((p) => selectedCategory === "All" || p.category === selectedCategory),
+    [selectedCategory]
   );
 
   return (

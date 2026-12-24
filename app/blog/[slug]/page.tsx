@@ -134,6 +134,7 @@ export default async function BlogPostPage({ params }: Props) {
       "@type": "Person",
       name: post.author.name,
       jobTitle: post.author.role,
+      sameAs: [post.author.linkedin, post.author.searchProfile].filter(Boolean),
     },
     publisher: {
       "@type": "Organization",

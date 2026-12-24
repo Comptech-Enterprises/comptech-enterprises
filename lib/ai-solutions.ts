@@ -21,47 +21,46 @@ export const AIS_HERO = {
   trust: ["30+ years in enterprise IT", "200+ clients", "Solutions built around your workflows", "Implementation and ongoing support"],
 };
 
-/** 3. Core services. Each links to its own page (all six exist). */
+/** 3. Core services. Each links to its own page (the homepage and footer reuse this list). */
 export const AIS_SERVICES = {
   h2: "Our Enterprise AI Solutions",
   intro:
     "Choose a focused implementation or combine several capabilities into one solution. Each service is scoped to your business requirements, existing technology and data access.",
   items: [
     {
+      title: "Generative Engine Optimization (GEO)",
+      desc: "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews, alongside your regular SEO.",
+      href: "/geo",
+    },
+    {
       title: "Custom AI Agent Development",
-      desc: "Build task-specific agents that interpret requests, retrieve information and perform approved actions. From lead qualification to service desk support, agents can work with your tools and escalate exceptions to the right person.",
-      example: "Qualify inbound leads and create CRM records for sales follow-up.",
+      desc: "Agents that qualify leads, answer support tickets and update your systems, with a person approving where it matters.",
       href: "/ai-agent-development-services",
     },
     {
-      title: "Enterprise AI Workflow Automation",
-      desc: "Connect the steps that are still being handled through spreadsheets, inboxes and manual handovers. Automate information intake, classification, routing and updates, while keeping approvals in place for sensitive actions.",
-      example: "Read invoices and purchase orders, flag mismatches and send them to the right reviewer.",
-      href: "/ai-workflow-automation",
-    },
-    {
-      title: "AI Software Development and Integration",
-      desc: "Add AI features to existing applications or create new internal tools. We plan how the application interacts with your CRM, ERP, databases and APIs so AI becomes part of the workflow, not another disconnected interface.",
-      example: "Reconcile records across systems and draft reports inside your finance tools.",
+      title: "AI Software Development",
+      desc: "New AI applications, or AI features added to software you already run, connected to your CRM, ERP and databases.",
       href: "/ai-software-development-services",
     },
     {
-      title: "RAG Pipeline Development",
-      desc: "Make internal information easier to find. Retrieval-augmented generation (RAG) retrieves relevant material from approved sources before generating an answer, helping knowledge assistants reference company documents, policies and product information.",
-      example: "Let staff ask questions across company policies, manuals and SOPs.",
-      href: "/rag-development-services",
+      title: "Enterprise AI Workflow Automation",
+      desc: "Automate the repetitive steps between your apps. You decide what AI handles alone and what needs approval.",
+      href: "/ai-workflow-automation",
     },
     {
-      title: "LLM Integration and Orchestration",
-      desc: "Connect language models to applications, tools and data sources. Design model routing, task sequencing, output validation and fallback handling around your requirements, with running costs considered during architecture design.",
-      example: "Answer customer questions from approved product information and hand complex cases to your team.",
+      title: "RAG and LLM Development",
+      desc: "Give your team answers from your own documents and policies, using GPT, Claude, Gemini or open-source models.",
       href: "/rag-development-services",
     },
     {
       title: "Private LLM Deployment",
-      desc: "Evaluate running AI models in a controlled cloud environment or on your own infrastructure. We help scope model requirements, compute resources, access controls and integration with internal data.",
-      example: "Run an internal assistant where sensitive data has to stay on your own infrastructure.",
+      desc: "Run AI on your own servers or private cloud, for when sensitive data can’t leave your network.",
       href: "/private-llm-deployment",
+    },
+    {
+      title: "Corporate AI Training and Workshops",
+      desc: "Hands-on sessions for leadership, business and technical teams, built around the tools you already use.",
+      href: "/corporate-ai-training",
     },
   ],
 };
@@ -163,15 +162,6 @@ export const AIS_OUTCOMES = {
   caseHeading: "AI projects we have delivered",
   caseSlugs: ["anthem-ai-outreach-and-operations", "onward-workspaces-mis-app", "coreweave-data-centre-ai-alarm-system"],
   caseCta: { label: "View AI Case Studies", href: "/case-studies" },
-};
-
-/** 10. Related AI services */
-export const AIS_RELATED = {
-  h2: "Also from Comptech",
-  items: [
-    { label: "Corporate AI Training", href: "/corporate-ai-training" },
-    { label: "GEO Services", href: "/geo" },
-  ],
 };
 
 /** 11. FAQs */

@@ -7,6 +7,7 @@ import { Check, Share2 } from "lucide-react";
 import { BlogPost } from "@/lib/blog-data";
 import { BlogScrollTracker } from "@/components/blog/BlogScrollTracker";
 import { BlogToc } from "@/components/blog/BlogToc";
+import { AuthorAvatar, AuthorBio } from "@/components/blog/AuthorBio";
 import { BlogCtaForm } from "@/components/blog/BlogCtaForm";
 
 // Dates are stored as "Dec 19, 2026"; parse as UTC so server and browser agree.
@@ -47,18 +48,23 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
           </h1>
 
           <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-[#5f6368]">
-              <span className="relative h-8 w-8 overflow-hidden rounded-full bg-[#f1f3f4]">
-                <Image src={post.author.avatar} alt={`${post.author.name}, ${post.author.role}`} fill className="object-cover" />
-              </span>
-              <span className="font-medium text-[#121317]">By {post.author.name}</span>
-              <span aria-hidden>·</span>
-              <span>
-                {post.modifiedDate ? "Updated " : ""}
-                <time dateTime={isoDay(post.modifiedDate ?? post.publishDate)}>{longDate(post.modifiedDate ?? post.publishDate)}</time>
-              </span>
-              <span aria-hidden>·</span>
-              <span>{post.readTime}</span>
+            <div className="flex items-center gap-3 text-sm text-[#5f6368]">
+              <AuthorAvatar author={post.author} size={44} />
+              <div>
+                <p>
+                  <span className="font-medium text-[#121317]">Reviewed by {post.author.name}</span>
+                  <span className="block text-xs sm:inline sm:text-sm">
+                    <span className="hidden sm:inline">, </span>
+                    {post.author.role}
+                  </span>
+                </p>
+                <p className="mt-1 text-xs sm:text-sm">
+                  Last updated:{" "}
+                  <time dateTime={isoDay(post.modifiedDate ?? post.publishDate)}>{longDate(post.modifiedDate ?? post.publishDate)}</time>
+                  <span aria-hidden> · </span>
+                  {post.readTime}
+                </p>
+              </div>
             </div>
             <button
               onClick={handleShare}
@@ -114,20 +120,11 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
             </div>
           )}
 
-          {post.author.bio && (
-            <div className="mt-10 flex items-start gap-4 rounded-2xl border border-[rgba(33,34,38,0.08)] bg-[#f8f9fa] p-6">
-              <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full bg-[#e4e6e8]">
-                <Image src={post.author.avatar} alt={`${post.author.name}, ${post.author.role}`} fill className="object-cover" />
-              </span>
-              <div className="min-w-0">
-                <p className="text-sm font-semibold text-[#121317]">{post.author.name}</p>
-                <p className="text-xs text-[#5f6368]">{post.author.role}</p>
-                <p className="mt-2 text-sm leading-relaxed text-[#3c4043]">{post.author.bio}</p>
-              </div>
-            </div>
-          )}
           </div>
           <div className="mx-auto w-full max-w-[965px]">
+            <div className="mb-10">
+              <AuthorBio author={post.author} />
+            </div>
             <div className="xl:sticky xl:top-28">
               <BlogCtaForm key={post.slug} slug={post.slug} />
             </div>

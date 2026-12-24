@@ -19,8 +19,11 @@ export interface BlogPost {
   author: {
     name: string;
     role: string;
+    /** Empty string shows an initials placeholder. */
     avatar: string;
     bio: string;
+    linkedin?: string;
+    searchProfile?: string;
   };
   featured?: boolean;
   coverImage: string;
@@ -31,6 +34,17 @@ export interface BlogPost {
   tags: string[];
   faqs?: FAQItem[];
 }
+
+/** Every post is published under this author. */
+const AUTHOR: BlogPost["author"] = {
+  name: "Paawan Purdhani",
+  role: "Chief Technology Officer",
+  avatar: "/authors/paawan-purdhani.webp",
+  bio: "Paawan Purdhani is the Founder & CTO of Comptech Enterprises, where he builds custom AI agents, delivers corporate AI training, and helps businesses scale with SEO/GEO and software engineering. With over three years in AI engineering, he also shares practical breakdowns at @aiwithpaawan.",
+  linkedin: "https://www.linkedin.com/in/paawan-purdhani/",
+  searchProfile:
+    "https://profile.google.com/@ai_with_paawan?source=srp&token=bWlkOiAvZy8xMV8yNzlqeHJi&pane_nb_mode=2&hl=en-IN",
+};
 
 export const BLOG_CATEGORIES = [
   "All",
@@ -118,12 +132,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "For most people, yes. GPT-6.3 Astra costs the same, adds audio and video understanding and persistent mode, and gives Plus, Pro and Business users three times the usage. Hold off only if your app relies on Ultrafast mode or on behaviour you’ve carefully tested on GPT-6.2 Astra.",
       },
     ],
-    author: {
-      name: "Comptech Enterprises",
-      role: "Editorial Team",
-      avatar: "/images/logo.webp",
-      bio: "Writes about enterprise AI, automation and IT infrastructure at Comptech Enterprises.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead">
   <strong>GPT-6.3 Astra, which many people call ChatGPT Astra 6.3, is OpenAI&rsquo;s flagship model for hard work such as coding, design and analysis. OpenAI released it on 11 December 2026. It understands audio and video directly, and a new persistent mode lets it work on a single task for hours. You&rsquo;ll need a paid plan, because it isn&rsquo;t on Free or Go.</strong>
@@ -702,12 +711,7 @@ print(response.output_text)</code></pre>
         a: "A custom AI agent usually doesn't need training on your data. Most use retrieval-augmented generation (RAG), looking up your documents and data at the moment they answer. Information stays current and there's no model to retrain. Fine-tuning is only worth it for very specialised language or formats.",
       },
     ],
-    author: {
-      name: "Paawan Purdhani",
-      role: "Comptech Enterprises",
-      avatar: "/images/logo.webp",
-      bio: "Writes about enterprise AI, automation and IT infrastructure at Comptech Enterprises.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead">
   <strong>Custom AI agents for business are AI systems built around one company&rsquo;s data, tools and rules.</strong> They read information, decide the next step within set limits and finish multi-step tasks, like updating a CRM or raising an invoice, with human sign-off.
@@ -1014,12 +1018,7 @@ print(response.output_text)</code></pre>
         a: "Google didn't say what it targeted and announced no new policies. Its existing spam policies apply however content is made, so pages mass-produced to manipulate rankings, with or without AI, remain at risk. Recovery after a spam update can take months.",
       },
     ],
-    author: {
-      name: "Rohit Sharma",
-      role: "Head of Growth & GEO Strategy",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-      bio: "Specialist in AI entity knowledge graph optimization and LLM citation mechanics.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead">
   <strong>If you&rsquo;ve searched for &ldquo;Google&rsquo;s December 2026 AI search update&rdquo;, you may have noticed something odd. Google never released a single update with that name.</strong>
@@ -1376,12 +1375,7 @@ print(response.output_text)</code></pre>
         a: "No. Businesses don’t receive individual prompts or conversations from ChatGPT, including chats with their own Business Agent. Business Hub insights are aggregated and only appear once there’s enough activity to meet OpenAI’s reporting thresholds. Discovery topics group common themes from answers that mentioned you, rather than showing what any one person asked.",
       },
     ],
-    author: {
-      name: "Rohit Sharma",
-      role: "Head of Growth & GEO Strategy",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-      bio: "Specialist in AI entity knowledge graph optimization and LLM citation mechanics.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead">
   <strong>A ChatGPT business profile is your company&rsquo;s official listing inside ChatGPT. You claim it at chatgpt.com/business-hub, prove you own the business, then pass a Persona identity check. Once OpenAI approves you, your listing gets a blue check, and you can edit your details and see how people find you.</strong>
@@ -1803,12 +1797,7 @@ print(response.output_text)</code></pre>
         a: "Yes. Comptech integrates RAG with common enterprise platforms including SharePoint, Confluence, Google Workspace, Salesforce, internal databases, and custom knowledge bases. The integration is designed to work with your current tech stack, not replace it. Comptech’s ISO 9001:2015 certified process ensures structured, documented implementations.",
       },
     ],
-    author: {
-      name: "Mohit Negi",
-      role: "Lead AI Architect & Founder",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-      bio: "Pioneering enterprise IT infrastructure and AI agent architectures at Comptech Enterprises for over 15 years.",
-    },
+    author: AUTHOR,
     content: `
 <h2 id="what-is-rag">What Is RAG (Retrieval-Augmented Generation)?</h2>
 <p class="lead">
@@ -2012,12 +2001,7 @@ print(response.output_text)</code></pre>
         a: "Comptech’s GEO audit tests your brand across all major AI platforms, identifies authority gaps, evaluates your content structure for AI readability, reviews your FAQ and schema implementation, and benchmarks you against competitors in AI responses. The audit delivers a prioritized action plan grounded in empirical GEO practices shown to raise generative engine visibility by up to 40% (Source: Aggarwal et al., 2024).",
       },
     ],
-    author: {
-      name: "Rohit Sharma",
-      role: "Head of Growth & GEO Strategy",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-      bio: "Specialist in AI entity knowledge graph optimization and LLM citation mechanics.",
-    },
+    author: AUTHOR,
     content: `
 <h2 id="what-is-geo">What Is GEO (Generative Engine Optimization)?</h2>
 <p class="lead">
@@ -2222,12 +2206,7 @@ print(response.output_text)</code></pre>
         a: "A basic AI agent can be deployed in 2-4 weeks. Complex multi-agent systems with multiple integrations typically take 6-12 weeks. Comptech’s process includes an AI audit, development, testing, and team training.",
       },
     ],
-    author: {
-      name: "Mohit Negi",
-      role: "Lead AI Architect & Founder",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-      bio: "Pioneering enterprise IT infrastructure and AI agent architectures at Comptech Enterprises for over 15 years.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead">
   An AI agent is a software program that can perceive its environment, make decisions, and take actions to achieve specific goals, without needing step-by-step human instructions for every task. Unlike traditional software that follows rigid rules, AI agents use large language models (LLMs), machine learning, and natural language processing to understand context, reason through problems, and act independently.
@@ -2371,12 +2350,7 @@ print(response.output_text)</code></pre>
     coverAlt:
       "Abstract purple, blue and orange gradient waves illustrating Nano Banana Pro multimodal AI in Google Antigravity",
     tags: ["Nano Banana Pro", "Google Antigravity", "Multimodal AI", "Agentic IDE"],
-    author: {
-      name: "Mohit Negi",
-      role: "Lead AI Architect & Founder",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-      bio: "Pioneering enterprise IT infrastructure and AI agent architectures at Comptech Enterprises for over 15 years.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead text-xl text-gray-600 leading-relaxed mb-6">
   Today we are detailing the integration of <strong>Nano Banana Pro</strong> within the Google Antigravity ecosystem. By pairing ultra-fast visual token comprehension with stateful agentic execution, businesses can now direct AI agents through real-time visual UI feedback and automated interface verification.
@@ -2438,12 +2412,7 @@ print(response.output_text)</code></pre>
     coverAlt:
       "Earth at night from space with glowing city lights, representing global AI search visibility",
     tags: ["GEO", "AI Search", "ChatGPT Citation", "SEO vs GEO"],
-    author: {
-      name: "Rohit Sharma",
-      role: "Head of Growth & GEO Strategy",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-      bio: "Specialist in AI entity knowledge graph optimization and LLM citation mechanics.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead text-xl text-gray-600 leading-relaxed mb-6">
   Over 40% of web searches are now performed directly within conversational AI interfaces like ChatGPT, Google Gemini, and Perplexity AI. If your business isn't structured as an authoritative entity in AI knowledge bases, you risk becoming completely invisible to modern buyers.
@@ -2514,12 +2483,7 @@ print(response.output_text)</code></pre>
     coverAlt:
       "Two developers reviewing code on a laptop and monitor while building AI sales and support agents",
     tags: ["AI Agents", "Sales Automation", "Human-in-the-loop", "Workflow Safeguards"],
-    author: {
-      name: "Mohit Negi",
-      role: "Lead AI Architect & Founder",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-      bio: "Pioneering enterprise IT infrastructure and AI agent architectures at Comptech Enterprises for over 15 years.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead text-xl text-gray-600 leading-relaxed mb-6">
   Deploying AI agents in customer-facing roles requires more than simple prompt instructions. To prevent hallucinations and brand risks, enterprise agents require stateful execution workflows and deterministic Human-in-the-Loop (HITL) approval boundaries.
@@ -2566,12 +2530,7 @@ print(response.output_text)</code></pre>
     coverAlt:
       "Data center server racks with colorful network cables and green status lights for enterprise hybrid IT",
     tags: ["IT Infrastructure", "Dell Servers", "Cybersecurity", "AMC"],
-    author: {
-      name: "Pankaj Sharma",
-      role: "Senior IT Infrastructure Lead",
-      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
-      bio: "Certified Dell & Cisco network engineer managing 200+ corporate server deployments across India.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead text-xl text-gray-600 leading-relaxed mb-6">
   Maintaining 99.99% uptime for enterprise networks across corporate offices, factories, and remote teams requires combining robust hardware redundancy with automated monitoring.
@@ -2602,12 +2561,7 @@ print(response.output_text)</code></pre>
     coverAlt:
       "Colleagues working on laptops around a wooden table at a hands-on corporate AI workshop",
     tags: ["AI Workshops", "Corporate Training", "Productivity", "Custom Workflows"],
-    author: {
-      name: "Rohit Sharma",
-      role: "Head of Growth & GEO Strategy",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-      bio: "Specialist in AI entity knowledge graph optimization and LLM citation mechanics.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead text-xl text-gray-600 leading-relaxed mb-6">
   Most corporate AI training consists of generic prompt engineering slides. True productivity transformation happens when teams build tailored workflows using their company's exact documents.
@@ -2634,12 +2588,7 @@ print(response.output_text)</code></pre>
     coverAlt:
       "Green code characters streaming down a black screen, representing a custom RAG pipeline",
     tags: ["RAG", "Vector Search", "Privacy", "Milvus", "AI"],
-    author: {
-      name: "Mohit Negi",
-      role: "Lead AI Architect & Founder",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-      bio: "Pioneering enterprise IT infrastructure and AI agent architectures at Comptech Enterprises for over 15 years.",
-    },
+    author: AUTHOR,
     content: `
 <p class="lead text-xl text-gray-600 leading-relaxed mb-6">
   Data privacy is the single biggest barrier to enterprise AI adoption. By pairing hybrid vector search with locally hosted models on secure on-premise hardware, enterprises achieve high accuracy without leaking proprietary IP.
