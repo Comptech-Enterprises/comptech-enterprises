@@ -8,21 +8,21 @@ import { AIS_FAQS, AI_SOLUTIONS_META } from "@/lib/ai-solutions";
 import { absoluteUrl, pageAlternates, serviceJsonLd, SERVICE_COUNTRIES, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: AI_SOLUTIONS_META.title,
+  title: { absolute: AI_SOLUTIONS_META.title },
   description: AI_SOLUTIONS_META.description,
   alternates: pageAlternates(AI_SOLUTIONS_META.url),
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: "Comptech Enterprises",
-    title: `${AI_SOLUTIONS_META.title} | Comptech Enterprises`,
+    title: AI_SOLUTIONS_META.title,
     description: AI_SOLUTIONS_META.description,
     url: absoluteUrl(AI_SOLUTIONS_META.url),
     images: [{ url: "/images/og-home.png", width: 1200, height: 630, alt: "Comptech Enterprises: enterprise AI solutions" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${AI_SOLUTIONS_META.title} | Comptech Enterprises`,
+    title: AI_SOLUTIONS_META.title,
     description: AI_SOLUTIONS_META.description,
     images: ["/images/og-home.png"],
   },

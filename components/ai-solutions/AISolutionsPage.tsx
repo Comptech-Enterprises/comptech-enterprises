@@ -13,7 +13,6 @@ import {
   AIS_HERO,
   AIS_OUTCOMES,
   AIS_PROCESS,
-  AIS_RELATED,
   AIS_SECURITY,
   AIS_SERVICES,
 } from "@/lib/ai-solutions";
@@ -262,24 +261,6 @@ export function AISolutionsPage() {
             <Link href={AIS_OUTCOMES.caseCta.href} className="inline-flex items-center gap-2 text-sm font-semibold text-[#5C0F26] hover:underline">
               {AIS_OUTCOMES.caseCta.label} <ArrowRight size={15} aria-hidden="true" />
             </Link>
-          </RevealWrapper>
-        </div>
-      </section>
-
-      {/* 10. Related services */}
-      <section className="py-8" aria-labelledby="related-title">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <RevealWrapper className="flex flex-col gap-5 rounded-3xl border border-[#5C0F26]/10 bg-[#FDF8F9] p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
-            <h2 id="related-title" className="font-display text-xl font-extrabold text-gray-900 sm:text-2xl">
-              {AIS_RELATED.h2}
-            </h2>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              {AIS_RELATED.items.map((r) => (
-                <Link key={r.href} href={r.href} className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-200 bg-white px-6 py-3 text-sm font-semibold text-gray-700 hover:border-gray-300">
-                  {r.label} <ArrowRight size={15} aria-hidden="true" />
-                </Link>
-              ))}
-            </div>
           </RevealWrapper>
         </div>
       </section>
