@@ -16,7 +16,7 @@ const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/geo": "2026-12-28",
   "/ai-agents": "2026-12-04",
   "/social-media-ai-agent": "2026-12-04",
-  "/blog": "2026-11-18",
+  "/blog": "2026-12-28",
   "/services": "2026-11-18",
   "/case-studies": "2026-12-04",
   "/partners": "2026-11-18",

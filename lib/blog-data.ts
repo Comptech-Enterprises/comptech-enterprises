@@ -33,6 +33,16 @@ export interface BlogPost {
   coverAlt?: string;
   tags: string[];
   faqs?: FAQItem[];
+  /** YouTube videos embedded in the content; used for VideoObject structured data. */
+  videos?: {
+    youtubeId: string;
+    name: string;
+    description: string;
+    /** ISO 8601 timestamp of the YouTube upload. */
+    uploadDate: string;
+    /** ISO 8601 duration, e.g. "PT53S". */
+    duration: string;
+  }[];
 }
 
 /** Every post is published under this author. */
@@ -57,6 +67,235 @@ export const BLOG_CATEGORIES = [
 ] as const;
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "what-are-enterprise-ai-solutions",
+    shortTitle: "What Are Enterprise AI Solutions?",
+    title: "What Are Enterprise AI Solutions? Types, Examples and How to Start (2027)",
+    metaTitle: "What Are Enterprise AI Solutions? 6 Types, Real Examples",
+    excerpt:
+      "Enterprise AI solutions explained: the 6 types, real examples from Indian businesses, where AI should run, India’s DPDP rules and how to start.",
+    metaDescription:
+      "Enterprise AI solutions explained: the 6 types, real examples from Indian businesses, where AI should run, India’s DPDP rules and how to start.",
+    category: "AI Education",
+    publishDate: "Dec 28, 2026",
+    readTime: "11 min read",
+    coverImage: "/blog/what-are-enterprise-ai-solutions-cover.webp",
+    coverWidth: 1733,
+    coverHeight: 907,
+    coverAlt: "What Are Enterprise AI Solutions? Types, Examples and How to Start, beside an AI chip linked to business icons above office buildings",
+    tags: ["Enterprise AI Solutions", "Types of Enterprise AI", "Enterprise AI Examples", "Enterprise AI vs Consumer AI", "Enterprise AI in India", "DPDP Act"],
+    videos: [
+      {
+        youtubeId: "4Dy-quLWTtE",
+        name: "What are Enterprise AI solutions? Learn in Simple Terms and Automate your Company Work",
+        description: "A short explainer on what enterprise AI solutions are and how they automate company work.",
+        uploadDate: "2026-12-27T06:27:20-08:00",
+        duration: "PT53S",
+      },
+      {
+        youtubeId: "txGCEleSxxE",
+        name: "Enterprise AI Sales Agent: Automated Follow-Ups on Email, WhatsApp & LinkedIn",
+        description: "A short video on an enterprise AI sales agent that automates follow-ups on email, WhatsApp and LinkedIn.",
+        uploadDate: "2026-12-27T10:07:32-08:00",
+        duration: "PT43S",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is ChatGPT an enterprise AI solution?",
+        a: "A personal ChatGPT account is a consumer AI tool. It becomes part of an enterprise AI solution when it’s connected to your company’s data, follows your access rules and logs what it does. OpenAI sells business plans too, but a plan alone isn’t a solution until it runs inside a real process.",
+      },
+      {
+        q: "What is the difference between enterprise AI and generative AI?",
+        a: "Generative AI is a type of technology: models that write text, code or images. Enterprise AI describes how AI is used: inside a company’s systems, with its data and controls. Many enterprise AI solutions use generative AI, but some use other methods, such as forecasting or anomaly detection.",
+      },
+      {
+        q: "Do mid-size companies need enterprise AI solutions?",
+        a: "Yes, if a process costs real hours or money. Enterprise AI isn’t only for large firms. Anthem, a 30-person agency, runs all its outbound outreach with an AI agent. The test is simple: is there one repetitive process where faster, more accurate work would pay for the project?",
+      },
+      {
+        q: "How long does it take to implement an enterprise AI solution?",
+        a: "It depends on the process and the systems involved. A focused pilot on one process usually takes weeks, not months. Onward Workspaces’ MIS app went from start to finished build in about three months, from June to August 2026. Wider rollouts take longer because they need integration and training.",
+      },
+      {
+        q: "How much do enterprise AI solutions cost?",
+        a: "Cost depends on four things: how many systems the AI connects to, where it runs, how heavily it’s used and how much training your team needs. A cloud API pilot is cheapest to start. On-premise setups add hardware. Ask for a quote for one specific process, not for “AI” in general.",
+      },
+      {
+        q: "Is enterprise AI safe for sensitive data?",
+        a: "It can be, if it’s designed for it. Use access controls, audit logs and a deployment option that matches the data. Data that must stay in-house can run on private or on-premise models, as HL Mando SoftTech’s does. In India, also plan for the DPDP Act’s security and breach rules.",
+      },
+      {
+        q: "Can enterprise AI work with our existing CRM or ERP?",
+        a: "Usually, yes. Most enterprise AI solutions connect through the APIs that your CRM, ERP or messaging tools already offer. Onward Workspaces’ ad leads flow straight into Zoho CRM, and Anthem’s project tracker sends WhatsApp reminders. If a system has no API, a custom connector or data exports can often fill the gap.",
+      },
+      {
+        q: "What is the first step to adopting enterprise AI?",
+        a: "Pick one process that costs your team real hours, and write down how it works today. Then check what data it needs and where that data is allowed to go. A free AI audit with Comptech covers both, and ends with a plan for a pilot on your real data.",
+      },
+    ],
+    author: AUTHOR,
+    content: `
+<p class="lead">
+  <strong>Enterprise AI solutions are AI systems built into how a company actually works.</strong> They connect to its own data and software, follow its access rules, and keep a record of what they do. Think of an agent that answers customers from your product data, or a system that flags problems before your team spots them.
+</p>
+<p>
+  That’s very different from an employee pasting text into a chatbot, which most companies already do. <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener noreferrer">McKinsey’s 2026 State of AI survey</a> found that nearly 9 in 10 organisations use AI regularly in at least one function. Yet only 37% say AI has had any effect on their EBIT. This guide explains that gap: the 6 types of enterprise AI solutions, real results from client projects, where AI should run, India’s data rules and how to start.
+</p>
+
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+  <li>Enterprise AI solutions work inside your systems, with your data and your access rules. A chatbot in a browser tab doesn’t.</li>
+  <li>There are 6 common types: AI agents, workflow automation, knowledge assistants, custom AI software, monitoring and alerts, and AI training.</li>
+  <li>Start with one process that costs real hours, and pilot it on real data before you scale.</li>
+  <li>Decide early where the AI runs: a cloud API, a private cloud or your own servers.</li>
+  <li>In India, plan for the DPDP Act. Most of its obligations apply from May 2027.</li>
+</ul>
+
+<h2 id="what-are-enterprise-ai-solutions">What are enterprise AI solutions?</h2>
+<p>An enterprise AI solution is software that uses AI to do one specific business job, such as replying to leads, checking stock or flagging incidents, while connected to the company’s own systems. Four things make it “enterprise”:</p>
+<ol>
+  <li><strong>It works with your data.</strong> It reads from your CRM, ERP, documents or tickets, not just what someone types into a chat box.</li>
+  <li><strong>It follows your permissions.</strong> A sales rep sees sales data, and the finance team sees finance data.</li>
+  <li><strong>It’s accountable.</strong> Answers show their sources, every action is logged, and a person approves the risky steps.</li>
+  <li><strong>It runs where your data is allowed to go.</strong> That can be a cloud service, a private cloud or your own servers.</li>
+</ol>
+<p>Company size doesn’t decide whether AI is “enterprise”. How it’s set up does. Compare two businesses:</p>
+<ul>
+  <li><strong>A typical 150-person manufacturer</strong> where staff use their own ChatGPT accounts. Everyone pastes company data into personal chats, nobody controls what leaves the business, and there’s no record of what the AI did. That’s 150 people using consumer AI tools, not an enterprise AI solution.</li>
+  <li><strong>Anthem, a 30-person event agency.</strong> Its <a href="/case-studies/anthem-ai-outreach-and-operations">AI outreach agent</a> finds, researches and contacts prospects as part of the agency’s own sales process, and has won it 25 new client deals. That’s an enterprise AI solution, in a company a fifth of the size.</li>
+</ul>
+<p>So the question isn’t “Are we big enough for enterprise AI?” It’s “Is the AI connected to our data and working under our rules?”</p>
+<div style="position:relative;width:100%;max-width:320px;aspect-ratio:9/16;margin:2rem auto;border-radius:20px;overflow:hidden;background:#121317">
+  <iframe src="https://www.youtube-nocookie.com/embed/4Dy-quLWTtE" title="What are Enterprise AI solutions? Learn in Simple Terms and Automate your Company Work" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+</div>
+
+<h3 id="enterprise-ai-vs-consumer-ai">Enterprise AI vs consumer AI tools</h3>
+<div style="overflow-x:auto">
+<table style="min-width:560px">
+  <thead>
+    <tr><th>Feature</th><th>Consumer AI tool (a personal ChatGPT account)</th><th>Enterprise AI solution</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Who uses it</strong></td><td>One person, for their own tasks</td><td>Teams or customers, as part of a process</td></tr>
+    <tr><td><strong>Data</strong></td><td>Whatever the user pastes in</td><td>Connected to your systems, with access rules</td></tr>
+    <tr><td><strong>Control</strong></td><td>The vendor’s default settings</td><td>Your settings: who sees what, and where data stays</td></tr>
+    <tr><td><strong>Accountability</strong></td><td>No record of what was done</td><td>Logs, sources and human approval steps</td></tr>
+    <tr><td><strong>Result</strong></td><td>Saves one person a few minutes</td><td>Changes how a whole process runs</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="types-of-enterprise-ai-solutions">The 6 types of enterprise AI solutions</h2>
+<p>Most enterprise AI solutions fall into six types, and many projects combine two or three.</p>
+<h3 id="ai-agents">1. AI agents</h3>
+<p>AI agents take a task from start to finish. They read information, decide what to do and act in your tools. <a href="/case-studies/anthem-ai-outreach-and-operations">Anthem</a>, a 30-person event marketing agency, was too busy delivering events to chase new clients. Comptech built an AI agent that finds prospects, researches them and contacts them. The agency now spends no manual time on outreach, and the pipeline has won 25 new client deals.</p>
+<h3 id="workflow-automation">2. Workflow automation</h3>
+<p>Workflow automation connects the steps between your apps and handles the routine parts, while people approve the exceptions. At <a href="/case-studies/onward-workspaces-mis-app">Onward Workspaces</a>, a coworking chain, leads from Meta ads now flow straight into Zoho CRM. Weekly and monthly reports email themselves to leadership, so nobody compiles them by hand.</p>
+<h3 id="knowledge-assistants">3. Knowledge assistants</h3>
+<p>Knowledge assistants answer questions from your own documents and data, and show the source for every answer. They use a method called retrieval-augmented generation (RAG). A typical example is an HR assistant that answers leave-policy questions and links the exact clause it used.</p>
+<h3 id="custom-ai-software">4. Custom AI software</h3>
+<p>Custom AI software means new applications, or AI features added to software you already run. Apollo Interfabs, a fabric business, tracked stock across six warehouses with pen and paper. Comptech built an <a href="/case-studies/apollo-interfabs-inventory-portal">inventory portal</a> with role-based access and live stock levels. Stock losses fell to zero, and stock checks now take 100 fewer hours a month.</p>
+<h3 id="monitoring-and-alerts">5. Monitoring and alerts</h3>
+<p>Monitoring systems watch data around the clock and flag what needs attention, ranked by priority. CoreWeave, a US cloud GPU provider, relied on manual monitoring in its data centres. Comptech built an <a href="/case-studies/coreweave-data-centre-ai-alarm-system">AI alarm system</a> that detects, alerts on and prioritises incidents. Time-to-action fell by 70%, and the system has flagged more than 50 incidents.</p>
+<h3 id="ai-training-and-enablement">6. AI training and enablement</h3>
+<p>Training isn’t software, but it’s often what makes the rest work. Summit Hotels &amp; Resorts had staff who had never used AI tools. After <a href="/case-studies/summit-hotels-ai-training">hands-on training</a> built around hotel tasks, 30 staff raised their productivity by 28%. They now save 100 hours a month on work tracking.</p>
+
+<h2 id="enterprise-ai-solutions-examples">Enterprise AI solutions examples: results from real projects</h2>
+<p>Comptech is an <a href="/">AI development company</a> that builds <a href="/ai-solutions">enterprise AI solutions</a> for mid-size and large businesses in India and abroad. These are six projects we’ve delivered, with the results each client reported.</p>
+<div style="overflow-x:auto">
+<table style="min-width:760px">
+  <thead>
+    <tr><th>Client</th><th>Industry</th><th>Problem</th><th>Solution</th><th>Result</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>HL Mando SoftTech</strong></td><td>IT services, India</td><td>Couldn’t send sensitive data to outside AI tools</td><td>Small AI models on its own servers, plus training for 50 people</td><td>200 hours saved a week, 30% higher productivity</td></tr>
+    <tr><td><strong>Anthem</strong></td><td>Event marketing, India</td><td>No time for outbound sales</td><td>AI outreach agent</td><td>25 new client deals, no manual outreach</td></tr>
+    <tr><td><strong>CoreWeave</strong></td><td>Cloud infrastructure, US</td><td>Slow, manual incident monitoring</td><td>AI alarm system</td><td>70% faster time-to-action, 50+ incidents flagged</td></tr>
+    <tr><td><strong>Onward Workspaces</strong></td><td>Coworking, India</td><td>Centres run on paper and spreadsheets</td><td>MIS app with automatic reports and an issues tab</td><td>Reporting time cut to zero, issues fixed within 2 hours</td></tr>
+    <tr><td><strong>Apollo Interfabs</strong></td><td>Textiles, India</td><td>Fabric stock tracked on paper across 6 warehouses</td><td>Inventory portal</td><td>Zero stock losses, 100 hours a month saved</td></tr>
+    <tr><td><strong>Summit Hotels &amp; Resorts</strong></td><td>Hospitality, India</td><td>Staff didn’t know how to use AI</td><td>Hands-on AI training and a booking sales agent</td><td>28% higher productivity, 100 hours a month saved</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Notice the pattern. Every project started with one process that was costing hours, not with a tool. You can read <a href="/case-studies">all 12 Comptech case studies</a> for the full details.</p>
+
+<h2 id="where-enterprise-ai-runs">Where enterprise AI runs: cloud, private cloud or on-premise</h2>
+<p>Enterprise AI solutions run in one of three places, and the right one depends on how sensitive your data is.</p>
+<div style="overflow-x:auto">
+<table style="min-width:760px">
+  <thead>
+    <tr><th>Option</th><th>How it works</th><th>Best for</th><th>Trade-off</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Cloud API</strong></td><td>Your system calls a model such as GPT, Claude or Gemini over the internet</td><td>Fast pilots and non-sensitive data</td><td>Data leaves your network, and usage costs grow with volume</td></tr>
+    <tr><td><strong>Private cloud</strong></td><td>Models run in a dedicated environment in your own cloud account</td><td>Most companies handling customer data</td><td>More setup than a plain API</td></tr>
+    <tr><td><strong>On-premise</strong></td><td>Models run on your own servers</td><td>Data that must never leave the building</td><td>Hardware cost and in-house upkeep</td></tr>
+  </tbody>
+</table>
+</div>
+<p>HL Mando SoftTech chose on-premise. It couldn’t send client data to outside AI providers, so its staff kept doing everything by hand. Comptech deployed small AI models on the company’s own systems and trained 50 people to use them. The team now saves 200 hours a week, and none of that data leaves the company.</p>
+
+<h2 id="enterprise-grade-checklist">What makes an AI solution enterprise-grade: a checklist</h2>
+<p>An enterprise-grade AI solution should pass seven checks before it touches real work:</p>
+<ol>
+  <li><strong>Access control:</strong> it only shows people what their role allows.</li>
+  <li><strong>Sources:</strong> answers point to the document or record they came from.</li>
+  <li><strong>Human approval:</strong> a person signs off on anything risky, such as emailing a client or changing a price.</li>
+  <li><strong>Audit logs:</strong> every action is recorded.</li>
+  <li><strong>Integration:</strong> it works inside your CRM, ERP or WhatsApp, not in a separate tab.</li>
+  <li><strong>Data location:</strong> you know where data is stored and processed.</li>
+  <li><strong>Monitoring:</strong> someone checks quality and cost every month after launch.</li>
+</ol>
+<p>In India, these checks overlap with the Digital Personal Data Protection Act. The <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2190655" target="_blank" rel="noopener noreferrer">DPDP Rules, 2025</a> give businesses an 18-month phase-in, so most obligations apply from May 2027. Failing to keep reasonable security safeguards can lead to a penalty of up to ₹250 crore.</p>
+
+<h2 id="how-to-start-with-enterprise-ai">How to start with enterprise AI: 5 steps</h2>
+<p>The fastest way to start with enterprise AI is to pick one process and prove it works on real data.</p>
+<ol>
+  <li><strong>Pick one process that costs real hours.</strong> Weekly reports, lead follow-ups and stock checks are common starting points. Count the hours it takes today.</li>
+  <li><strong>Check the data.</strong> Find out where it lives, who can see it and whether it can leave your network.</li>
+  <li><strong>Pilot on real data with real users.</strong> Demo data hides the messy cases that break things later.</li>
+  <li><strong>Roll out and train the team.</strong> A tool that people don’t understand doesn’t get used.</li>
+  <li><strong>Measure and improve.</strong> Track hours saved, error rates and cost per task every month.</li>
+</ol>
+<p>This is how Comptech runs every project: a free AI audit, a plan and quote, a pilot on real data, rollout with training, then ongoing support.</p>
+<div style="position:relative;width:100%;max-width:320px;aspect-ratio:9/16;margin:2rem auto;border-radius:20px;overflow:hidden;background:#121317">
+  <iframe src="https://www.youtube-nocookie.com/embed/txGCEleSxxE" title="Enterprise AI Sales Agent: Automated Follow-Ups on Email, WhatsApp &amp; LinkedIn" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+</div>
+
+<h2 id="common-mistakes">Common mistakes with enterprise AI</h2>
+<p>Most enterprise AI projects that stall make one of these five mistakes:</p>
+<ul>
+  <li><strong>Starting with a tool, not a problem.</strong> “We need AI” isn’t a project. “Our reports take 10 hours a week” is.</li>
+  <li><strong>Piloting on clean demo data.</strong> Real data is messy, and the pilot should prove the AI can handle it.</li>
+  <li><strong>Skipping training.</strong> Summit Hotels and HL Mando SoftTech both got their gains after their teams learnt the tools.</li>
+  <li><strong>No owner after launch.</strong> Someone has to check quality and cost each month.</li>
+  <li><strong>Deciding where data goes too late.</strong> Settle cloud vs on-premise in week one, not at the security review.</li>
+</ul>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Is ChatGPT an enterprise AI solution?</h3>
+<p>A personal ChatGPT account is a consumer AI tool. It becomes part of an enterprise AI solution when it’s connected to your company’s data, follows your access rules and logs what it does. OpenAI sells business plans too, but a plan alone isn’t a solution until it runs inside a real process.</p>
+<h3>What is the difference between enterprise AI and generative AI?</h3>
+<p>Generative AI is a type of technology: models that write text, code or images. Enterprise AI describes how AI is used: inside a company’s systems, with its data and controls. Many enterprise AI solutions use generative AI, but some use other methods, such as forecasting or anomaly detection.</p>
+<h3>Do mid-size companies need enterprise AI solutions?</h3>
+<p>Yes, if a process costs real hours or money. Enterprise AI isn’t only for large firms. Anthem, a 30-person agency, runs all its outbound outreach with an AI agent. The test is simple: is there one repetitive process where faster, more accurate work would pay for the project?</p>
+<h3>How long does it take to implement an enterprise AI solution?</h3>
+<p>It depends on the process and the systems involved. A focused pilot on one process usually takes weeks, not months. Onward Workspaces’ MIS app went from start to finished build in about three months, from June to August 2026. Wider rollouts take longer because they need integration and training.</p>
+<h3>How much do enterprise AI solutions cost?</h3>
+<p>Cost depends on four things: how many systems the AI connects to, where it runs, how heavily it’s used and how much training your team needs. A cloud API pilot is cheapest to start. On-premise setups add hardware. Ask for a quote for one specific process, not for “AI” in general.</p>
+<h3>Is enterprise AI safe for sensitive data?</h3>
+<p>It can be, if it’s designed for it. Use access controls, audit logs and a deployment option that matches the data. Data that must stay in-house can run on private or on-premise models, as HL Mando SoftTech’s does. In India, also plan for the DPDP Act’s security and breach rules.</p>
+<h3>Can enterprise AI work with our existing CRM or ERP?</h3>
+<p>Usually, yes. Most enterprise AI solutions connect through the APIs that your CRM, ERP or messaging tools already offer. Onward Workspaces’ ad leads flow straight into Zoho CRM, and Anthem’s project tracker sends WhatsApp reminders. If a system has no API, a custom connector or data exports can often fill the gap.</p>
+<h3>What is the first step to adopting enterprise AI?</h3>
+<p>Pick one process that costs your team real hours, and write down how it works today. Then check what data it needs and where that data is allowed to go. A free AI audit with Comptech covers both, and ends with a plan for a pilot on your real data.</p>
+
+<h2 id="start-with-one-process">Start with one process</h2>
+<p>Enterprise AI solutions aren’t a platform you buy once. They’re specific systems that take over specific work: outreach, reporting, stock checks, incident alerts. The companies seeing results pick one process, prove it on real data, then expand.</p>
+<p>If you already have a process in mind, see how Comptech builds <a href="/ai-solutions">enterprise AI solutions</a>, or <a href="/contact">book a free AI audit</a>.</p>
+`,
+  },
   {
     slug: "chatgpt-astra-6-3-guide",
     shortTitle: "ChatGPT Astra 6.3 Guide",

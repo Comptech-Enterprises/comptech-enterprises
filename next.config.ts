@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
   // Static files in /public are not content-hashed, so give them a 30-day cache (not "immutable").
   async headers() {
     // Security headers on every page. The CSP allows only the origins the site really uses: Google Analytics,
-    // Microsoft Clarity and the Google Maps embed on /contact. 'unsafe-inline' stays for scripts and styles
+    // Microsoft Clarity, the Google Maps embed on /contact and YouTube embeds in blog posts. 'unsafe-inline' stays for scripts and styles
     // because Next.js and the JSON-LD blocks use inline code (a nonce-based policy would make every page dynamic).
     const csp = [
       "default-src 'self'",
@@ -32,7 +32,7 @@ const nextConfig: NextConfig = {
       "font-src 'self' data:",
       "media-src 'self' blob:",
       "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com",
-      "frame-src https://www.google.com",
+      "frame-src https://www.google.com https://www.youtube-nocookie.com",
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'self'",
