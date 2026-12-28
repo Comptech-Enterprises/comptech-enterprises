@@ -150,7 +150,7 @@ const organizationJsonLd = {
   description:
     "Custom AI agents, Generative Engine Optimization (GEO), AI training, and enterprise IT infrastructure for businesses in India and worldwide.",
   foundingDate: "1996",
-  email: "mohit@comptech.in",
+  email: "paawan@comptech.in",
   telephone: "+91-9811010102",
   address: {
     "@type": "PostalAddress",
@@ -165,7 +165,7 @@ const organizationJsonLd = {
       "@type": "ContactPoint",
       contactType: "sales",
       telephone: "+91-9811010102",
-      email: "mohit@comptech.in",
+      email: "paawan@comptech.in",
       areaServed: ["IN", "AE", "CA", "GB", "AU", "DE"],
       availableLanguage: ["English", "Hindi"],
     },
