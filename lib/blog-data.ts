@@ -166,8 +166,11 @@ export const BLOG_POSTS: BlogPost[] = [
   <li><strong>Anthem, a 30-person event agency.</strong> Its <a href="/case-studies/anthem-ai-outreach-and-operations">AI outreach agent</a> finds, researches and contacts prospects as part of the agency’s own sales process, and has won it 25 new client deals. That’s an enterprise AI solution, in a company a fifth of the size.</li>
 </ul>
 <p>So the question isn’t “Are we big enough for enterprise AI?” It’s “Is the AI connected to our data and working under our rules?”</p>
-<div style="position:relative;width:100%;max-width:320px;aspect-ratio:9/16;margin:2rem auto;border-radius:20px;overflow:hidden;background:#121317">
-  <iframe src="https://www.youtube-nocookie.com/embed/4Dy-quLWTtE" title="What are Enterprise AI solutions? Learn in Simple Terms and Automate your Company Work" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+<div class="yt-short">
+  <a href="https://www.youtube.com/shorts/4Dy-quLWTtE" data-youtube-id="4Dy-quLWTtE" data-title="What are Enterprise AI solutions? Learn in Simple Terms and Automate your Company Work" target="_blank" rel="noopener noreferrer" aria-label="Play video: What are Enterprise AI solutions? Learn in Simple Terms and Automate your Company Work">
+    <img src="/blog/short-4Dy-quLWTtE.webp" alt="" width="720" height="1280" loading="lazy" decoding="async">
+    <svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12" fill="#f03"/><path d="M27 14v20l18-10z" fill="#fff"/></svg>
+  </a>
 </div>
 
 <h3 id="enterprise-ai-vs-consumer-ai">Enterprise AI vs consumer AI tools</h3>
@@ -259,8 +262,11 @@ export const BLOG_POSTS: BlogPost[] = [
   <li><strong>Measure and improve.</strong> Track hours saved, error rates and cost per task every month.</li>
 </ol>
 <p>This is how Comptech runs every project: a free AI audit, a plan and quote, a pilot on real data, rollout with training, then ongoing support.</p>
-<div style="position:relative;width:100%;max-width:320px;aspect-ratio:9/16;margin:2rem auto;border-radius:20px;overflow:hidden;background:#121317">
-  <iframe src="https://www.youtube-nocookie.com/embed/txGCEleSxxE" title="Enterprise AI Sales Agent: Automated Follow-Ups on Email, WhatsApp &amp; LinkedIn" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+<div class="yt-short">
+  <a href="https://www.youtube.com/shorts/txGCEleSxxE" data-youtube-id="txGCEleSxxE" data-title="Enterprise AI Sales Agent: Automated Follow-Ups on Email, WhatsApp &amp; LinkedIn" target="_blank" rel="noopener noreferrer" aria-label="Play video: Enterprise AI Sales Agent: Automated Follow-Ups on Email, WhatsApp &amp; LinkedIn">
+    <img src="/blog/short-txGCEleSxxE.webp" alt="" width="720" height="1280" loading="lazy" decoding="async">
+    <svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12" fill="#f03"/><path d="M27 14v20l18-10z" fill="#fff"/></svg>
+  </a>
 </div>
 
 <h2 id="common-mistakes">Common mistakes with enterprise AI</h2>

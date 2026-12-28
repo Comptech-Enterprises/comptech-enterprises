@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Check, Share2 } from "lucide-react";
@@ -9,12 +9,32 @@ import { BlogScrollTracker } from "@/components/blog/BlogScrollTracker";
 import { BlogToc } from "@/components/blog/BlogToc";
 import { AuthorAvatar, AuthorBio } from "@/components/blog/AuthorBio";
 import { BlogCtaForm } from "@/components/blog/BlogCtaForm";
+import { BlogMobileCta } from "@/components/blog/BlogMobileCta";
 
 // Dates are stored as "Dec 19, 2026"; parse as UTC so server and browser agree.
 const toDate = (d: string) => new Date(`${d} UTC`);
 const isoDay = (d: string) => toDate(d).toISOString().slice(0, 10);
 const longDate = (d: string) =>
   toDate(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+/**
+ * Video links in the article show a thumbnail first and turn into the YouTube player on click.
+ * Without JavaScript, or on a modified click, they open the video on YouTube.
+ */
+function playVideo(e: MouseEvent<HTMLDivElement>) {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const link = (e.target as Element).closest<HTMLAnchorElement>("a[data-youtube-id]");
+  if (!link) return;
+  e.preventDefault();
+  const frame = document.createElement("iframe");
+  frame.allow = "autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share";
+  frame.allowFullscreen = true;
+  frame.referrerPolicy = "strict-origin-when-cross-origin";
+  frame.title = link.dataset.title ?? "YouTube video";
+  frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.youtubeId}?autoplay=1&playsinline=1`;
+  link.replaceWith(frame);
+  frame.focus();
+}
 
 export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; relatedPosts: BlogPost[] }) {
   const [copied, setCopied] = useState(false);
@@ -37,6 +57,7 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
   return (
     <main className="min-h-screen bg-white pb-[120px] pt-36 text-[#121317] md:pt-40">
       <BlogScrollTracker slug={post.slug} title={post.title} />
+      <BlogMobileCta formId="blog-cta-form" />
       <article>
         {/* Header: narrow column */}
         <header className="mx-auto max-w-[1045px] px-5 sm:px-10">
@@ -107,6 +128,7 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
               prose-code:rounded prose-code:bg-[#f1f3f4] prose-code:px-1.5 prose-code:py-0.5 prose-code:text-sm
               prose-pre:rounded-2xl prose-pre:bg-[#121317] prose-pre:p-6
               prose-img:rounded-2xl prose-blockquote:border-l-2 prose-blockquote:pl-4"
+            onClick={playVideo}
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
 
@@ -125,7 +147,7 @@ export function BlogPostClient({ post, relatedPosts }: { post: BlogPost; related
             <div className="mb-10">
               <AuthorBio author={post.author} />
             </div>
-            <div className="xl:sticky xl:top-28">
+            <div id="blog-cta-form" className="scroll-mt-28 xl:sticky xl:top-28">
               <BlogCtaForm key={post.slug} slug={post.slug} />
             </div>
           </div>
