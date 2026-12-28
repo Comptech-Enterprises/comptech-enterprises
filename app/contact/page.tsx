@@ -340,7 +340,7 @@ export default function ContactPage() {
                 {[
                   { Icon: MapPin, label: "Address", value: COMPANY.address },
                   { Icon: Phone, label: "Phone", value: COMPANY.phone },
-                  { Icon: Mail, label: "Email", value: "mohit@comptech.in" },
+                  { Icon: Mail, label: "Email", value: "paawan@comptech.in" },
                   { Icon: Calendar, label: "Office Hours", value: COMPANY.hours },
                 ].map(({ Icon, label, value }) => (
                   <div key={label} className="flex items-start gap-4">

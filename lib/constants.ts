@@ -4,7 +4,7 @@ export const COMPANY = {
   phone: "+91 98110 10102",
   phoneHref: "tel:+919811010102",
   hours: "Open 24 hours, 7 days a week",
-  email: "mohit@comptech.in",
+  email: "paawan@comptech.in",
   whatsapp: "919811010102",
   address: "207, DDA Building-1, District Centre, Janakpuri, New Delhi, Delhi 110058, India",
   gstin: "07AAAFC4294J1ZD",
