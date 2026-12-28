@@ -1,3 +1,6 @@
+import { AIS_FAQS } from "@/lib/ai-solutions";
+import { HOME_PAGE_FAQS } from "@/lib/homepage";
+
 // FAQ copy per page. Source: "FAQs Comptech Website" doc. IT Infrastructure is still "to be added" there.
 
 export type FAQBlock =
@@ -959,8 +962,10 @@ export const WHITE_LABEL_FAQS: FAQItem[] = [
   }
 ];
 
-/** Grouped questions shown on /faq. `schema: false` keeps a group out of the FAQPage JSON-LD. */
+/** Grouped questions shown on /faq. The first two are the homepage and /ai-solutions lists. `schema: false` keeps a group out of the FAQPage JSON-LD. */
 export const FAQ_PAGE_GROUPS: { id: string; title: string; items: FAQItem[]; schema?: boolean }[] = [
+  { id: "ai-development", title: "AI Development Services, Cost & Timelines", items: HOME_PAGE_FAQS, schema: false },
+  { id: "ai-solutions", title: "Enterprise AI Solutions & Integration", items: AIS_FAQS, schema: false },
   { id: "international", title: "AI for International Businesses", items: INTERNATIONAL_FAQS },
   { id: "geo", title: "AI Adoption & Generative Engine Optimization (GEO)", items: GEO_TEASER_FAQS, schema: false },
   { id: "consulting", title: "AI Consulting & Enterprise Strategy", items: AI_CONSULTING_FAQS },
