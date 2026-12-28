@@ -13,7 +13,7 @@ const BASE_URL = "https://comptech.in";
 const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/": "2026-12-09",
   "/ai-solutions": "2026-11-25",
-  "/geo": "2026-11-27",
+  "/geo": "2026-12-28",
   "/ai-agents": "2026-12-04",
   "/social-media-ai-agent": "2026-12-04",
   "/blog": "2026-11-18",
@@ -21,7 +21,7 @@ const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/case-studies": "2026-12-04",
   "/partners": "2026-11-18",
   "/careers": "2026-11-25",
-  "/faq": "2026-12-04",
+  "/faq": "2026-12-28",
   "/contact": "2026-11-27",
   "/privacy": "2026-11-18",
   "/terms": "2026-11-18",

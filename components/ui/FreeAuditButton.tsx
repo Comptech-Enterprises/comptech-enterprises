@@ -11,12 +11,18 @@ export function FreeAuditButton({
   className,
   style,
   source,
+  auditName = "AI Audit",
+  description = "Tell us a little about your business. We'll review your workflows and show you where AI can save time and cost.",
 }: {
   children: ReactNode;
   className?: string;
   style?: CSSProperties;
   /** Where the click came from, saved with the submission. */
   source: string;
+  /** Name of the free audit, used in the popup and saved with the submission. */
+  auditName?: string;
+  /** Text under the popup title. */
+  description?: string;
 }) {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -36,14 +42,14 @@ export function FreeAuditButton({
           <BookLiveDemoModal
             isOpen={open}
             onClose={() => setOpen(false)}
-            title="Book a Free AI Audit"
-            description="Tell us a little about your business. We'll review your workflows and show you where AI can save time and cost."
-            submitLabel="Book My Free AI Audit"
+            title={`Book a Free ${auditName}`}
+            description={description}
+            submitLabel={`Book My Free ${auditName}`}
             submittingLabel="Sending Your Request..."
             successTitle="Audit Request Received!"
-            successMessage="Our team will reach out shortly to schedule your free AI audit consultation."
-            service="AI Audit"
-            requirements="Free AI Audit request"
+            successMessage="Our team will reach out shortly to schedule your free audit consultation."
+            service={auditName}
+            requirements={`Free ${auditName} request`}
             source={source}
           />,
           document.body
