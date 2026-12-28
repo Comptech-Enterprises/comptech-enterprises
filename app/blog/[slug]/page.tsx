@@ -147,6 +147,17 @@ export default async function BlogPostPage({ params }: Props) {
     },
   };
 
+  const videoJsonLd = (post.videos ?? []).map((v) => ({
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: v.name,
+    description: v.description,
+    thumbnailUrl: `https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`,
+    uploadDate: v.uploadDate,
+    duration: v.duration,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${v.youtubeId}`,
+  }));
+
   return (
     <>
       <script
@@ -157,6 +168,12 @@ export default async function BlogPostPage({ params }: Props) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(post.faqs)) }}
+        />
+      )}
+      {videoJsonLd.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
         />
       )}
       <Navbar transparent />

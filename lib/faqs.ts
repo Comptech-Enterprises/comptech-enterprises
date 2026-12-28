@@ -80,195 +80,41 @@ export const AI_AGENTS_FAQS: FAQItem[] = [
 
 export const GEO_FAQS: FAQItem[] = [
   {
-    "q": "What is Generative Engine Optimization (GEO), and how does Comptech get businesses cited in AI search engines?",
-    "a": "Generative Engine Optimization (GEO) is the technical and semantic practice of structuring digital assets, knowledge graphs, and brand authority so AI engines—including ChatGPT, Google AI Overviews, Perplexity, and Claude—cite and recommend your enterprise as a trusted primary source.",
-    "blocks": [
-      {
-        "type": "p",
-        "text": "Unlike standard search engines that match keywords to blue links, conversational AI models synthesize multi-source answers using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG). Comptech positions your brand inside these AI answers through a three-pillar framework:"
-      },
-      {
-        "type": "list",
-        "ordered": false,
-        "items": [
-          {
-            "title": "Entity Disambiguation & Schema",
-            "text": "We build comprehensive JSON-LD knowledge graphs (Organization, TechArticle, sameAs) linked to authoritative nodes like Wikidata and Crunchbase, ensuring LLMs understand exactly what your company does and who it serves."
-          },
-          {
-            "title": "Information Gain Capsules",
-            "text": "We restructure your content into dense, authoritative, extractable data blocks (original benchmarks, structured tables, and quotable definitions) that RAG algorithms prioritize for direct citation."
-          },
-          {
-            "title": "Multi-Platform Brand Syndication",
-            "text": "We cultivate high-authority mentions across technical forums, digital PR networks, and trusted industry repositories that AI models use as ground-truth training and retrieval corpora."
-          }
-        ]
-      }
-    ]
+    q: "What is generative engine optimization (GEO)?",
+    a: "GEO is the work of getting AI tools like ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews to mention and cite your brand more often and more accurately. It combines clear brand information, structured data, answer-ready pages and mentions on trusted sites, so AI can find, understand and recommend your business.",
   },
   {
-    "q": "How does Generative Engine Optimization (GEO) differ from traditional SEO, and does my business still need both?",
-    "a": "While traditional SEO optimizes for search engine ranking positions and organic clicks on search results pages, GEO optimizes for AI answer synthesis, brand citations, and direct recommendations across conversational models. Both work together: SEO provides foundational crawlability and domain authority, while GEO captures high-intent, zero-click conversational queries.",
-    "blocks": [
-      {
-        "type": "table",
-        "head": [
-          "Strategy Dimension",
-          "Traditional SEO",
-          "Generative Engine Optimization (GEO)"
-        ],
-        "rows": [
-          [
-            "Primary Target Engines",
-            "Google, Bing, Yahoo search crawlers",
-            "ChatGPT, Perplexity, Google AI Overviews, Claude, Microsoft Copilot"
-          ],
-          [
-            "Optimization Focus",
-            "Keywords, backlinks, page titles, crawl depth",
-            "Entity authority, knowledge graphs, information gain, semantic clarity"
-          ],
-          [
-            "User Journey",
-            "Search query → SERP list → Website click",
-            "Prompt → Synthesized AI answer with embedded citations → Direct referral"
-          ],
-          [
-            "Content Structure",
-            "Long-form articles optimized for keyword density",
-            "Modular data capsules, quotable definitions, and structured comparison tables"
-          ],
-          [
-            "Primary Metric",
-            "SERP Rankings, Organic Traffic, Click-Through Rate",
-            "AI Citation Share of Voice (SOV), Prompt Recommendation Frequency, Referral Leads"
-          ],
-          [
-            "Search Paradigm",
-            "10 Blue links (Discovery mode)",
-            "Zero-click synthesized answer (Decision mode)"
-          ]
-        ]
-      },
-      {
-        "type": "p",
-        "text": "Why you need both: Traditional SEO ensures your technical foundation, indexing, and base organic visibility remain solid. GEO ensures that when potential buyers ask an AI engine \"What are the top enterprise IT providers?\", your brand is explicitly named, summarized, and recommended."
-      }
-    ]
+    q: "Is GEO the same as AEO or AI SEO?",
+    a: "They overlap a lot. AEO (answer engine optimization) is about being the direct answer, such as a featured snippet or a voice answer. AI SEO and LLM SEO are other names for showing up in AI answers. We run them as one GEO programme.",
   },
   {
-    "q": "How does Comptech optimize brands for both Indian enterprise search and international markets (US, UK, UAE, Australia)?",
-    "a": "Comptech deploys localized semantic entity frameworks and multi-region digital PR syndication to align with how regional LLM clusters retrieve information. In India, optimization emphasizes localized directory citations, regional authority benchmarks, and vernacular nuance; for global markets like North America, the UK, UAE, and Australia, we engineer topical authority nodes, international press graphs, and regulatory-compliant schema.",
-    "blocks": [
-      {
-        "type": "list",
-        "ordered": false,
-        "items": [
-          {
-            "title": "For the Indian Domestic Market",
-            "text": "We optimize for localized enterprise buying intent, integration with Indian digital infrastructure (e.g., GST-compliant B2B systems, local cloud zones, regional case studies), and high-authority Indian business publications that train domestic AI retrieval models."
-          },
-          {
-            "title": "For Global & Cross-Border Markets (US, UK, UAE, Australia)",
-            "text": "We build internationalized entity profiles using multi-region AboutPage and Service schema, multi-currency proof points, and syndicate thought leadership across global tech publications (e.g., Medium, Substack, industry portals, GitHub, global directories) indexed by foundational US/EU-based LLM crawlers."
-          }
-        ]
-      }
-    ]
+    q: "How is GEO different from SEO, and do I still need SEO?",
+    a: "SEO helps your pages rank in Google and Bing results. GEO helps your brand get named inside AI answers, which draw on many sites besides yours. And yes, you still need SEO. AI tools often cite pages that already rank well, so SEO is the base GEO builds on.",
   },
   {
-    "q": "What technical infrastructure and Schema markup are required to make a website GEO-ready?",
-    "a": "GEO readiness requires a structured semantic web foundation: nested JSON-LD schema (Organization, About, Mentions, SameAs linked to Wikidata/Crunchbase), flat crawl architectures, fast mobile rendering, and extractable information-dense content blocks designed for LLM token ingestion.",
-    "blocks": [
-      {
-        "type": "p",
-        "text": "Comptech’s technical GEO deployment covers four foundational layers:"
-      },
-      {
-        "type": "list",
-        "ordered": true,
-        "items": [
-          {
-            "title": "Nested Semantic JSON-LD",
-            "text": "We deploy interconnected Schema graphs (Organization, Service, TechArticle, ItemPage, FAQPage) linking your brand identity to canonical public entities (sameAs properties pointing to Wikipedia, Wikidata, LinkedIn, and government registries)."
-          },
-          {
-            "title": "Entity Disambiguation",
-            "text": "Eliminating ambiguity across brand names, services, and proprietary products so generative models never confuse your offerings with competitors or generic industry terminology."
-          },
-          {
-            "title": "Structured Information Gain",
-            "text": "Formatting critical technical facts into compact tables, chronological changelogs, and definition blocks that LLMs can ingest and quote with minimal compute overhead."
-          },
-          {
-            "title": "LLM Crawler Accessibility",
-            "text": "Configuring robots.txt and server firewalls to allow verified AI scrapers (e.g., GPTBot, PerplexityBot, Google-Extended, ClaudeBot) to crawl content without triggering rate-limiting or security blocking."
-          }
-        ]
-      }
-    ]
+    q: "How long does GEO take to show results?",
+    a: "Fixes to listings and existing pages can show up in AI answers within weeks, once platforms recrawl them. A steady share of answers usually takes a few months, depending on how competitive your category is. We set a baseline in the audit and report progress every month instead of promising a date.",
   },
   {
-    "q": "How do you measure GEO performance and track AI search visibility?",
-    "a": "Unlike traditional rank tracking, GEO performance is measured through AI Citation Share of Voice (SOV), prompt sentiment benchmarking, referral traffic from conversational engines (Perplexity, ChatGPT, Copilot), and qualified multi-touch pipeline attribution.",
-    "blocks": [
-      {
-        "type": "p",
-        "text": "Comptech tracks GEO ROI across four concrete benchmarks:"
-      },
-      {
-        "type": "list",
-        "ordered": false,
-        "items": [
-          {
-            "title": "AI Prompt Share of Voice (SOV)",
-            "text": "Systematically querying model APIs across 50+ enterprise buyer prompts (e.g., \"Best IT infrastructure integrators in Delhi NCR / India\", \"Enterprise cloud migration experts\") to measure how often Comptech or your brand is cited."
-          },
-          {
-            "title": "Citation Accuracy & Sentiment",
-            "text": "Tracking whether generative engines mention your brand favorably, describe your offerings accurately, and provide active clickable citation links."
-          },
-          {
-            "title": "Direct AI Referral Traffic",
-            "text": "Analyzing GA4 and server logs for referral traffic coming from chatgpt.com, perplexity.ai, copilot.microsoft.com, and Google AI Overview clicks."
-          },
-          {
-            "title": "Assisted Pipeline Conversions",
-            "text": "Monitoring enterprise leads whose research journeys originated from conversational AI inquiries."
-          }
-        ]
-      }
-    ]
+    q: "How do you measure GEO performance?",
+    a: "We track a fixed set of your buyer questions across the main AI platforms. Every month we report mention rate, citation rate, share of voice against named competitors, position in the answer, accuracy, AI referral traffic and enquiries that started with an AI answer.",
   },
   {
-    "q": "How long does it take for a brand to appear in AI search answers through GEO?",
-    "a": "Live-retrieval AI search engines (Perplexity, Google AI Overviews, ChatGPT Search) typically begin citing updated, schema-rich content within 4 to 8 weeks. Base-model training retention across foundational models generally takes 3 to 6 months as models re-index web corpuses and update parametric weights.",
-    "blocks": [
-      {
-        "type": "p",
-        "text": "The rollout follows three distinct phases:"
-      },
-      {
-        "type": "list",
-        "ordered": false,
-        "items": [
-          {
-            "title": "Phase 1",
-            "text": "Retrieval-Augmented Generation (RAG) Pickup (Weeks 4–8): As live search engines crawl your updated JSON-LD schema, entity definitions, and authoritative content, engines with real-time web access (Perplexity, ChatGPT Search, Bing Copilot) begin citing your pages in fresh queries."
-          },
-          {
-            "title": "Phase 2",
-            "text": "Entity Graph Consolidation (Weeks 8–16): Google’s Knowledge Graph and third-party entity databases index your brand relationships, leading to consistent mentions in Google AI Overviews and summarized business snapshots."
-          },
-          {
-            "title": "Phase 3",
-            "text": "Base Foundation Model Memory (Months 4–6+): As next-generation base models and fine-tuned checkpoints re-train on web-scale text, your brand becomes part of the model’s internal parametric weights, generating unprompted organic recommendations."
-          }
-        ]
-      }
-    ]
-  }
+    q: "Can you guarantee my brand will appear in ChatGPT answers?",
+    a: "No, and be wary of anyone who says they can. AI platforms control their own answers and change them all the time. What we can guarantee is the work: solid foundations, quotable content, real authority building and honest monthly reporting.",
+  },
+  {
+    q: "Do I need llms.txt or special schema for AI search?",
+    a: "Not for Google. Google says Google Search doesn’t use llms.txt files, and that AI Overviews need no special markup or files. Normal structured data still helps search engines understand your pages, so we include it. But clear, crawlable, trusted content matters far more.",
+  },
+  {
+    q: "Should we block AI crawlers?",
+    a: "Most AI companies now run separate bots for training and for search. Blocking GPTBot (OpenAI) or ClaudeBot (Anthropic) keeps your future content out of their model training, but doesn’t remove you from ChatGPT or Claude search. Blocking OAI-SearchBot removes you from ChatGPT search answers, and blocking Claude-SearchBot or PerplexityBot can cut your visibility in Claude and Perplexity. Most businesses that sell services are better off allowing the search bots. We set access bot by bot with you.",
+  },
+  {
+    q: "What does GEO cost?",
+    a: "It depends on how many buyer questions and markets we track, how much content needs writing or fixing, and how much authority building your category needs. After the free AI visibility audit, you get a written plan and quote before any work starts.",
+  },
 ];
 
 export const AI_TRAINING_FAQS: FAQItem[] = [
