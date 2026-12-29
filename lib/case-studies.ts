@@ -1236,10 +1236,6 @@ export const CASE_STUDIES: CaseStudy[] = [
       {
         "value": "Google + AI",
         "label": "Higher rankings on ChatGPT and Perplexity"
-      },
-      {
-        "value": "QC app",
-        "label": "Garment inspection on a custom mobile app"
       }
     ],
     "problem": [
