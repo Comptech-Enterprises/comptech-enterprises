@@ -132,7 +132,7 @@ export function GEOServicePage() {
             <strong className="text-[#5C0F26]">25 inbound inquiries a month from SEO and GEO</strong>. A premium clothing brand gets{" "}
             <strong className="text-[#5C0F26]">5 new qualified leads a week</strong> from search and AI, with no ad spend.{" "}
             <a href="#results" className="font-semibold text-[#5C0F26] underline underline-offset-4">
-              See both case studies
+              See the case studies
             </a>
           </p>
         </div>
@@ -316,13 +316,13 @@ export function GEOServicePage() {
         </div>
       </section>
 
-      {/* Results */}
+      {/* Case studies: the clients whose work included GEO */}
       <section id="results" className={SECTION} aria-labelledby="results-title">
         <div className={WRAP}>
-          <Heading id="results-title" label="Results">
+          <Heading id="results-title" label="GEO case studies">
             {GEO_RESULTS.h2}
           </Heading>
-          <div className="grid gap-5 md:grid-cols-2">
+          <div className="grid gap-5 lg:grid-cols-3">
             {GEO_RESULTS.items.map((r) => (
               <div key={r.href} className={`${CARD} flex flex-col sm:p-8`}>
                 <p className="text-sm font-semibold text-gray-500">{r.client}</p>
@@ -335,6 +335,9 @@ export function GEOServicePage() {
               </div>
             ))}
           </div>
+          <Link href="/case-studies" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#5C0F26] hover:underline">
+            See all case studies <ArrowRight size={15} aria-hidden="true" />
+          </Link>
           <p className={`${BODY} mt-7 max-w-4xl`}>{GEO_RESULTS.note}</p>
         </div>
       </section>
