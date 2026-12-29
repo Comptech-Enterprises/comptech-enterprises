@@ -12,10 +12,10 @@ export const COMPANY = {
 };
 
 export const NAV_LINKS = [
-  { label: "AI", href: "/ai-solutions" },
+  { label: "AI Solutions", href: "/ai-solutions" },
   { label: "GEO", href: "/geo" },
   { label: "Blog", href: "/blog" },
-  { label: "Careers", href: "/careers" },
+  { label: "Case Studies", href: "/case-studies" },
 ];
 
 export const PARTNERS = [

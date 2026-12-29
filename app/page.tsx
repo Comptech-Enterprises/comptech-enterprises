@@ -23,9 +23,9 @@ import { HOME_PAGE_FAQS, HOME_FAQ_INTRO } from "@/lib/homepage";
 import { PageThread } from "@/components/ui/PageThread";
 import { pageAlternates } from "@/lib/seo";
 
-const TITLE = "AI Development Company & Enterprise AI Solutions | Comptech";
+const TITLE = "AI Development Company for Modern Enterprises | Comptech";
 const DESCRIPTION =
-  "Comptech builds custom AI agents, AI software and workflow automation for enterprises, and trains teams to use them. Enterprise IT partner since 1996.";
+  "Comptech builds custom AI agents, AI software and automation for enterprises, then trains your team to use them. An IT partner since 1996.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

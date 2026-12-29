@@ -1010,7 +1010,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "label": "Core topics: tokens, LLMs, RAG and MCP"
       },
       {
-        "value": "[X]",
+        "value": "3",
         "label": "Working AI projects built during the training"
       }
     ],
@@ -1236,10 +1236,6 @@ export const CASE_STUDIES: CaseStudy[] = [
       {
         "value": "Google + AI",
         "label": "Higher rankings on ChatGPT and Perplexity"
-      },
-      {
-        "value": "QC app",
-        "label": "Garment inspection on a custom mobile app"
       }
     ],
     "problem": [
@@ -1261,8 +1257,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "points": [
         "5 new qualified leads every week.",
         "Higher rankings on AI search engines like ChatGPT and Perplexity.",
-        "Stronger digital presence across search and AI platforms.",
-        "[CLIENT: a result from the QC app, such as inspection time or defects caught]"
+        "Stronger digital presence across search and AI platforms."
       ],
       "next": "<strong>What's next:</strong> SEO and GEO work continues every month."
     },

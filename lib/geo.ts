@@ -12,7 +12,7 @@ export const GEO_META = {
     "Generative engine optimization services that get your brand named in ChatGPT, Gemini, Perplexity and AI Overviews. Start with a free AI visibility audit.",
   url: "/geo",
   /** Shown under the H1. Keep in step with "/geo" in app/sitemap.ts. */
-  updated: { iso: "2026-12-28", label: "28 December 2026" },
+  updated: { iso: "2026-12-29", label: "29 December 2026" },
 };
 
 export const GEO_AUDIT_LABEL = "Book a Free AI Visibility Audit";
@@ -133,6 +133,13 @@ export const GEO_RESULTS = {
       text: "A premium clothing brand with little online presence now gets 5 new qualified leads a week from Google and AI search, and ranks higher on ChatGPT and Perplexity, without spending on ads.",
       href: "/case-studies/fabstract-clothing-seo-geo-qc-app",
       linkName: "Fabstract Clothing",
+    },
+    {
+      client: "Food Talk India (SEO + GEO)",
+      number: "50% more website traffic",
+      text: "A food media brand whose website wasn't optimised for search. Its traffic is up 50%, and ongoing SEO and GEO work brings in consistent inbound inquiries from Google and AI search.",
+      href: "/case-studies/food-talk-india-seo-ai-sales-agent",
+      linkName: "Food Talk India",
     },
   ],
   note: "One thing to be upfront about: no agency controls what ChatGPT or Gemini says, and anyone who guarantees a fixed spot in an AI answer is guessing. What we control is the quality of your foundations, content and authority. Then we measure the result question by question, every month.",
