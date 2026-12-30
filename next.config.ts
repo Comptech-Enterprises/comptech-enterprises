@@ -80,6 +80,13 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       },
       {
+        // Older GEO guide retired; its topic is covered by the updated "What Is GEO?" post.
+        source: "/blog/generative-engine-optimization-geo-guide-2026",
+        destination: "/blog/what-is-geo",
+        // Explicit 301: `permanent: true` would send 308.
+        statusCode: 301,
+      },
+      {
         source: "/annual-management-contracts",
         destination: "/services#amc",
         permanent: true,
